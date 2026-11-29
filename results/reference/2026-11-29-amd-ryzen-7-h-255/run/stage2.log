@@ -1,0 +1,6 @@
+[2026-11-29 13:06:56 UTC] timers stopped: apt-daily.timer apt-daily-upgrade.timer fwupd-refresh.timer man-db.timer motd-news.timer update-notifier-download.timer update-notifier-motd.timer dpkg-db-backup.timer logrotate.timer fstrim.timer e2scrub_all.timer sysstat-summary.timer; fallback restore: active
+[2026-11-29 13:06:56 UTC] start: make -o images benchmark MODE=full OUT=results/local/amd-x86-64-2026-11-29
+[2026-11-29 17:31:54 UTC] benchmark exit 0
+Filesystem      Size  Used Avail Use% Mounted on
+/dev/sda2        39G   24G   13G  66% /
+[2026-11-29 17:31:54 UTC] timers started again: apt-daily.timer=active apt-daily-upgrade.timer=active fwupd-refresh.timer=active man-db.timer=active motd-news.timer=active update-notifier-download.timer=active update-notifier-motd.timer=active dpkg-db-backup.timer=active logrotate.timer=active fstrim.timer=active e2scrub_all.timer=active sysstat-summary.timer=active 

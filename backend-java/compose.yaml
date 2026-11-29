@@ -1,0 +1,53 @@
+# The Java backend runs only in Docker: no JDK or Gradle on the host.
+# Source code stays in this directory on the host (bind mount); build output,
+# Gradle caches and downloaded dependencies live in Docker volumes.
+#
+#   docker compose up dev                      API on http://localhost:8085, restarts on code changes
+#   docker compose run --rm tools gradle test  formatting check and tests (own build output, can run next to `dev`)
+#   docker compose --profile prod up --build prod   production image on the same port
+
+name: mortgage-lab-java
+
+x-gradle: &gradle
+  build: { context: ., target: dev }
+  image: mortgage-lab/java-dev:local # the official Gradle image (Dockerfile, target dev)
+  working_dir: /src
+
+services:
+  dev:
+    <<: *gradle
+    # Spring Boot DevTools restarts the app when classes change; a continuous
+    # Gradle build next to bootRun recompiles them when sources change. The first
+    # compilation runs alone: two builds compiling into build/classes at once race.
+    command: sh -c "gradle classes --quiet && { gradle classes --continuous --quiet & exec gradle bootRun --quiet; }"
+    ports:
+      - "8085:8080"
+    volumes:
+      - .:/src
+      - gradle-dev:/home/gradle/.gradle # Gradle can't share its home across containers:
+      - build-dev:/src/build            # its cross-process locks talk over localhost
+      - project-dev:/src/.gradle
+
+  tools:
+    <<: *gradle
+    profiles: [tools]
+    volumes:
+      - .:/src
+      - gradle-tools:/home/gradle/.gradle
+      - build-tools:/src/build
+      - project-tools:/src/.gradle
+
+  prod:
+    profiles: [prod]
+    build: { context: ., target: prod }
+    image: mortgage-lab/java:local
+    ports:
+      - "8085:8080"
+
+volumes:
+  gradle-dev:
+  gradle-tools:
+  build-dev:
+  project-dev:
+  build-tools:
+  project-tools:

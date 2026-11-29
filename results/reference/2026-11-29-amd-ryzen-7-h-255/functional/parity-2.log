@@ -1,0 +1,21 @@
+ Container mortgage-lab-toolbox-run-726e9b7a02a2 Creating 
+ Container mortgage-lab-toolbox-run-726e9b7a02a2 Created 
+
+> parity
+> node parity.mjs 20000 2026 --json /repo/results/local/amd-preliminary/functional/parity-2.json
+
+reference: go; cases by reference answer: {
+  success: 12133,
+  'error 422': 4803,
+  'structural error': 3783,
+  'error 404': 81
+}
+nest: identical 20800, different 0
+dotnet: identical 20800, different 0
+kotlin: identical 20800, different 0
+rust: identical 20800, different 0
+java: identical 20800, different 0
+php: identical 20800, different 0
+python: identical 20800, different 0
+oracle (exact BigInt, documented rounding policy): 34524 offers checked, 0 mismatches
+exact arithmetic without intermediate rounding: a different cent in 0 of the available offers

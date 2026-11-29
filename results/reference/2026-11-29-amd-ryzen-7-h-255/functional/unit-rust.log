@@ -1,0 +1,115 @@
+ Container mortgage-lab-rust-tools-run-4df2b3132cc2 Creating 
+ Container mortgage-lab-rust-tools-run-4df2b3132cc2 Created 
+    Finished `test` profile [unoptimized + debuginfo] target(s) in 0.06s
+     Running unittests src/lib.rs (target/debug/build/mortgage-lab/f39439112f4104c6/out/mortgage_lab-f39439112f4104c6)
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running unittests src/bin/bench.rs (target/debug/build/mortgage-lab/74db888b38cee3b0/out/bench-74db888b38cee3b0)
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running unittests src/main.rs (target/debug/build/mortgage-lab/63fd4db1893ebede/out/mortgage_lab-63fd4db1893ebede)
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running tests/api.rs (target/debug/build/mortgage-lab/84631aeb1b343c03/out/api-84631aeb1b343c03)
+
+running 31 tests
+test rejects_invalid_calculations::case_03_unknown_property_type ... ok
+test rejects_invalid_calculations::case_01_term_below_minimum ... ok
+test lists_programs ... ok
+test rejects_a_too_long_program_id ... ok
+test rejects_invalid_calculations::case_02_term_above_maximum ... ok
+test rejects_invalid_calculations::case_04_amount_as_json_number ... ok
+test calculates_offers ... ok
+test rejects_invalid_calculations::case_05_number_as_json_string ... ok
+test rejects_invalid_calculations::case_07_three_fractional_digits ... ok
+test rejects_invalid_calculations::case_06_negative_amount ... ok
+test rejects_invalid_calculations::case_10_unknown_field ... ok
+test rejects_invalid_calculations::case_08_non_ascii_digits ... ok
+test rejects_invalid_calculations::case_09_missing_field ... ok
+test rejects_invalid_calculations::case_15_down_payment_equal_to_price ... ok
+test rejects_invalid_updates::case_2_rate_out_of_pattern_range ... ok
+test rejects_invalid_updates::case_3_rate_as_json_number ... ok
+test rejects_invalid_updates::case_1_empty_patch ... ok
+test rejects_invalid_calculations::case_11_several_structural_errors ... ok
+test rejects_invalid_updates::case_5_zero_rate_business_rule ... ok
+test rejects_invalid_updates::case_4_rate_as_null ... ok
+test rejects_invalid_calculations::case_13_structure_is_checked_first ... ok
+test rejects_invalid_calculations::case_14_zero_price ... ok
+test rejects_invalid_calculations::case_12_every_structural_error_at_once ... ok
+test rejects_malformed_json ... ok
+test returns_404_for_an_unknown_program ... ok
+test reports_business_errors_in_the_problem_format ... ok
+test serves_the_docs::case_1_scalar ... ok
+test updates_terms_used_by_the_next_calculation ... ok
+test openapi_file_is_up_to_date ... ok
+test serves_the_docs::case_2_openapi_json ... ok
+test serves_the_docs::case_3_openapi_yaml ... ok
+
+test result: ok. 31 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.01s
+
+     Running tests/domain.rs (target/debug/build/mortgage-lab/3648385db573ec61/out/domain-3648385db573ec61)
+
+running 37 tests
+test applies_valid_terms_without_touching_the_original ... ok
+test calculates_reference_payments::case_1_textbook_100k_at_6_percent_for_30y ... ok
+test builds_an_offer_per_program ... ok
+test calculates_reference_payments::case_4_seven_million_at_12_percent_for_30y ... ok
+test calculates_reference_payments::case_6_tiny_rate ... ok
+test calculates_reference_payments::case_2_eight_million_at_6_percent_for_20y ... ok
+test calculates_reference_payments::case_3_non_terminating_14_percent ... ok
+test calculates_reference_payments::case_7_zero_rate ... ok
+test calculates_reference_payments::case_5_rounds_up_from_xx5066 ... ok
+test calculates_reference_payments::case_8_exact_tie_rounds_away_from_zero ... ok
+test checks_one_condition::case_01_down_payment_exactly_at_minimum ... ok
+test checks_one_condition::case_02_down_payment_one_cent_below_minimum ... ok
+test checks_one_condition::case_03_fractional_minimum_just_enough ... ok
+test checks_one_condition::case_04_fractional_minimum_one_cent_short ... ok
+test checks_one_condition::case_05_allowed_property_type ... ok
+test checks_one_condition::case_06_disallowed_property_type ... ok
+test checks_one_condition::case_07_empty_list_allows_any_type ... ok
+test checks_one_condition::case_08_family_program_met ... ok
+test checks_one_condition::case_09_family_program_not_met ... ok
+test checks_one_condition::case_10_family_program_not_required ... ok
+test explains_the_required_down_payment ... ok
+test rejects_invalid_months::months_2__1 ... ok
+test rejects_invalid_months::months_1_0 ... ok
+test rejects_invalid_months::months_3_MAX_TERM_YEARS_12_1 ... ok
+test rejects_invalid_terms ... ok
+test reports_every_reason ... ok
+test validates_applications::case_01_valid ... ok
+test validates_applications::case_02_zero_down_payment ... ok
+test validates_applications::case_03_down_payment_one_cent_below_price ... ok
+test validates_applications::case_04_term_at_lower_bound ... ok
+test validates_applications::case_05_term_at_upper_bound ... ok
+test validates_applications::case_06_term_below_lower_bound ... ok
+test validates_applications::case_07_term_above_upper_bound ... ok
+test validates_applications::case_08_negative_down_payment ... ok
+test validates_applications::case_09_down_payment_equal_to_price ... ok
+test validates_applications::case_10_zero_price ... ok
+test validates_applications::case_11_every_violation_is_reported ... ok
+
+test result: ok. 37 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running tests/store.rs (target/debug/build/mortgage-lab/8fea9aebf1bec9cd/out/store-8fea9aebf1bec9cd)
+
+running 2 tests
+test updates_terms ... ok
+test handles_concurrent_reads_and_updates ... ok
+
+test result: ok. 2 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.03s
+
+   Doc-tests mortgage_lab
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+

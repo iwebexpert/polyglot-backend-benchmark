@@ -1,0 +1,2 @@
+<!-- The mortgage domain: no ASP.NET Core, no packages, only the base class library. -->
+<Project Sdk="Microsoft.NET.Sdk" />

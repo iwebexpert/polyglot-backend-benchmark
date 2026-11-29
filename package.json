@@ -1,0 +1,10 @@
+{
+  "name": "mortgage-lab",
+  "private": true,
+  "description": "npm workspaces: generated API contracts, the frontend that consumes them and cross-backend tools",
+  "workspaces": [
+    "contracts",
+    "frontend",
+    "tools"
+  ]
+}

@@ -1,0 +1,23 @@
+ Container mortgage-lab-java-tools-run-1ae50add5540 Creating 
+ Container mortgage-lab-java-tools-run-1ae50add5540 Created 
+Starting a Gradle Daemon, 2 incompatible and 6 stopped Daemons could not be reused, use --status for details
+> Task :compileJava UP-TO-DATE
+> Task :processResources UP-TO-DATE
+> Task :classes UP-TO-DATE
+> Task :compileTestJava UP-TO-DATE
+> Task :spotlessJava UP-TO-DATE
+> Task :spotlessJavaCheck UP-TO-DATE
+> Task :spotlessCheck UP-TO-DATE
+> Task :processTestResources NO-SOURCE
+> Task :testClasses UP-TO-DATE
+> Task :test UP-TO-DATE
+
+BUILD SUCCESSFUL in 2s
+6 actionable tasks: 6 up-to-date
+Consider enabling configuration cache to speed up this build: https://docs.gradle.org/9.9.1/userguide/configuration_cache_enabling.html
+tests="33" skipped="0" failures="0" errors="0"
+tests="11" skipped="0" failures="0" errors="0"
+tests="11" skipped="0" failures="0" errors="0"
+tests="12" skipped="0" failures="0" errors="0"
+tests="4" skipped="0" failures="0" errors="0"
+tests="2" skipped="0" failures="0" errors="0"

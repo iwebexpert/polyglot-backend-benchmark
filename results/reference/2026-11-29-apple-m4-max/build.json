@@ -1,0 +1,261 @@
+{
+  "repetitions": 1,
+  "backends": {
+    "go": {
+      "image": "golang:1.27.4",
+      "coldBuildMs": {
+        "median": 4854,
+        "p25": 4854,
+        "p75": 4854,
+        "min": 4854,
+        "max": 4854,
+        "n": 1
+      },
+      "incrementalBuildMs": {
+        "median": 43,
+        "p25": 43,
+        "p75": 43,
+        "min": 43,
+        "max": 43,
+        "n": 1
+      },
+      "testMs": {
+        "median": 1273,
+        "p25": 1273,
+        "p75": 1273,
+        "min": 1273,
+        "max": 1273,
+        "n": 1
+      },
+      "shippedPackages": 3,
+      "commands": {
+        "build": "go build -o /tmp/server ./cmd/server",
+        "test": "go test -count=1 ./..."
+      }
+    },
+    "nest": {
+      "image": "node:24.22.3-trixie-slim",
+      "coldBuildMs": {
+        "median": 910,
+        "p25": 910,
+        "p75": 910,
+        "min": 910,
+        "max": 910,
+        "n": 1
+      },
+      "incrementalBuildMs": {
+        "median": 880,
+        "p25": 880,
+        "p75": 880,
+        "min": 880,
+        "max": 880,
+        "n": 1
+      },
+      "testMs": {
+        "median": 616,
+        "p25": 616,
+        "p75": 616,
+        "min": 616,
+        "max": 616,
+        "n": 1
+      },
+      "shippedPackages": 115,
+      "commands": {
+        "build": "npx nest build",
+        "test": "npx vitest run"
+      }
+    },
+    "dotnet": {
+      "image": "mcr.microsoft.com/dotnet/sdk:10.0.404",
+      "coldBuildMs": {
+        "median": 1570,
+        "p25": 1570,
+        "p75": 1570,
+        "min": 1570,
+        "max": 1570,
+        "n": 1
+      },
+      "incrementalBuildMs": {
+        "median": 495,
+        "p25": 495,
+        "p75": 495,
+        "min": 495,
+        "max": 495,
+        "n": 1
+      },
+      "testMs": {
+        "median": 2523,
+        "p25": 2523,
+        "p75": 2523,
+        "min": 2523,
+        "max": 2523,
+        "n": 1
+      },
+      "shippedPackages": 3,
+      "commands": {
+        "build": "dotnet build src/MortgageLab.Api -c Release --no-restore",
+        "test": "dotnet test --no-restore"
+      }
+    },
+    "kotlin": {
+      "image": "gradle:9.9.1-jdk25-noble@sha256:f08dd054e21b26be04f62b10899dcd3e61990bf30e592a7927373aa873e40a90",
+      "coldBuildMs": {
+        "median": 6968,
+        "p25": 6968,
+        "p75": 6968,
+        "min": 6968,
+        "max": 6968,
+        "n": 1
+      },
+      "incrementalBuildMs": {
+        "median": 906,
+        "p25": 906,
+        "p75": 906,
+        "min": 906,
+        "max": 906,
+        "n": 1
+      },
+      "testMs": {
+        "median": 3587,
+        "p25": 3587,
+        "p75": 3587,
+        "min": 3587,
+        "max": 3587,
+        "n": 1
+      },
+      "shippedPackages": 56,
+      "commands": {
+        "build": "gradle bootJar --quiet",
+        "test": "gradle test --quiet"
+      }
+    },
+    "rust": {
+      "image": "rust:1.100.0-trixie",
+      "coldBuildMs": {
+        "median": 9692,
+        "p25": 9692,
+        "p75": 9692,
+        "min": 9692,
+        "max": 9692,
+        "n": 1
+      },
+      "incrementalBuildMs": {
+        "median": 2365,
+        "p25": 2365,
+        "p75": 2365,
+        "min": 2365,
+        "max": 2365,
+        "n": 1
+      },
+      "testMs": {
+        "median": 8407,
+        "p25": 8407,
+        "p75": 8407,
+        "min": 8407,
+        "max": 8407,
+        "n": 1
+      },
+      "shippedPackages": 60,
+      "commands": {
+        "build": "cargo build --release --locked",
+        "test": "cargo test --locked"
+      }
+    },
+    "java": {
+      "image": "gradle:9.9.1-jdk25-noble@sha256:f08dd054e21b26be04f62b10899dcd3e61990bf30e592a7927373aa873e40a90",
+      "coldBuildMs": {
+        "median": 3296,
+        "p25": 3296,
+        "p75": 3296,
+        "min": 3296,
+        "max": 3296,
+        "n": 1
+      },
+      "incrementalBuildMs": {
+        "median": 539,
+        "p25": 539,
+        "p75": 539,
+        "min": 539,
+        "max": 539,
+        "n": 1
+      },
+      "testMs": {
+        "median": 2537,
+        "p25": 2537,
+        "p75": 2537,
+        "min": 2537,
+        "max": 2537,
+        "n": 1
+      },
+      "shippedPackages": 51,
+      "commands": {
+        "build": "gradle bootJar --quiet",
+        "test": "gradle test -x spotlessCheck --quiet"
+      }
+    },
+    "php": {
+      "image": "mortgage-lab/php-dev:local",
+      "coldBuildMs": {
+        "median": 440,
+        "p25": 440,
+        "p75": 440,
+        "min": 440,
+        "max": 440,
+        "n": 1
+      },
+      "incrementalBuildMs": {
+        "median": 381,
+        "p25": 381,
+        "p75": 381,
+        "min": 381,
+        "max": 381,
+        "n": 1
+      },
+      "testMs": {
+        "median": 524,
+        "p25": 524,
+        "p75": 524,
+        "min": 524,
+        "max": 524,
+        "n": 1
+      },
+      "shippedPackages": 46,
+      "commands": {
+        "build": "composer dump-autoload --classmap-authoritative --no-dev && APP_ENV=prod APP_DEBUG=0 php bin/console cache:clear",
+        "test": "composer dump-autoload --quiet && vendor/bin/phpunit"
+      }
+    },
+    "python": {
+      "image": "ghcr.io/astral-sh/uv:0.13.8-python3.14-trixie-slim",
+      "coldBuildMs": {
+        "median": 675,
+        "p25": 675,
+        "p75": 675,
+        "min": 675,
+        "max": 675,
+        "n": 1
+      },
+      "incrementalBuildMs": {
+        "median": 40,
+        "p25": 40,
+        "p75": 40,
+        "min": 40,
+        "max": 40,
+        "n": 1
+      },
+      "testMs": {
+        "median": 1372,
+        "p25": 1372,
+        "p75": 1372,
+        "min": 1372,
+        "max": 1372,
+        "n": 1
+      },
+      "shippedPackages": 59,
+      "commands": {
+        "build": "UV_PROJECT_ENVIRONMENT=/tmp/prod uv sync --locked --no-dev --no-editable --compile-bytecode",
+        "test": "uv run --locked pytest"
+      }
+    }
+  }
+}

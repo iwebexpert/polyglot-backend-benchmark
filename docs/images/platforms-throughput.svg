@@ -1,0 +1,105 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="696" viewBox="0 0 900 696" role="img" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif">
+<title>Calculation throughput on the two machines</title>
+<desc>POST /api/calculate, 32 connections, req/s, median of five passes per machine. Higher is better.</desc>
+<rect width="900" height="696" fill="#fcfcfb"/>
+<text x="24" y="32" font-size="17" font-weight="600" fill="#0b0b0b">Calculation throughput on the two machines</text>
+<text x="24" y="54" font-size="13" fill="#52514e">POST /api/calculate, 32 connections, req/s, median of five passes per machine. Higher is better.</text>
+<rect x="24" y="61" width="10" height="10" rx="2" fill="#2a78d6"/>
+<text x="39" y="70" font-size="12" fill="#52514e">Go</text>
+<rect x="70.44" y="61" width="10" height="10" rx="2" fill="#eb6834"/>
+<text x="85.44" y="70" font-size="12" fill="#52514e">NestJS</text>
+<rect x="143.76" y="61" width="10" height="10" rx="2" fill="#1baf7a"/>
+<text x="158.76" y="70" font-size="12" fill="#52514e">.NET</text>
+<rect x="203.64" y="61" width="10" height="10" rx="2" fill="#eda100"/>
+<text x="218.64" y="70" font-size="12" fill="#52514e">Kotlin</text>
+<rect x="276.96" y="61" width="10" height="10" rx="2" fill="#e87ba4"/>
+<text x="291.96" y="70" font-size="12" fill="#52514e">Rust</text>
+<rect x="336.84" y="61" width="10" height="10" rx="2" fill="#008300"/>
+<text x="351.84" y="70" font-size="12" fill="#52514e">Java</text>
+<rect x="396.71999999999997" y="61" width="10" height="10" rx="2" fill="#6250d6"/>
+<text x="411.71999999999997" y="70" font-size="12" fill="#52514e">PHP</text>
+<rect x="449.88" y="61" width="10" height="10" rx="2" fill="#e34948"/>
+<text x="464.88" y="70" font-size="12" fill="#52514e">Python</text>
+<line x1="190.0" y1="86" x2="190.0" y2="654" stroke="#e4e3df" stroke-width="1"/>
+<text x="190.0" y="670" font-size="11" fill="#6f6e69" text-anchor="middle">0</text>
+<line x1="345.0" y1="86" x2="345.0" y2="654" stroke="#e4e3df" stroke-width="1"/>
+<text x="345.0" y="670" font-size="11" fill="#6f6e69" text-anchor="middle">50k</text>
+<line x1="500.0" y1="86" x2="500.0" y2="654" stroke="#e4e3df" stroke-width="1"/>
+<text x="500.0" y="670" font-size="11" fill="#6f6e69" text-anchor="middle">100k</text>
+<line x1="655.0" y1="86" x2="655.0" y2="654" stroke="#e4e3df" stroke-width="1"/>
+<text x="655.0" y="670" font-size="11" fill="#6f6e69" text-anchor="middle">150k</text>
+<line x1="810.0" y1="86" x2="810.0" y2="654" stroke="#e4e3df" stroke-width="1"/>
+<text x="810.0" y="670" font-size="11" fill="#6f6e69" text-anchor="middle">200k</text>
+<text x="178" y="153" font-size="12.5" fill="#0b0b0b" text-anchor="end">Apple M4 Max</text>
+<text x="178" y="168" font-size="11" fill="#6f6e69" text-anchor="end">2 vCPUs</text>
+<path d="M190,92 H305.61381 Q309.61381,92 309.61381,96 V102 Q309.61381,106 305.61381,106 H190 Z" fill="#2a78d6"><title>Apple M4 Max · Go: 38.6k</title></path>
+<text x="315.6" y="103" font-size="11" fill="#0b0b0b">38.6k</text>
+<path d="M190,108 H240.660285 Q244.660285,108 244.660285,112 V118 Q244.660285,122 240.660285,122 H190 Z" fill="#eb6834"><title>Apple M4 Max · NestJS: 17.6k</title></path>
+<text x="250.7" y="119" font-size="11" fill="#0b0b0b">17.6k</text>
+<path d="M190,124 H498.5668 Q502.5668,124 502.5668,128 V134 Q502.5668,138 498.5668,138 H190 Z" fill="#1baf7a"><title>Apple M4 Max · .NET: 100.8k</title></path>
+<text x="508.6" y="135" font-size="11" fill="#0b0b0b">100.8k</text>
+<path d="M190,140 H296.06829 Q300.06829,140 300.06829,144 V150 Q300.06829,154 296.06829,154 H190 Z" fill="#eda100"><title>Apple M4 Max · Kotlin: 35.5k</title></path>
+<text x="306.1" y="151" font-size="11" fill="#0b0b0b">35.5k</text>
+<path d="M190,156 H739.48454 Q743.48454,156 743.48454,160 V166 Q743.48454,170 739.48454,170 H190 Z" fill="#e87ba4"><title>Apple M4 Max · Rust: 178.5k</title></path>
+<text x="749.5" y="167" font-size="11" fill="#0b0b0b">178.5k</text>
+<path d="M190,172 H292.76896 Q296.76896,172 296.76896,176 V182 Q296.76896,186 292.76896,186 H190 Z" fill="#008300"><title>Apple M4 Max · Java: 34.4k</title></path>
+<text x="302.8" y="183" font-size="11" fill="#0b0b0b">34.4k</text>
+<path d="M190,188 H203.800975 Q207.800975,188 207.800975,192 V198 Q207.800975,202 203.800975,202 H190 Z" fill="#6250d6"><title>Apple M4 Max · PHP: 5,742</title></path>
+<text x="213.8" y="199" font-size="11" fill="#0b0b0b">5,742</text>
+<path d="M190,204 H211.86205999999999 Q215.86205999999999,204 215.86205999999999,208 V214 Q215.86205999999999,218 211.86205999999999,218 H190 Z" fill="#e34948"><title>Apple M4 Max · Python: 8,343</title></path>
+<text x="221.9" y="215" font-size="11" fill="#0b0b0b">8,343</text>
+<text x="178" y="297" font-size="12.5" fill="#0b0b0b" text-anchor="end">AMD Ryzen 7 H 255</text>
+<text x="178" y="312" font-size="11" fill="#6f6e69" text-anchor="end">2 vCPUs</text>
+<path d="M190,236 H263.266725 Q267.266725,236 267.266725,240 V246 Q267.266725,250 263.266725,250 H190 Z" fill="#2a78d6"><title>AMD Ryzen 7 H 255 · Go: 24.9k</title></path>
+<text x="273.3" y="247" font-size="11" fill="#0b0b0b">24.9k</text>
+<path d="M190,252 H211.976605 Q215.976605,252 215.976605,256 V262 Q215.976605,266 211.976605,266 H190 Z" fill="#eb6834"><title>AMD Ryzen 7 H 255 · NestJS: 8,380</title></path>
+<text x="222.0" y="263" font-size="11" fill="#0b0b0b">8,380</text>
+<path d="M190,268 H350.916435 Q354.916435,268 354.916435,272 V278 Q354.916435,282 350.916435,282 H190 Z" fill="#1baf7a"><title>AMD Ryzen 7 H 255 · .NET: 53.2k</title></path>
+<text x="360.9" y="279" font-size="11" fill="#0b0b0b">53.2k</text>
+<path d="M190,284 H252.566145 Q256.566145,284 256.566145,288 V294 Q256.566145,298 252.566145,298 H190 Z" fill="#eda100"><title>AMD Ryzen 7 H 255 · Kotlin: 21.5k</title></path>
+<text x="262.6" y="295" font-size="11" fill="#0b0b0b">21.5k</text>
+<path d="M190,300 H527.5885350000001 Q531.5885350000001,300 531.5885350000001,304 V310 Q531.5885350000001,314 527.5885350000001,314 H190 Z" fill="#e87ba4"><title>AMD Ryzen 7 H 255 · Rust: 110.2k</title></path>
+<text x="537.6" y="311" font-size="11" fill="#0b0b0b">110.2k</text>
+<path d="M190,316 H251.6797 Q255.6797,316 255.6797,320 V326 Q255.6797,330 251.6797,330 H190 Z" fill="#008300"><title>AMD Ryzen 7 H 255 · Java: 21.2k</title></path>
+<text x="261.7" y="327" font-size="11" fill="#0b0b0b">21.2k</text>
+<path d="M190,332 H196.318195 Q200.318195,332 200.318195,336 V342 Q200.318195,346 196.318195,346 H190 Z" fill="#6250d6"><title>AMD Ryzen 7 H 255 · PHP: 3,328</title></path>
+<text x="206.3" y="343" font-size="11" fill="#0b0b0b">3,328</text>
+<path d="M190,348 H202.10729 Q206.10729,348 206.10729,352 V358 Q206.10729,362 202.10729,362 H190 Z" fill="#e34948"><title>AMD Ryzen 7 H 255 · Python: 5,196</title></path>
+<text x="212.1" y="359" font-size="11" fill="#0b0b0b">5,196</text>
+<text x="178" y="441" font-size="12.5" fill="#0b0b0b" text-anchor="end">Apple M4 Max</text>
+<text x="178" y="456" font-size="11" fill="#6f6e69" text-anchor="end">1 vCPU</text>
+<path d="M190,380 H261.22274 Q265.22274,380 265.22274,384 V390 Q265.22274,394 261.22274,394 H190 Z" fill="#2a78d6"><title>Apple M4 Max · Go: 24.3k</title></path>
+<text x="271.2" y="391" font-size="11" fill="#0b0b0b">24.3k</text>
+<path d="M190,396 H240.36594 Q244.36594,396 244.36594,400 V406 Q244.36594,410 240.36594,410 H190 Z" fill="#eb6834"><title>Apple M4 Max · NestJS: 17.5k</title></path>
+<text x="250.4" y="407" font-size="11" fill="#0b0b0b">17.5k</text>
+<path d="M190,412 H370.104195 Q374.104195,412 374.104195,416 V422 Q374.104195,426 370.104195,426 H190 Z" fill="#1baf7a"><title>Apple M4 Max · .NET: 59.4k</title></path>
+<text x="380.1" y="423" font-size="11" fill="#0b0b0b">59.4k</text>
+<path d="M190,428 H244.860165 Q248.860165,428 248.860165,432 V438 Q248.860165,442 244.860165,442 H190 Z" fill="#eda100"><title>Apple M4 Max · Kotlin: 19.0k</title></path>
+<text x="254.9" y="439" font-size="11" fill="#0b0b0b">19.0k</text>
+<path d="M190,444 H496.777325 Q500.777325,444 500.777325,448 V454 Q500.777325,458 496.777325,458 H190 Z" fill="#e87ba4"><title>Apple M4 Max · Rust: 100.3k</title></path>
+<text x="506.8" y="455" font-size="11" fill="#0b0b0b">100.3k</text>
+<path d="M190,460 H242.973505 Q246.973505,460 246.973505,464 V470 Q246.973505,474 242.973505,474 H190 Z" fill="#008300"><title>Apple M4 Max · Java: 18.4k</title></path>
+<text x="253.0" y="471" font-size="11" fill="#0b0b0b">18.4k</text>
+<path d="M190,476 H196.89216 Q200.89216,476 200.89216,480 V486 Q200.89216,490 196.89216,490 H190 Z" fill="#6250d6"><title>Apple M4 Max · PHP: 3,514</title></path>
+<text x="206.9" y="487" font-size="11" fill="#0b0b0b">3,514</text>
+<path d="M190,492 H211.75759 Q215.75759,492 215.75759,496 V502 Q215.75759,506 211.75759,506 H190 Z" fill="#e34948"><title>Apple M4 Max · Python: 8,309</title></path>
+<text x="221.8" y="503" font-size="11" fill="#0b0b0b">8,309</text>
+<text x="178" y="585" font-size="12.5" fill="#0b0b0b" text-anchor="end">AMD Ryzen 7 H 255</text>
+<text x="178" y="600" font-size="11" fill="#6f6e69" text-anchor="end">1 vCPU</text>
+<path d="M190,524 H232.90021000000002 Q236.90021000000002,524 236.90021000000002,528 V534 Q236.90021000000002,538 232.90021000000002,538 H190 Z" fill="#2a78d6"><title>AMD Ryzen 7 H 255 · Go: 15.1k</title></path>
+<text x="242.9" y="535" font-size="11" fill="#0b0b0b">15.1k</text>
+<path d="M190,540 H211.79789 Q215.79789,540 215.79789,544 V550 Q215.79789,554 211.79789,554 H190 Z" fill="#eb6834"><title>AMD Ryzen 7 H 255 · NestJS: 8,322</title></path>
+<text x="221.8" y="551" font-size="11" fill="#0b0b0b">8,322</text>
+<path d="M190,556 H284.89155 Q288.89155,556 288.89155,560 V566 Q288.89155,570 284.89155,570 H190 Z" fill="#1baf7a"><title>AMD Ryzen 7 H 255 · .NET: 31.9k</title></path>
+<text x="294.9" y="567" font-size="11" fill="#0b0b0b">31.9k</text>
+<path d="M190,572 H225.342255 Q229.342255,572 229.342255,576 V582 Q229.342255,586 225.342255,586 H190 Z" fill="#eda100"><title>AMD Ryzen 7 H 255 · Kotlin: 12.7k</title></path>
+<text x="235.3" y="583" font-size="11" fill="#0b0b0b">12.7k</text>
+<path d="M190,588 H378.09304999999995 Q382.09304999999995,588 382.09304999999995,592 V598 Q382.09304999999995,602 378.09304999999995,602 H190 Z" fill="#e87ba4"><title>AMD Ryzen 7 H 255 · Rust: 62.0k</title></path>
+<text x="388.1" y="599" font-size="11" fill="#0b0b0b">62.0k</text>
+<path d="M190,604 H220.705275 Q224.705275,604 224.705275,608 V614 Q224.705275,618 220.705275,618 H190 Z" fill="#008300"><title>AMD Ryzen 7 H 255 · Java: 11.2k</title></path>
+<text x="230.7" y="615" font-size="11" fill="#0b0b0b">11.2k</text>
+<path d="M190,620 H192.90005 Q195.8001,620 195.8001,622.90005 V631.09995 Q195.8001,634 192.90005,634 H190 Z" fill="#6250d6"><title>AMD Ryzen 7 H 255 · PHP: 1,871</title></path>
+<text x="201.8" y="631" font-size="11" fill="#0b0b0b">1,871</text>
+<path d="M190,636 H201.98887 Q205.98887,636 205.98887,640 V646 Q205.98887,650 201.98887,650 H190 Z" fill="#e34948"><title>AMD Ryzen 7 H 255 · Python: 5,158</title></path>
+<text x="212.0" y="647" font-size="11" fill="#0b0b0b">5,158</text>
+</svg>

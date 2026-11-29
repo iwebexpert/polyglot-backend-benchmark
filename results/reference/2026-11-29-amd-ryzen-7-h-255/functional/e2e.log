@@ -1,0 +1,110 @@
+ Container mortgage-lab-toolbox-run-e89df41cd4c4 Creating 
+ Container mortgage-lab-toolbox-run-e89df41cd4c4 Created 
+
+> e2e
+> node e2e.mjs --json /repo/results/local/amd-preliminary/functional/e2e.json
+
+
+go (http://go:8080)
+  PASS  initial calculation shows 3 offers
+  PASS  Bank A monthly $2,398.20
+  PASS  Bank B unavailable with a readable reason
+  PASS  client rule: down payment < price
+  PASS  generated rule: termYears <= 30
+  PASS  server 422 mapped to the downPayment field
+  PASS  offers show the failure state
+  PASS  PATCH saved, canonical value shown
+  PASS  offers refetched: Bank B available at 5.5% ($2,271.16)
+  PASS  PATCH 422 shown under the Bank A rate
+  PASS  no console errors 
+
+nest (http://nest:8080)
+  PASS  initial calculation shows 3 offers
+  PASS  Bank A monthly $2,398.20
+  PASS  Bank B unavailable with a readable reason
+  PASS  client rule: down payment < price
+  PASS  generated rule: termYears <= 30
+  PASS  server 422 mapped to the downPayment field
+  PASS  offers show the failure state
+  PASS  PATCH saved, canonical value shown
+  PASS  offers refetched: Bank B available at 5.5% ($2,271.16)
+  PASS  PATCH 422 shown under the Bank A rate
+  PASS  no console errors 
+
+dotnet (http://dotnet:8080)
+  PASS  initial calculation shows 3 offers
+  PASS  Bank A monthly $2,398.20
+  PASS  Bank B unavailable with a readable reason
+  PASS  client rule: down payment < price
+  PASS  generated rule: termYears <= 30
+  PASS  server 422 mapped to the downPayment field
+  PASS  offers show the failure state
+  PASS  PATCH saved, canonical value shown
+  PASS  offers refetched: Bank B available at 5.5% ($2,271.16)
+  PASS  PATCH 422 shown under the Bank A rate
+  PASS  no console errors 
+
+kotlin (http://kotlin:8080)
+  PASS  initial calculation shows 3 offers
+  PASS  Bank A monthly $2,398.20
+  PASS  Bank B unavailable with a readable reason
+  PASS  client rule: down payment < price
+  PASS  generated rule: termYears <= 30
+  PASS  server 422 mapped to the downPayment field
+  PASS  offers show the failure state
+  PASS  PATCH saved, canonical value shown
+  PASS  offers refetched: Bank B available at 5.5% ($2,271.16)
+  PASS  PATCH 422 shown under the Bank A rate
+  PASS  no console errors 
+
+rust (http://rust:8080)
+  PASS  initial calculation shows 3 offers
+  PASS  Bank A monthly $2,398.20
+  PASS  Bank B unavailable with a readable reason
+  PASS  client rule: down payment < price
+  PASS  generated rule: termYears <= 30
+  PASS  server 422 mapped to the downPayment field
+  PASS  offers show the failure state
+  PASS  PATCH saved, canonical value shown
+  PASS  offers refetched: Bank B available at 5.5% ($2,271.16)
+  PASS  PATCH 422 shown under the Bank A rate
+  PASS  no console errors 
+
+java (http://java:8080)
+  PASS  initial calculation shows 3 offers
+  PASS  Bank A monthly $2,398.20
+  PASS  Bank B unavailable with a readable reason
+  PASS  client rule: down payment < price
+  PASS  generated rule: termYears <= 30
+  PASS  server 422 mapped to the downPayment field
+  PASS  offers show the failure state
+  PASS  PATCH saved, canonical value shown
+  PASS  offers refetched: Bank B available at 5.5% ($2,271.16)
+  PASS  PATCH 422 shown under the Bank A rate
+  PASS  no console errors 
+
+php (http://php:8080)
+  PASS  initial calculation shows 3 offers
+  PASS  Bank A monthly $2,398.20
+  PASS  Bank B unavailable with a readable reason
+  PASS  client rule: down payment < price
+  PASS  generated rule: termYears <= 30
+  PASS  server 422 mapped to the downPayment field
+  PASS  offers show the failure state
+  PASS  PATCH saved, canonical value shown
+  PASS  offers refetched: Bank B available at 5.5% ($2,271.16)
+  PASS  PATCH 422 shown under the Bank A rate
+  PASS  no console errors 
+
+python (http://python:8080)
+  PASS  initial calculation shows 3 offers
+  PASS  Bank A monthly $2,398.20
+  PASS  Bank B unavailable with a readable reason
+  PASS  client rule: down payment < price
+  PASS  generated rule: termYears <= 30
+  PASS  server 422 mapped to the downPayment field
+  PASS  offers show the failure state
+  PASS  PATCH saved, canonical value shown
+  PASS  offers refetched: Bank B available at 5.5% ($2,271.16)
+  PASS  PATCH 422 shown under the Bank A rate
+  PASS  no console errors 

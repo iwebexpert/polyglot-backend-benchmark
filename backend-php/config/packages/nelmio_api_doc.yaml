@@ -1,0 +1,21 @@
+nelmio_api_doc:
+    documentation:
+        openapi: 3.1.0
+        info:
+            title: Mortgage Lab API (PHP)
+            description: Experimental mortgage calculator. All bank programs are fictional.
+            version: 0.1.0
+        tags:
+            - name: Calculator
+            - name: Programs
+    areas:
+        default:
+            path_patterns: ['^/api/']
+    # Component names of the response DTOs. Nested models first: Nelmio names a model when it
+    # first meets it, so an alias listed after a model that contains it would come too late.
+    models:
+        names:
+            - { alias: Payment, type: App\Api\Contract\PaymentDto }
+            - { alias: Reason, type: App\Api\Contract\ReasonDto }
+            - { alias: Offer, type: App\Api\Contract\OfferDto }
+            - { alias: Program, type: App\Api\Contract\ProgramDto }

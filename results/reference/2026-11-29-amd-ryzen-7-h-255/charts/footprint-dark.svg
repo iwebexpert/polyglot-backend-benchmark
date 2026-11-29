@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="408" viewBox="0 0 900 408" role="img" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif">
+<title>Production image size</title>
+<desc>MB, uncompressed (docker image inspect). Lower is better.</desc>
+<rect width="900" height="408" fill="#1a1a19"/>
+<text x="24" y="32" font-size="17" font-weight="600" fill="#f0efec">Production image size</text>
+<text x="24" y="54" font-size="13" fill="#c3c2b7">MB, uncompressed (docker image inspect). Lower is better.</text>
+<rect x="24" y="61" width="10" height="10" rx="2" fill="#3987e5"/>
+<text x="39" y="70" font-size="12" fill="#c3c2b7">Go</text>
+<rect x="70.44" y="61" width="10" height="10" rx="2" fill="#d95926"/>
+<text x="85.44" y="70" font-size="12" fill="#c3c2b7">NestJS</text>
+<rect x="143.76" y="61" width="10" height="10" rx="2" fill="#199e70"/>
+<text x="158.76" y="70" font-size="12" fill="#c3c2b7">.NET</text>
+<rect x="203.64" y="61" width="10" height="10" rx="2" fill="#c98500"/>
+<text x="218.64" y="70" font-size="12" fill="#c3c2b7">Kotlin</text>
+<rect x="276.96" y="61" width="10" height="10" rx="2" fill="#d55181"/>
+<text x="291.96" y="70" font-size="12" fill="#c3c2b7">Rust</text>
+<rect x="336.84" y="61" width="10" height="10" rx="2" fill="#0ca30c"/>
+<text x="351.84" y="70" font-size="12" fill="#c3c2b7">Java</text>
+<rect x="396.71999999999997" y="61" width="10" height="10" rx="2" fill="#9085e9"/>
+<text x="411.71999999999997" y="70" font-size="12" fill="#c3c2b7">PHP</text>
+<rect x="449.88" y="61" width="10" height="10" rx="2" fill="#e66767"/>
+<text x="464.88" y="70" font-size="12" fill="#c3c2b7">Python</text>
+<line x1="190.0" y1="86" x2="190.0" y2="366" stroke="#383835" stroke-width="1"/>
+<text x="190.0" y="382" font-size="11" fill="#9a998f" text-anchor="middle">0</text>
+<line x1="396.7" y1="86" x2="396.7" y2="366" stroke="#383835" stroke-width="1"/>
+<text x="396.7" y="382" font-size="11" fill="#9a998f" text-anchor="middle">200</text>
+<line x1="603.3" y1="86" x2="603.3" y2="366" stroke="#383835" stroke-width="1"/>
+<text x="603.3" y="382" font-size="11" fill="#9a998f" text-anchor="middle">400</text>
+<line x1="810.0" y1="86" x2="810.0" y2="366" stroke="#383835" stroke-width="1"/>
+<text x="810.0" y="382" font-size="11" fill="#9a998f" text-anchor="middle">600</text>
+<text x="178" y="159" font-size="12.5" fill="#f0efec" text-anchor="end">Image</text>
+<path d="M190,92 H198.74960973333333 Q202.74960973333333,92 202.74960973333333,96 V102 Q202.74960973333333,106 198.74960973333333,106 H190 Z" fill="#3987e5"><title>Image · Go: 12.3 MB</title></path>
+<text x="208.7" y="103" font-size="11" fill="#f0efec">12.3 MB</text>
+<path d="M190,108 H651.1077932000001 Q655.1077932000001,108 655.1077932000001,112 V118 Q655.1077932000001,122 651.1077932000001,122 H190 Z" fill="#d95926"><title>Image · NestJS: 450 MB</title></path>
+<text x="661.1" y="119" font-size="11" fill="#f0efec">450 MB</text>
+<path d="M190,124 H378.9260933666667 Q382.9260933666667,124 382.9260933666667,128 V134 Q382.9260933666667,138 378.9260933666667,138 H190 Z" fill="#199e70"><title>Image · .NET: 187 MB</title></path>
+<text x="388.9" y="135" font-size="11" fill="#f0efec">187 MB</text>
+<path d="M190,140 H717.2220005666667 Q721.2220005666667,140 721.2220005666667,144 V150 Q721.2220005666667,154 717.2220005666667,154 H190 Z" fill="#c98500"><title>Image · Kotlin: 514 MB</title></path>
+<text x="727.2" y="151" font-size="11" fill="#f0efec">514 MB</text>
+<path d="M190,156 H234.97027013333332 Q238.97027013333332,156 238.97027013333332,160 V166 Q238.97027013333332,170 234.97027013333332,170 H190 Z" fill="#d55181"><title>Image · Rust: 47.4 MB</title></path>
+<text x="245.0" y="167" font-size="11" fill="#f0efec">47.4 MB</text>
+<path d="M190,172 H705.0701504 Q709.0701504,172 709.0701504,176 V182 Q709.0701504,186 705.0701504,186 H190 Z" fill="#0ca30c"><title>Image · Java: 502 MB</title></path>
+<text x="715.1" y="183" font-size="11" fill="#f0efec">502 MB</text>
+<path d="M190,188 H556.9387707999999 Q560.9387707999999,188 560.9387707999999,192 V198 Q560.9387707999999,202 556.9387707999999,202 H190 Z" fill="#9085e9"><title>Image · PHP: 359 MB</title></path>
+<text x="566.9" y="199" font-size="11" fill="#f0efec">359 MB</text>
+<path d="M190,204 H499.8908368666667 Q503.8908368666667,204 503.8908368666667,208 V214 Q503.8908368666667,218 499.8908368666667,218 H190 Z" fill="#e66767"><title>Image · Python: 304 MB</title></path>
+<text x="509.9" y="215" font-size="11" fill="#f0efec">304 MB</text>
+<text x="178" y="303" font-size="12.5" fill="#f0efec" text-anchor="end">Application artifact</text>
+<path d="M190,236 H194.94350826666667 Q198.94350826666667,236 198.94350826666667,240 V246 Q198.94350826666667,250 194.94350826666667,250 H190 Z" fill="#3987e5"><title>Application artifact · Go: 8.7 MB</title></path>
+<text x="204.9" y="247" font-size="11" fill="#f0efec">8.7 MB</text>
+<path d="M190,252 H252.52391783333331 Q256.5239178333333,252 256.5239178333333,256 V262 Q256.5239178333333,266 252.52391783333331,266 H190 Z" fill="#d95926"><title>Application artifact · NestJS: 64.4 MB</title></path>
+<text x="262.5" y="263" font-size="11" fill="#f0efec">64.4 MB</text>
+<path d="M190,268 H191.51115286666666 Q193.02230573333333,268 193.02230573333333,269.5111528666667 V280.4888471333333 Q193.02230573333333,282 191.51115286666666,282 H190 Z" fill="#199e70"><title>Application artifact · .NET: 2.9 MB</title></path>
+<text x="199.0" y="279" font-size="11" fill="#f0efec">2.9 MB</text>
+<path d="M190,284 H219.53065193333333 Q223.53065193333333,284 223.53065193333333,288 V294 Q223.53065193333333,298 219.53065193333333,298 H190 Z" fill="#c98500"><title>Application artifact · Kotlin: 32.4 MB</title></path>
+<text x="229.5" y="295" font-size="11" fill="#f0efec">32.4 MB</text>
+<path d="M190,300 H191.70453706666666 Q193.40907413333332,300 193.40907413333332,301.70453706666666 V312.29546293333334 Q193.40907413333332,314 191.70453706666666,314 H190 Z" fill="#d55181"><title>Application artifact · Rust: 3.3 MB</title></path>
+<text x="199.4" y="311" font-size="11" fill="#f0efec">3.3 MB</text>
+<path d="M190,316 H213.12088733333334 Q217.12088733333334,316 217.12088733333334,320 V326 Q217.12088733333334,330 213.12088733333334,330 H190 Z" fill="#0ca30c"><title>Application artifact · Java: 26.2 MB</title></path>
+<text x="223.1" y="327" font-size="11" fill="#f0efec">26.2 MB</text>
+<path d="M190,332 H216.2408224 Q220.2408224,332 220.2408224,336 V342 Q220.2408224,346 216.2408224,346 H190 Z" fill="#9085e9"><title>Application artifact · PHP: 29.3 MB</title></path>
+<text x="226.2" y="343" font-size="11" fill="#f0efec">29.3 MB</text>
+<path d="M190,348 H273.7571890666667 Q277.7571890666667,348 277.7571890666667,352 V358 Q277.7571890666667,362 273.7571890666667,362 H190 Z" fill="#e66767"><title>Application artifact · Python: 84.9 MB</title></path>
+<text x="283.8" y="359" font-size="11" fill="#f0efec">84.9 MB</text>
+</svg>

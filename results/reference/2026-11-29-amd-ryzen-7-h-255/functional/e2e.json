@@ -1,0 +1,370 @@
+{
+  "go": [
+    {
+      "title": "initial calculation shows 3 offers",
+      "passed": true
+    },
+    {
+      "title": "Bank A monthly $2,398.20",
+      "passed": true
+    },
+    {
+      "title": "Bank B unavailable with a readable reason",
+      "passed": true
+    },
+    {
+      "title": "client rule: down payment < price",
+      "passed": true
+    },
+    {
+      "title": "generated rule: termYears <= 30",
+      "passed": true
+    },
+    {
+      "title": "server 422 mapped to the downPayment field",
+      "passed": true
+    },
+    {
+      "title": "offers show the failure state",
+      "passed": true
+    },
+    {
+      "title": "PATCH saved, canonical value shown",
+      "passed": true
+    },
+    {
+      "title": "offers refetched: Bank B available at 5.5% ($2,271.16)",
+      "passed": true
+    },
+    {
+      "title": "PATCH 422 shown under the Bank A rate",
+      "passed": true
+    },
+    {
+      "title": "no console errors",
+      "passed": true
+    }
+  ],
+  "nest": [
+    {
+      "title": "initial calculation shows 3 offers",
+      "passed": true
+    },
+    {
+      "title": "Bank A monthly $2,398.20",
+      "passed": true
+    },
+    {
+      "title": "Bank B unavailable with a readable reason",
+      "passed": true
+    },
+    {
+      "title": "client rule: down payment < price",
+      "passed": true
+    },
+    {
+      "title": "generated rule: termYears <= 30",
+      "passed": true
+    },
+    {
+      "title": "server 422 mapped to the downPayment field",
+      "passed": true
+    },
+    {
+      "title": "offers show the failure state",
+      "passed": true
+    },
+    {
+      "title": "PATCH saved, canonical value shown",
+      "passed": true
+    },
+    {
+      "title": "offers refetched: Bank B available at 5.5% ($2,271.16)",
+      "passed": true
+    },
+    {
+      "title": "PATCH 422 shown under the Bank A rate",
+      "passed": true
+    },
+    {
+      "title": "no console errors",
+      "passed": true
+    }
+  ],
+  "dotnet": [
+    {
+      "title": "initial calculation shows 3 offers",
+      "passed": true
+    },
+    {
+      "title": "Bank A monthly $2,398.20",
+      "passed": true
+    },
+    {
+      "title": "Bank B unavailable with a readable reason",
+      "passed": true
+    },
+    {
+      "title": "client rule: down payment < price",
+      "passed": true
+    },
+    {
+      "title": "generated rule: termYears <= 30",
+      "passed": true
+    },
+    {
+      "title": "server 422 mapped to the downPayment field",
+      "passed": true
+    },
+    {
+      "title": "offers show the failure state",
+      "passed": true
+    },
+    {
+      "title": "PATCH saved, canonical value shown",
+      "passed": true
+    },
+    {
+      "title": "offers refetched: Bank B available at 5.5% ($2,271.16)",
+      "passed": true
+    },
+    {
+      "title": "PATCH 422 shown under the Bank A rate",
+      "passed": true
+    },
+    {
+      "title": "no console errors",
+      "passed": true
+    }
+  ],
+  "kotlin": [
+    {
+      "title": "initial calculation shows 3 offers",
+      "passed": true
+    },
+    {
+      "title": "Bank A monthly $2,398.20",
+      "passed": true
+    },
+    {
+      "title": "Bank B unavailable with a readable reason",
+      "passed": true
+    },
+    {
+      "title": "client rule: down payment < price",
+      "passed": true
+    },
+    {
+      "title": "generated rule: termYears <= 30",
+      "passed": true
+    },
+    {
+      "title": "server 422 mapped to the downPayment field",
+      "passed": true
+    },
+    {
+      "title": "offers show the failure state",
+      "passed": true
+    },
+    {
+      "title": "PATCH saved, canonical value shown",
+      "passed": true
+    },
+    {
+      "title": "offers refetched: Bank B available at 5.5% ($2,271.16)",
+      "passed": true
+    },
+    {
+      "title": "PATCH 422 shown under the Bank A rate",
+      "passed": true
+    },
+    {
+      "title": "no console errors",
+      "passed": true
+    }
+  ],
+  "rust": [
+    {
+      "title": "initial calculation shows 3 offers",
+      "passed": true
+    },
+    {
+      "title": "Bank A monthly $2,398.20",
+      "passed": true
+    },
+    {
+      "title": "Bank B unavailable with a readable reason",
+      "passed": true
+    },
+    {
+      "title": "client rule: down payment < price",
+      "passed": true
+    },
+    {
+      "title": "generated rule: termYears <= 30",
+      "passed": true
+    },
+    {
+      "title": "server 422 mapped to the downPayment field",
+      "passed": true
+    },
+    {
+      "title": "offers show the failure state",
+      "passed": true
+    },
+    {
+      "title": "PATCH saved, canonical value shown",
+      "passed": true
+    },
+    {
+      "title": "offers refetched: Bank B available at 5.5% ($2,271.16)",
+      "passed": true
+    },
+    {
+      "title": "PATCH 422 shown under the Bank A rate",
+      "passed": true
+    },
+    {
+      "title": "no console errors",
+      "passed": true
+    }
+  ],
+  "java": [
+    {
+      "title": "initial calculation shows 3 offers",
+      "passed": true
+    },
+    {
+      "title": "Bank A monthly $2,398.20",
+      "passed": true
+    },
+    {
+      "title": "Bank B unavailable with a readable reason",
+      "passed": true
+    },
+    {
+      "title": "client rule: down payment < price",
+      "passed": true
+    },
+    {
+      "title": "generated rule: termYears <= 30",
+      "passed": true
+    },
+    {
+      "title": "server 422 mapped to the downPayment field",
+      "passed": true
+    },
+    {
+      "title": "offers show the failure state",
+      "passed": true
+    },
+    {
+      "title": "PATCH saved, canonical value shown",
+      "passed": true
+    },
+    {
+      "title": "offers refetched: Bank B available at 5.5% ($2,271.16)",
+      "passed": true
+    },
+    {
+      "title": "PATCH 422 shown under the Bank A rate",
+      "passed": true
+    },
+    {
+      "title": "no console errors",
+      "passed": true
+    }
+  ],
+  "php": [
+    {
+      "title": "initial calculation shows 3 offers",
+      "passed": true
+    },
+    {
+      "title": "Bank A monthly $2,398.20",
+      "passed": true
+    },
+    {
+      "title": "Bank B unavailable with a readable reason",
+      "passed": true
+    },
+    {
+      "title": "client rule: down payment < price",
+      "passed": true
+    },
+    {
+      "title": "generated rule: termYears <= 30",
+      "passed": true
+    },
+    {
+      "title": "server 422 mapped to the downPayment field",
+      "passed": true
+    },
+    {
+      "title": "offers show the failure state",
+      "passed": true
+    },
+    {
+      "title": "PATCH saved, canonical value shown",
+      "passed": true
+    },
+    {
+      "title": "offers refetched: Bank B available at 5.5% ($2,271.16)",
+      "passed": true
+    },
+    {
+      "title": "PATCH 422 shown under the Bank A rate",
+      "passed": true
+    },
+    {
+      "title": "no console errors",
+      "passed": true
+    }
+  ],
+  "python": [
+    {
+      "title": "initial calculation shows 3 offers",
+      "passed": true
+    },
+    {
+      "title": "Bank A monthly $2,398.20",
+      "passed": true
+    },
+    {
+      "title": "Bank B unavailable with a readable reason",
+      "passed": true
+    },
+    {
+      "title": "client rule: down payment < price",
+      "passed": true
+    },
+    {
+      "title": "generated rule: termYears <= 30",
+      "passed": true
+    },
+    {
+      "title": "server 422 mapped to the downPayment field",
+      "passed": true
+    },
+    {
+      "title": "offers show the failure state",
+      "passed": true
+    },
+    {
+      "title": "PATCH saved, canonical value shown",
+      "passed": true
+    },
+    {
+      "title": "offers refetched: Bank B available at 5.5% ($2,271.16)",
+      "passed": true
+    },
+    {
+      "title": "PATCH 422 shown under the Bank A rate",
+      "passed": true
+    },
+    {
+      "title": "no console errors",
+      "passed": true
+    }
+  ]
+}

@@ -1,0 +1,666 @@
+{
+  "config": {
+    "runs": 1,
+    "warmupSeconds": 2,
+    "samples": 7,
+    "minSampleMs": 100,
+    "annuities": 1000,
+    "applications": 1000,
+    "seed": 7
+  },
+  "cpuset": "4-7",
+  "threads": 4,
+  "memory": "1g",
+  "expectedChecksums": {
+    "annuity_single": "2528.27|510177.20",
+    "annuity_batch": "13370205.70|1648420640.35",
+    "offers_batch": "17591131.56|1282|2284",
+    "offers_parallel": "17591131.56|1282|2284"
+  },
+  "backends": {
+    "go": [
+      {
+        "cpus": 4,
+        "library": "github.com/shopspring/decimal v1.6.0",
+        "runtime": "go1.27.4 linux/arm64",
+        "sink": "1009807.38",
+        "workloads": [
+          {
+            "name": "annuity_single",
+            "threads": 1,
+            "opsPerRep": 1,
+            "reps": 8192,
+            "nsPerOp": [
+              18671.585083007812,
+              18923.934936523438,
+              18861.404418945312,
+              18790.252685546875,
+              18729.298828125,
+              18554.250122070312,
+              18644.47021484375
+            ],
+            "allocBytesPerOp": 22679.6875,
+            "checksum": "2528.27|510177.20"
+          },
+          {
+            "name": "annuity_batch",
+            "threads": 1,
+            "opsPerRep": 1000,
+            "reps": 16,
+            "nsPerOp": [
+              10136.8073125,
+              10132.8203125,
+              10339.401,
+              10384.69275,
+              10235.08075,
+              10129.346375,
+              10145.9349375
+            ],
+            "allocBytesPerOp": 14892.636357142857,
+            "checksum": "13370205.70|1648420640.35"
+          },
+          {
+            "name": "offers_batch",
+            "threads": 1,
+            "opsPerRep": 1000,
+            "reps": 8,
+            "nsPerOp": [
+              16315.948,
+              16233.703125,
+              16420.15625,
+              16471.307375,
+              16005.77075,
+              16131.90625,
+              15943.234375
+            ],
+            "allocBytesPerOp": 20631.073428571428,
+            "checksum": "17591131.56|1282|2284"
+          },
+          {
+            "name": "offers_parallel",
+            "threads": 4,
+            "opsPerRep": 1000,
+            "reps": 4,
+            "nsPerOp": [
+              9236.2786875,
+              8883.0625,
+              9152.45575,
+              9317.0234375,
+              9346.7109375,
+              9473.58075,
+              9016.5676875
+            ],
+            "allocBytesPerOp": null,
+            "checksum": "17591131.56|1282|2284"
+          }
+        ],
+        "foreignCpuCores": 0,
+        "durationMs": 13500
+      }
+    ],
+    "nest": [
+      {
+        "runtime": "Node.js v24.22.3 linux/arm64",
+        "library": "decimal.js 10.6.0 (precision 60)",
+        "cpus": 4,
+        "workloads": [
+          {
+            "name": "annuity_single",
+            "threads": 1,
+            "opsPerRep": 1,
+            "reps": 8192,
+            "nsPerOp": [
+              14944.778442382845,
+              14689.24462890625,
+              14646.102905273461,
+              14749.064208984364,
+              14790.359497070305,
+              14949.788452148448,
+              14838.068725585907
+            ],
+            "allocBytesPerOp": null,
+            "checksum": "2528.27|510177.20"
+          },
+          {
+            "name": "annuity_batch",
+            "threads": 1,
+            "opsPerRep": 1000,
+            "reps": 8,
+            "nsPerOp": [
+              12782.729250000102,
+              12835.973999999964,
+              12815.479125000023,
+              12911.338499999942,
+              12910.364624999942,
+              12863.994875000004,
+              12920.984374999989
+            ],
+            "allocBytesPerOp": null,
+            "checksum": "13370205.70|1648420640.35"
+          },
+          {
+            "name": "offers_batch",
+            "threads": 1,
+            "opsPerRep": 1000,
+            "reps": 8,
+            "nsPerOp": [
+              17108.47912500003,
+              17016.479124999933,
+              16922.609375000095,
+              17055.56774999991,
+              17095.557375,
+              17180.99475000008,
+              17128.755250000042
+            ],
+            "allocBytesPerOp": null,
+            "checksum": "17591131.56|1282|2284"
+          },
+          {
+            "name": "offers_parallel",
+            "threads": 4,
+            "opsPerRep": 1000,
+            "reps": 8,
+            "nsPerOp": [
+              5682.0442812500005,
+              5431.1653437500245,
+              5491.787749999958,
+              5573.114562499995,
+              5482.403656250028,
+              5404.701812500036,
+              5298.154937499987
+            ],
+            "allocBytesPerOp": null,
+            "checksum": "17591131.56|1282|2284"
+          }
+        ],
+        "sink": "1009807.38",
+        "foreignCpuCores": 0,
+        "durationMs": 13086
+      }
+    ],
+    "dotnet": [
+      {
+        "runtime": ".NET 10.0.15 linux-arm64",
+        "library": "System.Decimal (96-bit, built in)",
+        "cpus": 4,
+        "gc": "workstation",
+        "workloads": [
+          {
+            "name": "annuity_single",
+            "threads": 1,
+            "opsPerRep": 1,
+            "reps": 262144,
+            "nsPerOp": [
+              561.2674713134766,
+              532.9978942871094,
+              538.1210327148438,
+              537.8379821777344,
+              552.6996612548828,
+              535.0818634033203,
+              534.6683502197266
+            ],
+            "allocBytesPerOp": 64.00023106166294,
+            "checksum": "2528.27|510177.20"
+          },
+          {
+            "name": "annuity_batch",
+            "threads": 1,
+            "opsPerRep": 1000,
+            "reps": 256,
+            "nsPerOp": [
+              507.880078125,
+              509.88398437500007,
+              507.4109375,
+              504.365234375,
+              507.203125,
+              505.18515625000003,
+              508.66875
+            ],
+            "allocBytesPerOp": 64.00023660714285,
+            "checksum": "13370205.70|1648420640.35"
+          },
+          {
+            "name": "offers_batch",
+            "threads": 1,
+            "opsPerRep": 1000,
+            "reps": 128,
+            "nsPerOp": [
+              1193.43671875,
+              1198.8921875,
+              1201.3046875,
+              1207.20390625,
+              1201.634375,
+              1198.40859375,
+              1193.60703125
+            ],
+            "allocBytesPerOp": 1861.9349642857144,
+            "checksum": "17591131.56|1282|2284"
+          },
+          {
+            "name": "offers_parallel",
+            "threads": 4,
+            "opsPerRep": 1000,
+            "reps": 128,
+            "nsPerOp": [
+              385.4958984375,
+              383.61796875,
+              385.5734375,
+              396.3220703125,
+              385.35859375,
+              384.0537109375,
+              384.1556640625
+            ],
+            "allocBytesPerOp": null,
+            "checksum": "17591131.56|1282|2284"
+          }
+        ],
+        "sink": "1009807.38",
+        "foreignCpuCores": 0,
+        "durationMs": 13851
+      }
+    ],
+    "kotlin": [
+      {
+        "runtime": "OpenJDK 64-Bit Server VM 25.0.5+8-LTS (Kotlin 2.4.21) Linux/aarch64",
+        "library": "java.math.BigDecimal (arbitrary precision, JDK)",
+        "cpus": 4,
+        "gc": "Copy, MarkSweepCompact",
+        "workloads": [
+          {
+            "name": "annuity_single",
+            "threads": 1,
+            "opsPerRep": 1,
+            "reps": 4096,
+            "nsPerOp": [
+              39385.1318359375,
+              39109.4970703125,
+              38623.992919921875,
+              39052.714111328125,
+              39567.4033203125,
+              39897.755859375,
+              39251.007080078125
+            ],
+            "allocBytesPerOp": 117736,
+            "checksum": "2528.27|510177.20"
+          },
+          {
+            "name": "annuity_batch",
+            "threads": 1,
+            "opsPerRep": 1000,
+            "reps": 8,
+            "nsPerOp": [
+              17975.395875,
+              17707.760375,
+              17614.885375,
+              17441.890625,
+              17758.8125,
+              18084.0625,
+              17759.13025
+            ],
+            "allocBytesPerOp": 51427.088,
+            "checksum": "13370205.70|1648420640.35"
+          },
+          {
+            "name": "offers_batch",
+            "threads": 1,
+            "opsPerRep": 1000,
+            "reps": 8,
+            "nsPerOp": [
+              21587.578125,
+              21819.65625,
+              21361.97925,
+              21542.1615,
+              21155.349,
+              21288.823,
+              21343.119875
+            ],
+            "allocBytesPerOp": 65116.233714285714,
+            "checksum": "17591131.56|1282|2284"
+          },
+          {
+            "name": "offers_parallel",
+            "threads": 4,
+            "opsPerRep": 1000,
+            "reps": 4,
+            "nsPerOp": [
+              7644.546875,
+              7651.421875,
+              7546.16925,
+              7576.3671875,
+              7536.8854375,
+              7602.776,
+              7586.8229375
+            ],
+            "allocBytesPerOp": null,
+            "checksum": "17591131.56|1282|2284"
+          }
+        ],
+        "sink": "1009807.38",
+        "foreignCpuCores": 0,
+        "durationMs": 13621
+      }
+    ],
+    "rust": [
+      {
+        "cpus": 4,
+        "gc": "none (ownership, no garbage collector)",
+        "library": "rust_decimal 1.43 (96-bit, fixed size)",
+        "runtime": "Rust 1.100 linux/aarch64",
+        "workloads": [
+          {
+            "allocBytesPerOp": 0,
+            "checksum": "2528.27|510177.20",
+            "name": "annuity_single",
+            "nsPerOp": [
+              613.5919914245605,
+              613.9111518859863,
+              614.69189453125,
+              616.192024230957,
+              617.6177673339844,
+              613.748233795166,
+              616.7006492614746
+            ],
+            "opsPerRep": 1,
+            "reps": 262144,
+            "threads": 1
+          },
+          {
+            "allocBytesPerOp": 0,
+            "checksum": "13370205.70|1648420640.35",
+            "name": "annuity_batch",
+            "nsPerOp": [
+              581.43896484375,
+              575.859375,
+              580.52587890625,
+              578.86490625,
+              581.2760390625,
+              580.137859375,
+              578.26530078125
+            ],
+            "opsPerRep": 1000,
+            "reps": 256,
+            "threads": 1
+          },
+          {
+            "allocBytesPerOp": 668.693,
+            "checksum": "17591131.56|1282|2284",
+            "name": "offers_batch",
+            "nsPerOp": [
+              991.10546875,
+              992.706703125,
+              1011.521484375,
+              1011.6119765625,
+              993.6529921875,
+              994.184890625,
+              1003.4140625
+            ],
+            "opsPerRep": 1000,
+            "reps": 128,
+            "threads": 1
+          },
+          {
+            "allocBytesPerOp": null,
+            "checksum": "17591131.56|1282|2284",
+            "name": "offers_parallel",
+            "nsPerOp": [
+              276.55574609375,
+              276.292970703125,
+              276.312419921875,
+              276.195068359375,
+              276.30509375,
+              276.2381171875,
+              278.263916015625
+            ],
+            "opsPerRep": 1000,
+            "reps": 128,
+            "threads": 4
+          }
+        ],
+        "foreignCpuCores": 0,
+        "durationMs": 13391
+      }
+    ],
+    "java": [
+      {
+        "runtime": "OpenJDK 64-Bit Server VM 25.0.5+8-LTS (Java 25) Linux/aarch64",
+        "library": "java.math.BigDecimal (arbitrary precision, JDK)",
+        "cpus": 4,
+        "gc": "Copy, MarkSweepCompact",
+        "workloads": [
+          {
+            "name": "annuity_single",
+            "threads": 1,
+            "opsPerRep": 1,
+            "reps": 4096,
+            "nsPerOp": [
+              38641.41845703125,
+              38757.965087890625,
+              38860.85009765625,
+              38164.01171875,
+              38097.1171875,
+              38398.040771484375,
+              38813.588623046875
+            ],
+            "allocBytesPerOp": 117704,
+            "checksum": "2528.27|510177.20"
+          },
+          {
+            "name": "annuity_batch",
+            "threads": 1,
+            "opsPerRep": 1000,
+            "reps": 8,
+            "nsPerOp": [
+              17474.354125,
+              17461.369875,
+              17695.74475,
+              17410.583375,
+              17740.083375,
+              17497.1355,
+              17441.6145
+            ],
+            "allocBytesPerOp": 51427.088,
+            "checksum": "13370205.70|1648420640.35"
+          },
+          {
+            "name": "offers_batch",
+            "threads": 1,
+            "opsPerRep": 1000,
+            "reps": 8,
+            "nsPerOp": [
+              21680.854125,
+              21874.96875,
+              21653.5885,
+              21633.401125,
+              21739.14575,
+              21639.68225,
+              21664.427125
+            ],
+            "allocBytesPerOp": 67432.93028571429,
+            "checksum": "17591131.56|1282|2284"
+          },
+          {
+            "name": "offers_parallel",
+            "threads": 4,
+            "opsPerRep": 1000,
+            "reps": 4,
+            "nsPerOp": [
+              7752.46875,
+              7828.841125,
+              7740.2448125,
+              7717.33075,
+              7748.4479375,
+              7778.671875,
+              7816.3958125
+            ],
+            "allocBytesPerOp": null,
+            "checksum": "17591131.56|1282|2284"
+          }
+        ],
+        "sink": "1009807.38",
+        "foreignCpuCores": 0,
+        "durationMs": 13621
+      }
+    ],
+    "php": [
+      {
+        "runtime": "PHP 8.5.12 linux/aarch64 (ZTS, OPcache on, JIT off)",
+        "library": "BcMath\\Number (ext-bcmath 8.5.12, arbitrary precision)",
+        "cpus": 4,
+        "gc": "reference counting + cycle collector (Zend engine)",
+        "workloads": [
+          {
+            "name": "annuity_single",
+            "threads": 1,
+            "opsPerRep": 1,
+            "reps": 1024,
+            "nsPerOp": [
+              100111.328125,
+              99518.7587890625,
+              99221.7197265625,
+              99845.2958984375,
+              99266.11328125,
+              98840.1689453125,
+              99806.9658203125
+            ],
+            "allocBytesPerOp": null,
+            "checksum": "2528.27|510177.20"
+          },
+          {
+            "name": "annuity_batch",
+            "threads": 1,
+            "opsPerRep": 1000,
+            "reps": 4,
+            "nsPerOp": [
+              30213.948,
+              30191.53125,
+              30384.40625,
+              30122.5,
+              30155.72925,
+              30389.31275,
+              30261.46875
+            ],
+            "allocBytesPerOp": null,
+            "checksum": "13370205.70|1648420640.35"
+          },
+          {
+            "name": "offers_batch",
+            "threads": 1,
+            "opsPerRep": 1000,
+            "reps": 4,
+            "nsPerOp": [
+              36076.22925,
+              36134.625,
+              36332.35425,
+              36025.20825,
+              36197.51025,
+              36186.54175,
+              36432.47925
+            ],
+            "allocBytesPerOp": null,
+            "checksum": "17591131.56|1282|2284"
+          },
+          {
+            "name": "offers_parallel",
+            "threads": 4,
+            "opsPerRep": 1000,
+            "reps": 4,
+            "nsPerOp": [
+              9938.65625,
+              9977.984375,
+              10088.1301875,
+              10042.3125625,
+              9987.89325,
+              10127.885375,
+              9987.7578125
+            ],
+            "allocBytesPerOp": null,
+            "checksum": "17591131.56|1282|2284"
+          }
+        ],
+        "foreignCpuCores": 0,
+        "durationMs": 13024
+      }
+    ],
+    "python": [
+      {
+        "runtime": "CPython 3.14.10 linux/aarch64",
+        "library": "decimal (standard library, libmpdec; context of 60 significant digits)",
+        "cpus": 4,
+        "gc": "reference counting + cyclic garbage collector (CPython defaults)",
+        "workloads": [
+          {
+            "name": "annuity_single",
+            "threads": 1,
+            "opsPerRep": 1,
+            "reps": 65536,
+            "nsPerOp": [
+              2728.9390563964844,
+              2723.8070220947266,
+              2746.227264404297,
+              2726.0430755615234,
+              2745.8877563476562,
+              2724.4656982421875,
+              2718.3526306152344
+            ],
+            "allocBytesPerOp": null,
+            "checksum": "2528.27|510177.20"
+          },
+          {
+            "name": "annuity_batch",
+            "threads": 1,
+            "opsPerRep": 1000,
+            "reps": 64,
+            "nsPerOp": [
+              2867.827484375,
+              2876.333984375,
+              2837.304046875,
+              2848.8736875,
+              2842.998046875,
+              2833.53515625,
+              2837.145171875
+            ],
+            "allocBytesPerOp": null,
+            "checksum": "13370205.70|1648420640.35"
+          },
+          {
+            "name": "offers_batch",
+            "threads": 1,
+            "opsPerRep": 1000,
+            "reps": 16,
+            "nsPerOp": [
+              8115.4818125,
+              8135.8984375,
+              8046.2708125,
+              8015.16925,
+              8067.2421875,
+              8090.89325,
+              8034.03125
+            ],
+            "allocBytesPerOp": null,
+            "checksum": "17591131.56|1282|2284"
+          },
+          {
+            "name": "offers_parallel",
+            "threads": 4,
+            "opsPerRep": 1000,
+            "reps": 16,
+            "nsPerOp": [
+              2291.147796875,
+              2436.565765625,
+              2231.709640625,
+              2202.34375,
+              2467.806,
+              2368.67775,
+              2475.338546875
+            ],
+            "allocBytesPerOp": null,
+            "checksum": "17591131.56|1282|2284"
+          }
+        ],
+        "sink": "1009807.38",
+        "foreignCpuCores": 0,
+        "durationMs": 14350
+      }
+    ]
+  }
+}

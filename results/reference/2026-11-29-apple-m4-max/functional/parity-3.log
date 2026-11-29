@@ -1,0 +1,21 @@
+ Container mortgage-lab-toolbox-run-1c3892c5bd76 Creating 
+ Container mortgage-lab-toolbox-run-1c3892c5bd76 Created 
+
+> parity
+> node parity.mjs 20000 7 --json /repo/results/reference/2026-11-28-apple-m4-max/functional/parity-3.json
+
+reference: go; cases by reference answer: {
+  success: 12135,
+  'structural error': 3759,
+  'error 422': 4828,
+  'error 404': 78
+}
+nest: identical 20800, different 0
+dotnet: identical 20800, different 0
+kotlin: identical 20800, different 0
+rust: identical 20800, different 0
+java: identical 20800, different 0
+php: identical 20800, different 0
+python: identical 20800, different 0
+oracle (exact BigInt, documented rounding policy): 34539 offers checked, 0 mismatches
+exact arithmetic without intermediate rounding: a different cent in 0 of the available offers

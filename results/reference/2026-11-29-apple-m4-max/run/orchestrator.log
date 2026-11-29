@@ -1,0 +1,37 @@
+[2026-11-28 23:19:18 UTC] begin: up to 5 passes (4 required), modes extended / extended-headroom
+[2026-11-28 23:19:18 UTC] pass 1: go,nest,dotnet,kotlin,rust,java,php,python
+[2026-11-28 23:19:18 UTC] start results/local/extended-2026-11-29/pass-1/main (attempt 1)
+[2026-11-29 00:06:57 UTC] done results/local/extended-2026-11-29/pass-1/main
+  check results/local/extended-2026-11-29/pass-1/main/http.json: wrong or failed responses 0, max dropped iterations 0, max foreign CPU 0.12 cores
+[2026-11-29 00:06:58 UTC] start results/local/extended-2026-11-29/pass-1/headroom (attempt 1)
+[2026-11-29 00:12:03 UTC] done results/local/extended-2026-11-29/pass-1/headroom
+  check results/local/extended-2026-11-29/pass-1/headroom/http.json: wrong or failed responses 0, max dropped iterations 0, max foreign CPU 0 cores
+[2026-11-29 00:12:03 UTC] pass 2: python,php,java,rust,kotlin,dotnet,nest,go
+[2026-11-29 00:12:03 UTC] start results/local/extended-2026-11-29/pass-2/main (attempt 1)
+[2026-11-29 00:59:40 UTC] done results/local/extended-2026-11-29/pass-2/main
+  check results/local/extended-2026-11-29/pass-2/main/http.json: wrong or failed responses 0, max dropped iterations 0, max foreign CPU 0.12 cores
+[2026-11-29 00:59:40 UTC] start results/local/extended-2026-11-29/pass-2/headroom (attempt 1)
+[2026-11-29 01:04:44 UTC] done results/local/extended-2026-11-29/pass-2/headroom
+  check results/local/extended-2026-11-29/pass-2/headroom/http.json: wrong or failed responses 0, max dropped iterations 0, max foreign CPU 0 cores
+[2026-11-29 01:04:44 UTC] pass 3: rust,java,php,python,go,nest,dotnet,kotlin
+[2026-11-29 01:04:44 UTC] start results/local/extended-2026-11-29/pass-3/main (attempt 1)
+[2026-11-29 01:52:20 UTC] done results/local/extended-2026-11-29/pass-3/main
+  check results/local/extended-2026-11-29/pass-3/main/http.json: wrong or failed responses 0, max dropped iterations 0, max foreign CPU 0.13 cores
+[2026-11-29 01:52:20 UTC] start results/local/extended-2026-11-29/pass-3/headroom (attempt 1)
+[2026-11-29 01:57:26 UTC] done results/local/extended-2026-11-29/pass-3/headroom
+  check results/local/extended-2026-11-29/pass-3/headroom/http.json: wrong or failed responses 0, max dropped iterations 0, max foreign CPU 0 cores
+[2026-11-29 01:57:26 UTC] pass 4: kotlin,dotnet,nest,go,python,php,java,rust
+[2026-11-29 01:57:26 UTC] start results/local/extended-2026-11-29/pass-4/main (attempt 1)
+[2026-11-29 02:45:02 UTC] done results/local/extended-2026-11-29/pass-4/main
+  check results/local/extended-2026-11-29/pass-4/main/http.json: wrong or failed responses 0, max dropped iterations 0, max foreign CPU 0.13 cores
+[2026-11-29 02:45:02 UTC] start results/local/extended-2026-11-29/pass-4/headroom (attempt 1)
+[2026-11-29 02:50:08 UTC] done results/local/extended-2026-11-29/pass-4/headroom
+  check results/local/extended-2026-11-29/pass-4/headroom/http.json: wrong or failed responses 0, max dropped iterations 35, max foreign CPU 0 cores
+[2026-11-29 02:50:08 UTC] pass 5: dotnet,kotlin,rust,java,php,python,go,nest
+[2026-11-29 02:50:08 UTC] start results/local/extended-2026-11-29/pass-5/main (attempt 1)
+[2026-11-29 03:37:45 UTC] done results/local/extended-2026-11-29/pass-5/main
+  check results/local/extended-2026-11-29/pass-5/main/http.json: wrong or failed responses 0, max dropped iterations 0, max foreign CPU 0.12 cores
+[2026-11-29 03:37:45 UTC] start results/local/extended-2026-11-29/pass-5/headroom (attempt 1)
+[2026-11-29 03:42:49 UTC] done results/local/extended-2026-11-29/pass-5/headroom
+  check results/local/extended-2026-11-29/pass-5/headroom/http.json: wrong or failed responses 0, max dropped iterations 0, max foreign CPU 0 cores
+[2026-11-29 03:42:49 UTC] end: 263 min since the start

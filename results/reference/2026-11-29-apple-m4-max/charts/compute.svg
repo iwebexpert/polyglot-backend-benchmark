@@ -1,0 +1,103 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="696" viewBox="0 0 900 696" role="img" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif">
+<title>Financial calculations in-process</title>
+<desc>Microseconds per operation, log scale. Lower is better. Compares decimal types and runtimes, not languages.</desc>
+<rect width="900" height="696" fill="#fcfcfb"/>
+<text x="24" y="32" font-size="17" font-weight="600" fill="#0b0b0b">Financial calculations in-process</text>
+<text x="24" y="54" font-size="13" fill="#52514e">Microseconds per operation, log scale. Lower is better. Compares decimal types and runtimes, not languages.</text>
+<rect x="24" y="61" width="10" height="10" rx="2" fill="#2a78d6"/>
+<text x="39" y="70" font-size="12" fill="#52514e">Go</text>
+<rect x="70.44" y="61" width="10" height="10" rx="2" fill="#eb6834"/>
+<text x="85.44" y="70" font-size="12" fill="#52514e">NestJS</text>
+<rect x="143.76" y="61" width="10" height="10" rx="2" fill="#1baf7a"/>
+<text x="158.76" y="70" font-size="12" fill="#52514e">.NET</text>
+<rect x="203.64" y="61" width="10" height="10" rx="2" fill="#eda100"/>
+<text x="218.64" y="70" font-size="12" fill="#52514e">Kotlin</text>
+<rect x="276.96" y="61" width="10" height="10" rx="2" fill="#e87ba4"/>
+<text x="291.96" y="70" font-size="12" fill="#52514e">Rust</text>
+<rect x="336.84" y="61" width="10" height="10" rx="2" fill="#008300"/>
+<text x="351.84" y="70" font-size="12" fill="#52514e">Java</text>
+<rect x="396.71999999999997" y="61" width="10" height="10" rx="2" fill="#6250d6"/>
+<text x="411.71999999999997" y="70" font-size="12" fill="#52514e">PHP</text>
+<rect x="449.88" y="61" width="10" height="10" rx="2" fill="#e34948"/>
+<text x="464.88" y="70" font-size="12" fill="#52514e">Python</text>
+<line x1="190.0" y1="86" x2="190.0" y2="654" stroke="#e4e3df" stroke-width="1"/>
+<text x="190.0" y="670" font-size="11" fill="#6f6e69" text-anchor="middle">100 ns</text>
+<line x1="396.7" y1="86" x2="396.7" y2="654" stroke="#e4e3df" stroke-width="1"/>
+<text x="396.7" y="670" font-size="11" fill="#6f6e69" text-anchor="middle">1 µs</text>
+<line x1="603.3" y1="86" x2="603.3" y2="654" stroke="#e4e3df" stroke-width="1"/>
+<text x="603.3" y="670" font-size="11" fill="#6f6e69" text-anchor="middle">10 µs</text>
+<line x1="810.0" y1="86" x2="810.0" y2="654" stroke="#e4e3df" stroke-width="1"/>
+<text x="810.0" y="670" font-size="11" fill="#6f6e69" text-anchor="middle">100 µs</text>
+<text x="178" y="153" font-size="12.5" fill="#0b0b0b" text-anchor="end">One annuity payment</text>
+<text x="178" y="168" font-size="11" fill="#6f6e69" text-anchor="end">$400,000 · 6.5% · 30 years</text>
+<path d="M190,92 H652.8540898426857 Q656.8540898426857,92 656.8540898426857,96 V102 Q656.8540898426857,106 652.8540898426857,106 H190 Z" fill="#2a78d6"><title>One annuity payment · Go: 18.2 µs</title></path>
+<text x="662.9" y="103" font-size="11" fill="#0b0b0b">18.2 µs</text>
+<path d="M190,108 H634.4622709003494 Q638.4622709003494,108 638.4622709003494,112 V118 Q638.4622709003494,122 634.4622709003494,122 H190 Z" fill="#eb6834"><title>One annuity payment · NestJS: 14.8 µs</title></path>
+<text x="644.5" y="119" font-size="11" fill="#0b0b0b">14.8 µs</text>
+<path d="M190,124 H337.00130357154933 Q341.00130357154933,124 341.00130357154933,128 V134 Q341.00130357154933,138 337.00130357154933,138 H190 Z" fill="#1baf7a"><title>One annuity payment · .NET: 0.54 µs</title></path>
+<text x="347.0" y="135" font-size="11" fill="#0b0b0b">0.54 µs</text>
+<path d="M190,140 H722.0365133273801 Q726.0365133273801,140 726.0365133273801,144 V150 Q726.0365133273801,154 722.0365133273801,154 H190 Z" fill="#eda100"><title>One annuity payment · Kotlin: 39.2 µs</title></path>
+<text x="732.0" y="151" font-size="11" fill="#0b0b0b">39.2 µs</text>
+<path d="M190,156 H348.9604539925559 Q352.9604539925559,156 352.9604539925559,160 V166 Q352.9604539925559,170 348.9604539925559,170 H190 Z" fill="#e87ba4"><title>One annuity payment · Rust: 0.61 µs</title></path>
+<text x="359.0" y="167" font-size="11" fill="#0b0b0b">0.61 µs</text>
+<path d="M190,172 H720.657632442584 Q724.657632442584,172 724.657632442584,176 V182 Q724.657632442584,186 720.657632442584,186 H190 Z" fill="#008300"><title>One annuity payment · Java: 38.6 µs</title></path>
+<text x="730.7" y="183" font-size="11" fill="#0b0b0b">38.6 µs</text>
+<path d="M190,188 H805.7113482497168 Q809.7113482497168,188 809.7113482497168,192 V198 Q809.7113482497168,202 805.7113482497168,202 H190 Z" fill="#6250d6"><title>One annuity payment · PHP: 99.7 µs</title></path>
+<text x="815.7" y="199" font-size="11" fill="#0b0b0b">99.7 µs</text>
+<path d="M190,204 H483.1147173446729 Q487.1147173446729,204 487.1147173446729,208 V214 Q487.1147173446729,218 483.1147173446729,218 H190 Z" fill="#e34948"><title>One annuity payment · Python: 2.74 µs</title></path>
+<text x="493.1" y="215" font-size="11" fill="#0b0b0b">2.74 µs</text>
+<text x="178" y="297" font-size="12.5" fill="#0b0b0b" text-anchor="end">Annuity batch</text>
+<text x="178" y="312" font-size="11" fill="#6f6e69" text-anchor="end">per payment, varied inputs</text>
+<path d="M190,236 H600.6336950875997 Q604.6336950875997,236 604.6336950875997,240 V246 Q604.6336950875997,250 600.6336950875997,250 H190 Z" fill="#2a78d6"><title>Annuity batch · Go: 10.1 µs</title></path>
+<text x="610.6" y="247" font-size="11" fill="#0b0b0b">10.1 µs</text>
+<path d="M190,252 H621.4096786308455 Q625.4096786308455,252 625.4096786308455,256 V262 Q625.4096786308455,266 621.4096786308455,266 H190 Z" fill="#eb6834"><title>Annuity batch · NestJS: 12.8 µs</title></path>
+<text x="631.4" y="263" font-size="11" fill="#0b0b0b">12.8 µs</text>
+<path d="M190,268 H331.7743637143637 Q335.7743637143637,268 335.7743637143637,272 V278 Q335.7743637143637,282 331.7743637143637,282 H190 Z" fill="#1baf7a"><title>Annuity batch · .NET: 0.51 µs</title></path>
+<text x="341.8" y="279" font-size="11" fill="#0b0b0b">0.51 µs</text>
+<path d="M190,284 H650.5892496510611 Q654.5892496510611,284 654.5892496510611,288 V294 Q654.5892496510611,298 650.5892496510611,298 H190 Z" fill="#eda100"><title>Annuity batch · Kotlin: 17.7 µs</title></path>
+<text x="660.6" y="295" font-size="11" fill="#0b0b0b">17.7 µs</text>
+<path d="M190,300 H343.81749829629183 Q347.81749829629183,300 347.81749829629183,304 V310 Q347.81749829629183,314 343.81749829629183,314 H190 Z" fill="#e87ba4"><title>Annuity batch · Rust: 0.58 µs</title></path>
+<text x="353.8" y="311" font-size="11" fill="#0b0b0b">0.58 µs</text>
+<path d="M190,316 H650.8103583603578 Q654.8103583603578,316 654.8103583603578,320 V326 Q654.8103583603578,330 650.8103583603578,330 H190 Z" fill="#008300"><title>Annuity batch · Java: 17.7 µs</title></path>
+<text x="660.8" y="327" font-size="11" fill="#0b0b0b">17.7 µs</text>
+<path d="M190,332 H699.0284307150117 Q703.0284307150117,332 703.0284307150117,336 V342 Q703.0284307150117,346 699.0284307150117,346 H190 Z" fill="#6250d6"><title>Annuity batch · PHP: 30.4 µs</title></path>
+<text x="709.0" y="343" font-size="11" fill="#0b0b0b">30.4 µs</text>
+<path d="M190,348 H487.9521019572237 Q491.9521019572237,348 491.9521019572237,352 V358 Q491.9521019572237,362 487.9521019572237,362 H190 Z" fill="#e34948"><title>Annuity batch · Python: 2.89 µs</title></path>
+<text x="498.0" y="359" font-size="11" fill="#0b0b0b">2.89 µs</text>
+<text x="178" y="441" font-size="12.5" fill="#0b0b0b" text-anchor="end">Offers, 1 thread</text>
+<text x="178" y="456" font-size="11" fill="#6f6e69" text-anchor="end">per application, 3 programs</text>
+<path d="M190,380 H628.301819027467 Q632.301819027467,380 632.301819027467,384 V390 Q632.301819027467,394 628.301819027467,394 H190 Z" fill="#2a78d6"><title>Offers, 1 thread · Go: 13.8 µs</title></path>
+<text x="638.3" y="391" font-size="11" fill="#0b0b0b">13.8 µs</text>
+<path d="M190,396 H646.5895188536467 Q650.5895188536467,396 650.5895188536467,400 V406 Q650.5895188536467,410 646.5895188536467,410 H190 Z" fill="#eb6834"><title>Offers, 1 thread · NestJS: 16.9 µs</title></path>
+<text x="656.6" y="407" font-size="11" fill="#0b0b0b">16.9 µs</text>
+<path d="M190,412 H407.54937481965896 Q411.54937481965896,412 411.54937481965896,416 V422 Q411.54937481965896,426 407.54937481965896,426 H190 Z" fill="#1baf7a"><title>Offers, 1 thread · .NET: 1.18 µs</title></path>
+<text x="417.5" y="423" font-size="11" fill="#0b0b0b">1.18 µs</text>
+<path d="M190,428 H667.5414840520009 Q671.5414840520009,428 671.5414840520009,432 V438 Q671.5414840520009,442 667.5414840520009,442 H190 Z" fill="#eda100"><title>Offers, 1 thread · Kotlin: 21.4 µs</title></path>
+<text x="677.5" y="439" font-size="11" fill="#0b0b0b">21.4 µs</text>
+<path d="M190,444 H392.37111930370577 Q396.37111930370577,444 396.37111930370577,448 V454 Q396.37111930370577,458 392.37111930370577,458 H190 Z" fill="#e87ba4"><title>Offers, 1 thread · Rust: 1.00 µs</title></path>
+<text x="402.4" y="455" font-size="11" fill="#0b0b0b">1.00 µs</text>
+<path d="M190,460 H669.0747422289492 Q673.0747422289492,460 673.0747422289492,464 V470 Q673.0747422289492,474 669.0747422289492,474 H190 Z" fill="#008300"><title>Offers, 1 thread · Java: 21.7 µs</title></path>
+<text x="679.1" y="471" font-size="11" fill="#0b0b0b">21.7 µs</text>
+<path d="M190,476 H714.995300969241 Q718.995300969241,476 718.995300969241,480 V486 Q718.995300969241,490 714.995300969241,490 H190 Z" fill="#6250d6"><title>Offers, 1 thread · PHP: 36.3 µs</title></path>
+<text x="725.0" y="487" font-size="11" fill="#0b0b0b">36.3 µs</text>
+<path d="M190,492 H580.0565196617674 Q584.0565196617674,492 584.0565196617674,496 V502 Q584.0565196617674,506 580.0565196617674,506 H190 Z" fill="#e34948"><title>Offers, 1 thread · Python: 8.07 µs</title></path>
+<text x="590.1" y="503" font-size="11" fill="#0b0b0b">8.07 µs</text>
+<text x="178" y="585" font-size="12.5" fill="#0b0b0b" text-anchor="end">Offers, all threads</text>
+<text x="178" y="600" font-size="11" fill="#6f6e69" text-anchor="end">per application, 4 threads</text>
+<path d="M190,524 H590.3797477140137 Q594.3797477140137,524 594.3797477140137,528 V534 Q594.3797477140137,538 590.3797477140137,538 H190 Z" fill="#2a78d6"><title>Offers, all threads · Go: 9.05 µs</title></path>
+<text x="600.4" y="535" font-size="11" fill="#0b0b0b">9.05 µs</text>
+<path d="M190,540 H545.3873417449279 Q549.3873417449279,540 549.3873417449279,544 V550 Q549.3873417449279,554 545.3873417449279,554 H190 Z" fill="#eb6834"><title>Offers, all threads · NestJS: 5.48 µs</title></path>
+<text x="555.4" y="551" font-size="11" fill="#0b0b0b">5.48 µs</text>
+<path d="M190,556 H306.64717400261725 Q310.64717400261725,556 310.64717400261725,560 V566 Q310.64717400261725,570 306.64717400261725,570 H190 Z" fill="#1baf7a"><title>Offers, all threads · .NET: 0.38 µs</title></path>
+<text x="316.6" y="567" font-size="11" fill="#0b0b0b">0.38 µs</text>
+<path d="M190,572 H574.5457226998217 Q578.5457226998217,572 578.5457226998217,576 V582 Q578.5457226998217,586 574.5457226998217,586 H190 Z" fill="#eda100"><title>Offers, all threads · Kotlin: 7.59 µs</title></path>
+<text x="584.5" y="583" font-size="11" fill="#0b0b0b">7.59 µs</text>
+<path d="M190,588 H277.22026491834123 Q281.22026491834123,588 281.22026491834123,592 V598 Q281.22026491834123,602 277.22026491834123,602 H190 Z" fill="#e87ba4"><title>Offers, all threads · Rust: 0.28 µs</title></path>
+<text x="287.2" y="599" font-size="11" fill="#0b0b0b">0.28 µs</text>
+<path d="M190,604 H577.4462417806058 Q581.4462417806058,604 581.4462417806058,608 V614 Q581.4462417806058,618 577.4462417806058,618 H190 Z" fill="#008300"><title>Offers, all threads · Java: 7.84 µs</title></path>
+<text x="587.4" y="615" font-size="11" fill="#0b0b0b">7.84 µs</text>
+<path d="M190,620 H600.9884806875407 Q604.9884806875407,620 604.9884806875407,624 V630 Q604.9884806875407,634 600.9884806875407,634 H190 Z" fill="#6250d6"><title>Offers, all threads · PHP: 10.2 µs</title></path>
+<text x="611.0" y="631" font-size="11" fill="#0b0b0b">10.2 µs</text>
+<path d="M190,636 H470.1965510917036 Q474.1965510917036,636 474.1965510917036,640 V646 Q474.1965510917036,650 470.1965510917036,650 H190 Z" fill="#e34948"><title>Offers, all threads · Python: 2.37 µs</title></path>
+<text x="480.2" y="647" font-size="11" fill="#0b0b0b">2.37 µs</text>
+</svg>

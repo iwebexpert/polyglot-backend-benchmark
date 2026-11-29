@@ -1,0 +1,45 @@
+cff-version: 1.2.0
+message: "If you use these results or this code, please cite it as below."
+type: software
+title: "Polyglot Backend Benchmark: one financial API in eight backend stacks"
+version: "2026-11-29"
+date-released: 2026-11-30
+authors:
+  - given-names: Igor
+    family-names: Filimonov
+repository-code: "https://github.com/iwebexpert/polyglot-backend-benchmark"
+abstract: >-
+  A reproducible comparison of eight backend stacks (Go, Rust, Java, Kotlin, C#/.NET,
+  TypeScript/Node.js, PHP and Python) implementing the same mortgage-calculation API with
+  decimal money, strict validation, RFC 9457 errors and an OpenAPI document generated from code
+  (the Mortgage Lab demo application). All eight give identical answers on every tested input, checked against
+  an exact oracle, and are measured under identical
+  conditions: HTTP throughput and latency, CPU time per request, memory, cold start, in-process decimal
+  arithmetic, image size, dependencies, lines of code and build times, at 1 and 2 vCPUs over five
+  independent passes, on an Apple M4 Max (arm64, Docker Desktop) and with the same protocol on an AMD
+  Ryzen 7 H 255 (x86-64, Linux in a KVM virtual machine). Study date: 2026-11-29.
+keywords:
+  - benchmark
+  - backend
+  - performance
+  - decimal arithmetic
+  - money
+  - go
+  - rust
+  - java
+  - kotlin
+  - csharp
+  - dotnet
+  - typescript
+  - nodejs
+  - php
+  - python
+  - spring-boot
+  - aspnet-core
+  - fastapi
+  - symfony
+  - openapi
+  - reproducibility
+  - arm64
+  - x86-64
+license: MIT

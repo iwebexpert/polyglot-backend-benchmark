@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="408" viewBox="0 0 900 408" role="img" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif">
+<title>Cold start: docker run to the first successful response</title>
+<desc>Milliseconds, including Docker creating the container. Lower is better.</desc>
+<rect width="900" height="408" fill="#fcfcfb"/>
+<text x="24" y="32" font-size="17" font-weight="600" fill="#0b0b0b">Cold start: docker run to the first successful response</text>
+<text x="24" y="54" font-size="13" fill="#52514e">Milliseconds, including Docker creating the container. Lower is better.</text>
+<rect x="24" y="61" width="10" height="10" rx="2" fill="#2a78d6"/>
+<text x="39" y="70" font-size="12" fill="#52514e">Go</text>
+<rect x="70.44" y="61" width="10" height="10" rx="2" fill="#eb6834"/>
+<text x="85.44" y="70" font-size="12" fill="#52514e">NestJS</text>
+<rect x="143.76" y="61" width="10" height="10" rx="2" fill="#1baf7a"/>
+<text x="158.76" y="70" font-size="12" fill="#52514e">.NET</text>
+<rect x="203.64" y="61" width="10" height="10" rx="2" fill="#eda100"/>
+<text x="218.64" y="70" font-size="12" fill="#52514e">Kotlin</text>
+<rect x="276.96" y="61" width="10" height="10" rx="2" fill="#e87ba4"/>
+<text x="291.96" y="70" font-size="12" fill="#52514e">Rust</text>
+<rect x="336.84" y="61" width="10" height="10" rx="2" fill="#008300"/>
+<text x="351.84" y="70" font-size="12" fill="#52514e">Java</text>
+<rect x="396.71999999999997" y="61" width="10" height="10" rx="2" fill="#6250d6"/>
+<text x="411.71999999999997" y="70" font-size="12" fill="#52514e">PHP</text>
+<rect x="449.88" y="61" width="10" height="10" rx="2" fill="#e34948"/>
+<text x="464.88" y="70" font-size="12" fill="#52514e">Python</text>
+<line x1="190.0" y1="86" x2="190.0" y2="366" stroke="#e4e3df" stroke-width="1"/>
+<text x="190.0" y="382" font-size="11" fill="#6f6e69" text-anchor="middle">0</text>
+<line x1="345.0" y1="86" x2="345.0" y2="366" stroke="#e4e3df" stroke-width="1"/>
+<text x="345.0" y="382" font-size="11" fill="#6f6e69" text-anchor="middle">2000</text>
+<line x1="500.0" y1="86" x2="500.0" y2="366" stroke="#e4e3df" stroke-width="1"/>
+<text x="500.0" y="382" font-size="11" fill="#6f6e69" text-anchor="middle">4000</text>
+<line x1="655.0" y1="86" x2="655.0" y2="366" stroke="#e4e3df" stroke-width="1"/>
+<text x="655.0" y="382" font-size="11" fill="#6f6e69" text-anchor="middle">6000</text>
+<line x1="810.0" y1="86" x2="810.0" y2="366" stroke="#e4e3df" stroke-width="1"/>
+<text x="810.0" y="382" font-size="11" fill="#6f6e69" text-anchor="middle">8000</text>
+<text x="178" y="153" font-size="12.5" fill="#0b0b0b" text-anchor="end">First response</text>
+<text x="178" y="168" font-size="11" fill="#6f6e69" text-anchor="end">2 vCPUs</text>
+<path d="M190,92 H203.58389447745634 Q207.58389447745634,92 207.58389447745634,96 V102 Q207.58389447745634,106 203.58389447745634,106 H190 Z" fill="#2a78d6"><title>First response · Go: 227 ms</title></path>
+<text x="213.6" y="103" font-size="11" fill="#0b0b0b">227 ms</text>
+<path d="M190,108 H232.0388294299273 Q236.0388294299273,108 236.0388294299273,112 V118 Q236.0388294299273,122 232.0388294299273,122 H190 Z" fill="#eb6834"><title>First response · NestJS: 594 ms</title></path>
+<text x="242.0" y="119" font-size="11" fill="#0b0b0b">594 ms</text>
+<path d="M190,124 H221.6781075450545 Q225.6781075450545,124 225.6781075450545,128 V134 Q225.6781075450545,138 221.6781075450545,138 H190 Z" fill="#1baf7a"><title>First response · .NET: 460 ms</title></path>
+<text x="231.7" y="135" font-size="11" fill="#0b0b0b">460 ms</text>
+<path d="M190,140 H417.19851328257937 Q421.19851328257937,140 421.19851328257937,144 V150 Q421.19851328257937,154 417.19851328257937,154 H190 Z" fill="#eda100"><title>First response · Kotlin: 2,983 ms</title></path>
+<text x="427.2" y="151" font-size="11" fill="#0b0b0b">2,983 ms</text>
+<path d="M190,156 H203.98519986252302 Q207.98519986252302,156 207.98519986252302,160 V166 Q207.98519986252302,170 203.98519986252302,170 H190 Z" fill="#e87ba4"><title>First response · Rust: 232 ms</title></path>
+<text x="214.0" y="167" font-size="11" fill="#0b0b0b">232 ms</text>
+<path d="M190,172 H373.5748034874955 Q377.5748034874955,172 377.5748034874955,176 V182 Q377.5748034874955,186 373.5748034874955,186 H190 Z" fill="#008300"><title>First response · Java: 2,420 ms</title></path>
+<text x="383.6" y="183" font-size="11" fill="#0b0b0b">2,420 ms</text>
+<path d="M190,188 H221.19326956002973 Q225.19326956002973,188 225.19326956002973,192 V198 Q225.19326956002973,202 221.19326956002973,202 H190 Z" fill="#6250d6"><title>First response · PHP: 454 ms</title></path>
+<text x="231.2" y="199" font-size="11" fill="#0b0b0b">454 ms</text>
+<path d="M190,204 H267.8936892100028 Q271.8936892100028,204 271.8936892100028,208 V214 Q271.8936892100028,218 267.8936892100028,218 H190 Z" fill="#e34948"><title>First response · Python: 1,057 ms</title></path>
+<text x="277.9" y="215" font-size="11" fill="#0b0b0b">1,057 ms</text>
+<text x="178" y="297" font-size="12.5" fill="#0b0b0b" text-anchor="end">First response</text>
+<text x="178" y="312" font-size="11" fill="#6f6e69" text-anchor="end">1 vCPU</text>
+<path d="M190,236 H203.6402804549411 Q207.6402804549411,236 207.6402804549411,240 V246 Q207.6402804549411,250 203.6402804549411,250 H190 Z" fill="#2a78d6"><title>First response · Go: 228 ms</title></path>
+<text x="213.6" y="247" font-size="11" fill="#0b0b0b">228 ms</text>
+<path d="M190,252 H237.7417717874469 Q241.7417717874469,252 241.7417717874469,256 V262 Q241.7417717874469,266 237.7417717874469,266 H190 Z" fill="#eb6834"><title>First response · NestJS: 668 ms</title></path>
+<text x="247.7" y="263" font-size="11" fill="#0b0b0b">668 ms</text>
+<path d="M190,268 H221.3753062099777 Q225.3753062099777,268 225.3753062099777,272 V278 Q225.3753062099777,282 221.3753062099777,282 H190 Z" fill="#1baf7a"><title>First response · .NET: 456 ms</title></path>
+<text x="231.4" y="279" font-size="11" fill="#0b0b0b">456 ms</text>
+<path d="M190,284 H661.3256507324706 Q665.3256507324706,284 665.3256507324706,288 V294 Q665.3256507324706,298 661.3256507324706,298 H190 Z" fill="#eda100"><title>First response · Kotlin: 6,133 ms</title></path>
+<text x="671.3" y="295" font-size="11" fill="#0b0b0b">6,133 ms</text>
+<path d="M190,300 H203.96326472748072 Q207.96326472748072,300 207.96326472748072,304 V310 Q207.96326472748072,314 203.96326472748072,314 H190 Z" fill="#e87ba4"><title>First response · Rust: 232 ms</title></path>
+<text x="214.0" y="311" font-size="11" fill="#0b0b0b">232 ms</text>
+<path d="M190,316 H572.0100603300846 Q576.0100603300846,316 576.0100603300846,320 V326 Q576.0100603300846,330 572.0100603300846,330 H190 Z" fill="#008300"><title>First response · Java: 4,981 ms</title></path>
+<text x="582.0" y="327" font-size="11" fill="#0b0b0b">4,981 ms</text>
+<path d="M190,332 H221.7088605523808 Q225.7088605523808,332 225.7088605523808,336 V342 Q225.7088605523808,346 221.7088605523808,346 H190 Z" fill="#6250d6"><title>First response · PHP: 461 ms</title></path>
+<text x="231.7" y="343" font-size="11" fill="#0b0b0b">461 ms</text>
+<path d="M190,348 H268.15248573498104 Q272.15248573498104,348 272.15248573498104,352 V358 Q272.15248573498104,362 268.15248573498104,362 H190 Z" fill="#e34948"><title>First response · Python: 1,060 ms</title></path>
+<text x="278.2" y="359" font-size="11" fill="#0b0b0b">1,060 ms</text>
+</svg>

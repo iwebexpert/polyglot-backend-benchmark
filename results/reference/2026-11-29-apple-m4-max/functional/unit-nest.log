@@ -1,0 +1,32 @@
+ Container mortgage-lab-nest-tools-run-c1d25daaaa17 Creating 
+ Container mortgage-lab-nest-tools-run-c1d25daaaa17 Created 
+
+added 280 packages in 4s
+
+> typecheck
+> tsc --noEmit
+
+
+> lint
+> oxlint src test
+
+Found 0 warnings and 0 errors.
+Finished in 89ms on 19 files with 97 rules using 14 threads.
+
+> test
+> vitest run
+
+
+[1m[30m[46m RUN [49m[39m[22m [36mv4.1.12 [39m[90m/src[39m
+
+ [32m✓[39m src/mortgage/calculate.spec.ts [2m([22m[2m4 tests[22m[2m)[22m[32m 4[2mms[22m[39m
+ [32m✓[39m src/mortgage/annuity.spec.ts [2m([22m[2m9 tests[22m[2m)[22m[32m 4[2mms[22m[39m
+ [32m✓[39m src/mortgage/rules.spec.ts [2m([22m[2m24 tests[22m[2m)[22m[32m 4[2mms[22m[39m
+ [32m✓[39m src/programs.store.spec.ts [2m([22m[2m2 tests[22m[2m)[22m[32m 2[2mms[22m[39m
+ [32m✓[39m test/api.e2e-spec.ts [2m([22m[2m24 tests[22m[2m)[22m[32m 159[2mms[22m[39m
+
+[2m Test Files [22m [1m[32m5 passed[39m[22m[90m (5)[39m
+[2m      Tests [22m [1m[32m63 passed[39m[22m[90m (63)[39m
+[2m   Start at [22m 18:50:28
+[2m   Duration [22m 450ms[2m (transform 219ms, setup 0ms, import 502ms, tests 173ms, environment 0ms)[22m
+

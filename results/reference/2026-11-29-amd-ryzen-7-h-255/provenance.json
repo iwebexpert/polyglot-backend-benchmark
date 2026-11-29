@@ -1,0 +1,12 @@
+{
+  "machine": "a KVM virtual machine (Proxmox VE, CPU type host, 14 vCPUs not pinned to host cores, 32 GiB) on a host with this processor (8 cores, 16 threads)",
+  "measured": "HTTP throughput, latency, CPU time, memory, cold start, the load-generator checks and the in-process arithmetic come from the five passes of this run; image sizes and lines of code from the same run, measured once.",
+  "previous": {
+    "date": "29 November 2026",
+    "items": "The functional checks (unit tests, differential test, oracle, browser E2E, contracts)",
+    "files": [
+      "functional/"
+    ],
+    "basis": "on the same machine, about 80 minutes before the passes, with the same images: the image IDs are the same (`run/images.txt`). Build times were not measured on this machine."
+  }
+}

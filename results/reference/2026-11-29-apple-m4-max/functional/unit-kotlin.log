@@ -1,0 +1,24 @@
+ Container mortgage-lab-kotlin-tools-run-06ab4cf6256f Creating 
+ Container mortgage-lab-kotlin-tools-run-06ab4cf6256f Created 
+Starting a Gradle Daemon, 1 incompatible and 1 stopped Daemons could not be reused, use --status for details
+> Task :checkKotlinGradlePluginConfigurationErrors SKIPPED
+> Task :compileKotlin UP-TO-DATE
+> Task :compileJava NO-SOURCE
+> Task :processResources UP-TO-DATE
+> Task :classes UP-TO-DATE
+> Task :jar UP-TO-DATE
+> Task :compileTestKotlin UP-TO-DATE
+> Task :compileTestJava NO-SOURCE
+> Task :processTestResources NO-SOURCE
+> Task :testClasses UP-TO-DATE
+> Task :test UP-TO-DATE
+
+BUILD SUCCESSFUL in 3s
+5 actionable tasks: 5 up-to-date
+Consider enabling configuration cache to speed up this build: https://docs.gradle.org/9.9.1/userguide/configuration_cache_enabling.html
+tests="33" skipped="0" failures="0" errors="0"
+tests="11" skipped="0" failures="0" errors="0"
+tests="11" skipped="0" failures="0" errors="0"
+tests="12" skipped="0" failures="0" errors="0"
+tests="4" skipped="0" failures="0" errors="0"
+tests="2" skipped="0" failures="0" errors="0"

@@ -1,0 +1,280 @@
+:root {
+  --bg: #f5f6f8;
+  --panel: #ffffff;
+  --text: #1c2229;
+  --muted: #667085;
+  --border: #e2e5e9;
+  --accent: #2f6fde;
+  --ok: #157f3b;
+  --ok-bg: #e6f5eb;
+  --bad: #b42318;
+  --bad-bg: #fdecea;
+
+  color-scheme: light dark;
+  font-family: system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+  font-size: 15px;
+  line-height: 1.45;
+  color: var(--text);
+  background: var(--bg);
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #111418;
+    --panel: #1a1f25;
+    --text: #e6e8eb;
+    --muted: #98a2b3;
+    --border: #2c333c;
+    --accent: #6b9bff;
+    --ok: #4cc38a;
+    --ok-bg: #11291c;
+    --bad: #ff8a80;
+    --bad-bg: #351b19;
+  }
+}
+
+body {
+  margin: 0;
+}
+
+h1 {
+  margin: 0;
+  font-size: 26px;
+}
+
+h2 {
+  margin: 0 0 14px;
+  font-size: 17px;
+}
+
+p {
+  margin: 0;
+}
+
+.page {
+  display: grid;
+  gap: 24px;
+  max-width: 1120px;
+  margin: 0 auto;
+  padding: 32px 20px 64px;
+}
+
+.layout {
+  display: grid;
+  grid-template-columns: 340px 1fr;
+  gap: 24px;
+  align-items: start;
+}
+
+.panel {
+  padding: 20px;
+  background: var(--panel);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+}
+
+.panel > .muted {
+  margin-bottom: 12px;
+}
+
+.muted {
+  color: var(--muted);
+}
+
+.error {
+  display: block;
+  color: var(--bad);
+  font-size: 13px;
+}
+
+.hint {
+  color: var(--muted);
+  font-size: 13px;
+}
+
+/* Forms */
+
+.calculator {
+  display: grid;
+  gap: 14px;
+}
+
+.field {
+  display: grid;
+  gap: 5px;
+}
+
+.field .label {
+  color: var(--muted);
+  font-size: 13px;
+}
+
+.check {
+  display: flex;
+  gap: 8px;
+  align-items: flex-start;
+}
+
+input:not([type='checkbox']),
+select {
+  min-width: 0;
+  padding: 8px 10px;
+  font: inherit;
+  color: inherit;
+  background: var(--bg);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+}
+
+.check input {
+  margin: 3px 0 0;
+}
+
+input[aria-invalid='true'] {
+  border-color: var(--bad);
+}
+
+button {
+  padding: 9px 16px;
+  font: inherit;
+  color: #fff;
+  background: var(--accent);
+  border: 0;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+button:disabled {
+  opacity: 0.45;
+  cursor: default;
+}
+
+/* Offers */
+
+.offers {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(230px, 1fr));
+  gap: 14px;
+  transition: opacity 0.15s;
+}
+
+.offers.stale {
+  opacity: 0.55;
+}
+
+.offer {
+  display: grid;
+  gap: 8px;
+  align-content: start;
+  padding: 16px;
+  background: var(--panel);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+}
+
+.offer header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.offer h3 {
+  margin: 0;
+  font-size: 16px;
+}
+
+.badge {
+  padding: 2px 8px;
+  font-size: 12px;
+  border-radius: 999px;
+}
+
+.available .badge {
+  color: var(--ok);
+  background: var(--ok-bg);
+}
+
+.unavailable .badge {
+  color: var(--bad);
+  background: var(--bad-bg);
+}
+
+.monthly {
+  font-size: 22px;
+  font-weight: 600;
+  font-variant-numeric: tabular-nums;
+}
+
+.monthly span {
+  color: var(--muted);
+  font-size: 13px;
+  font-weight: 400;
+}
+
+dl {
+  display: grid;
+  grid-template-columns: auto auto;
+  gap: 4px 12px;
+  margin: 0;
+  font-size: 13px;
+  white-space: nowrap;
+}
+
+dt {
+  color: var(--muted);
+}
+
+dd {
+  margin: 0;
+  text-align: right;
+  font-variant-numeric: tabular-nums;
+}
+
+.reasons {
+  display: grid;
+  gap: 8px;
+  margin: 0;
+  padding-left: 18px;
+}
+
+.reasons small {
+  display: block;
+  color: var(--muted);
+}
+
+/* Programs */
+
+.program {
+  display: grid;
+  grid-template-columns: 1fr 140px 140px 2fr auto;
+  gap: 12px;
+  align-items: start;
+  padding: 10px 0;
+  border-top: 1px solid var(--border);
+}
+
+.program.head {
+  padding-top: 0;
+  color: var(--muted);
+  font-size: 13px;
+  border-top: 0;
+}
+
+.program > strong,
+.program > .muted {
+  padding-top: 8px;
+}
+
+@media (max-width: 860px) {
+  .layout {
+    grid-template-columns: 1fr;
+  }
+
+  .program {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .program.head {
+    display: none;
+  }
+}

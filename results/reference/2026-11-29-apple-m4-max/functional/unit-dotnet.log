@@ -1,0 +1,11 @@
+ Container mortgage-lab-dotnet-tools-run-a829cc7246a9 Creating 
+ Container mortgage-lab-dotnet-tools-run-a829cc7246a9 Created 
+  Determining projects to restore...
+  All projects are up-to-date for restore.
+  MortgageLab.Domain -> /src/artifacts/bin/MortgageLab.Domain/debug/MortgageLab.Domain.dll
+  MortgageLab.Api -> /src/artifacts/bin/MortgageLab.Api/debug/MortgageLab.Api.dll
+  MortgageLab.Tests -> /src/artifacts/bin/MortgageLab.Tests/debug/MortgageLab.Tests.dll
+Test run for /src/artifacts/bin/MortgageLab.Tests/debug/MortgageLab.Tests.dll (.NETCoreApp,Version=v10.0)
+A total of 1 test files matched the specified pattern.
+
+Passed!  - Failed:     0, Passed:    72, Skipped:     0, Total:    72, Duration: 488 ms - MortgageLab.Tests.dll (net10.0)

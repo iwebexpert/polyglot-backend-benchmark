@@ -1,0 +1,1155 @@
+{
+  "cloc": "2.04",
+  "backends": {
+    "go": {
+      "linesOfCode": {
+        "domain": 275,
+        "api": 293,
+        "store": 45,
+        "entry": 50,
+        "tests": 544,
+        "bench": 221,
+        "other": 0,
+        "files": {
+          "backend-go/internal/api/api_test.go": {
+            "category": "tests",
+            "code": 237,
+            "comment": 11
+          },
+          "backend-go/cmd/bench/main.go": {
+            "category": "bench",
+            "code": 221,
+            "comment": 12
+          },
+          "backend-go/internal/api/contract.go": {
+            "category": "api",
+            "code": 170,
+            "comment": 26
+          },
+          "backend-go/internal/mortgage/rules.go": {
+            "category": "domain",
+            "code": 150,
+            "comment": 21
+          },
+          "backend-go/internal/mortgage/rules_test.go": {
+            "category": "tests",
+            "code": 137,
+            "comment": 2
+          },
+          "backend-go/internal/api/api.go": {
+            "category": "api",
+            "code": 123,
+            "comment": 12
+          },
+          "backend-go/internal/mortgage/mortgage.go": {
+            "category": "domain",
+            "code": 86,
+            "comment": 17
+          },
+          "backend-go/internal/mortgage/mortgage_test.go": {
+            "category": "tests",
+            "code": 69,
+            "comment": 1
+          },
+          "backend-go/internal/store/programs_test.go": {
+            "category": "tests",
+            "code": 51,
+            "comment": 1
+          },
+          "backend-go/cmd/server/main.go": {
+            "category": "entry",
+            "code": 50,
+            "comment": 7
+          },
+          "backend-go/internal/mortgage/annuity_test.go": {
+            "category": "tests",
+            "code": 50,
+            "comment": 3
+          },
+          "backend-go/internal/store/programs.go": {
+            "category": "store",
+            "code": 45,
+            "comment": 8
+          },
+          "backend-go/internal/mortgage/annuity.go": {
+            "category": "domain",
+            "code": 39,
+            "comment": 18
+          }
+        },
+        "main": 663
+      },
+      "buildFiles": {
+        "files": [
+          "go.mod"
+        ],
+        "count": 1,
+        "nonBlankLines": 7
+      },
+      "directDependencies": [
+        "github.com/danielgtaylor/huma/v2@v2.41.0",
+        "github.com/go-chi/chi/v5@v5.5.0",
+        "github.com/shopspring/decimal@v1.6.0"
+      ]
+    },
+    "nest": {
+      "linesOfCode": {
+        "domain": 208,
+        "api": 309,
+        "store": 22,
+        "entry": 60,
+        "tests": 311,
+        "bench": 144,
+        "other": 6,
+        "files": {
+          "backend-nest/src/api/contract.ts": {
+            "category": "api",
+            "code": 155,
+            "comment": 21
+          },
+          "backend-nest/bench/compute.ts": {
+            "category": "bench",
+            "code": 144,
+            "comment": 11
+          },
+          "backend-nest/test/api.e2e-spec.ts": {
+            "category": "tests",
+            "code": 129,
+            "comment": 6
+          },
+          "backend-nest/src/mortgage/rules.ts": {
+            "category": "domain",
+            "code": 96,
+            "comment": 16
+          },
+          "backend-nest/src/mortgage/rules.spec.ts": {
+            "category": "tests",
+            "code": 87,
+            "comment": 1
+          },
+          "backend-nest/src/mortgage/model.ts": {
+            "category": "domain",
+            "code": 77,
+            "comment": 14
+          },
+          "backend-nest/src/api/problem.ts": {
+            "category": "api",
+            "code": 74,
+            "comment": 10
+          },
+          "backend-nest/src/api/programs.controller.ts": {
+            "category": "api",
+            "code": 50,
+            "comment": 0
+          },
+          "backend-nest/src/app.ts": {
+            "category": "entry",
+            "code": 37,
+            "comment": 3
+          },
+          "backend-nest/src/mortgage/calculate.spec.ts": {
+            "category": "tests",
+            "code": 36,
+            "comment": 1
+          },
+          "backend-nest/src/api/calculator.controller.ts": {
+            "category": "api",
+            "code": 30,
+            "comment": 0
+          },
+          "backend-nest/src/mortgage/annuity.spec.ts": {
+            "category": "tests",
+            "code": 22,
+            "comment": 3
+          },
+          "backend-nest/src/programs.store.ts": {
+            "category": "store",
+            "code": 22,
+            "comment": 8
+          },
+          "backend-nest/src/programs.store.spec.ts": {
+            "category": "tests",
+            "code": 20,
+            "comment": 0
+          },
+          "backend-nest/src/mortgage/annuity.ts": {
+            "category": "domain",
+            "code": 19,
+            "comment": 8
+          },
+          "backend-nest/test/fixtures.ts": {
+            "category": "tests",
+            "code": 17,
+            "comment": 1
+          },
+          "backend-nest/src/main.ts": {
+            "category": "entry",
+            "code": 14,
+            "comment": 4
+          },
+          "backend-nest/src/mortgage/calculate.ts": {
+            "category": "domain",
+            "code": 12,
+            "comment": 6
+          },
+          "backend-nest/src/app.module.ts": {
+            "category": "entry",
+            "code": 9,
+            "comment": 0
+          },
+          "backend-nest/vitest.config.ts": {
+            "category": "other",
+            "code": 6,
+            "comment": 0
+          },
+          "backend-nest/src/mortgage/index.ts": {
+            "category": "domain",
+            "code": 4,
+            "comment": 2
+          }
+        },
+        "main": 599
+      },
+      "buildFiles": {
+        "files": [
+          "package.json",
+          "tsconfig.json",
+          "tsconfig.build.json",
+          "nest-cli.json",
+          "vitest.config.ts",
+          ".oxlintrc.json"
+        ],
+        "count": 6,
+        "nonBlankLines": 93
+      },
+      "directDependencies": [
+        "@nestjs/common@12.6.3",
+        "@nestjs/core@12.6.3",
+        "@nestjs/platform-express@12.6.3",
+        "@nestjs/swagger@12.1.3",
+        "@scalar/nestjs-api-reference@1.2.42",
+        "decimal.js@10.6.0",
+        "reflect-metadata@0.2.2",
+        "rxjs@7.8.2",
+        "zod@4.6.7"
+      ]
+    },
+    "dotnet": {
+      "linesOfCode": {
+        "domain": 181,
+        "api": 397,
+        "store": 23,
+        "entry": 44,
+        "tests": 304,
+        "bench": 153,
+        "other": 0,
+        "files": {
+          "backend-dotnet/src/MortgageLab.Api/Problems.cs": {
+            "category": "api",
+            "code": 157,
+            "comment": 13
+          },
+          "backend-dotnet/bench/MortgageLab.Bench/Program.cs": {
+            "category": "bench",
+            "code": 153,
+            "comment": 10
+          },
+          "backend-dotnet/tests/MortgageLab.Tests/ApiTests.cs": {
+            "category": "tests",
+            "code": 143,
+            "comment": 7
+          },
+          "backend-dotnet/src/MortgageLab.Api/Contract.cs": {
+            "category": "api",
+            "code": 135,
+            "comment": 50
+          },
+          "backend-dotnet/tests/MortgageLab.Tests/DomainTests.cs": {
+            "category": "tests",
+            "code": 134,
+            "comment": 5
+          },
+          "backend-dotnet/src/MortgageLab.Domain/Rules.cs": {
+            "category": "domain",
+            "code": 74,
+            "comment": 16
+          },
+          "backend-dotnet/src/MortgageLab.Api/OpenApi.cs": {
+            "category": "api",
+            "code": 56,
+            "comment": 7
+          },
+          "backend-dotnet/src/MortgageLab.Api/Endpoints.cs": {
+            "category": "api",
+            "code": 49,
+            "comment": 3
+          },
+          "backend-dotnet/src/MortgageLab.Api/Program.cs": {
+            "category": "entry",
+            "code": 44,
+            "comment": 5
+          },
+          "backend-dotnet/src/MortgageLab.Domain/Model.cs": {
+            "category": "domain",
+            "code": 39,
+            "comment": 8
+          },
+          "backend-dotnet/src/MortgageLab.Domain/Annuity.cs": {
+            "category": "domain",
+            "code": 34,
+            "comment": 16
+          },
+          "backend-dotnet/src/MortgageLab.Domain/Mortgage.cs": {
+            "category": "domain",
+            "code": 34,
+            "comment": 7
+          },
+          "backend-dotnet/tests/MortgageLab.Tests/ProgramStoreTests.cs": {
+            "category": "tests",
+            "code": 27,
+            "comment": 0
+          },
+          "backend-dotnet/src/MortgageLab.Api/ProgramStore.cs": {
+            "category": "store",
+            "code": 23,
+            "comment": 5
+          }
+        },
+        "main": 645
+      },
+      "buildFiles": {
+        "files": [
+          "MortgageLab.slnx",
+          "Directory.Build.props",
+          "src/MortgageLab.Api/MortgageLab.Api.csproj",
+          "src/MortgageLab.Domain/MortgageLab.Domain.csproj",
+          "tests/MortgageLab.Tests/MortgageLab.Tests.csproj"
+        ],
+        "count": 5,
+        "nonBlankLines": 58
+      },
+      "directDependencies": [
+        "Microsoft.AspNetCore.OpenApi@10.0.15",
+        "Scalar.AspNetCore@2.21.0"
+      ]
+    },
+    "kotlin": {
+      "linesOfCode": {
+        "domain": 173,
+        "api": 469,
+        "store": 33,
+        "entry": 27,
+        "tests": 366,
+        "bench": 158,
+        "other": 0,
+        "files": {
+          "backend-kotlin/src/test/kotlin/mortgagelab/api/ApiTest.kt": {
+            "category": "tests",
+            "code": 179,
+            "comment": 6
+          },
+          "backend-kotlin/src/bench/kotlin/mortgagelab/bench/Bench.kt": {
+            "category": "bench",
+            "code": 158,
+            "comment": 10
+          },
+          "backend-kotlin/src/test/kotlin/mortgagelab/domain/DomainTest.kt": {
+            "category": "tests",
+            "code": 155,
+            "comment": 6
+          },
+          "backend-kotlin/src/main/kotlin/mortgagelab/api/Contract.kt": {
+            "category": "api",
+            "code": 142,
+            "comment": 18
+          },
+          "backend-kotlin/src/main/kotlin/mortgagelab/api/OpenApiConfig.kt": {
+            "category": "api",
+            "code": 95,
+            "comment": 10
+          },
+          "backend-kotlin/src/main/kotlin/mortgagelab/api/RequestValidation.kt": {
+            "category": "api",
+            "code": 89,
+            "comment": 9
+          },
+          "backend-kotlin/src/main/kotlin/mortgagelab/api/MortgageController.kt": {
+            "category": "api",
+            "code": 75,
+            "comment": 0
+          },
+          "backend-kotlin/src/main/kotlin/mortgagelab/api/Problems.kt": {
+            "category": "api",
+            "code": 68,
+            "comment": 7
+          },
+          "backend-kotlin/src/main/kotlin/mortgagelab/domain/Rules.kt": {
+            "category": "domain",
+            "code": 61,
+            "comment": 14
+          },
+          "backend-kotlin/src/main/kotlin/mortgagelab/domain/Model.kt": {
+            "category": "domain",
+            "code": 55,
+            "comment": 8
+          },
+          "backend-kotlin/src/main/kotlin/mortgagelab/domain/Mortgage.kt": {
+            "category": "domain",
+            "code": 35,
+            "comment": 6
+          },
+          "backend-kotlin/src/main/kotlin/mortgagelab/store/ProgramStore.kt": {
+            "category": "store",
+            "code": 33,
+            "comment": 5
+          },
+          "backend-kotlin/src/test/kotlin/mortgagelab/store/ProgramStoreTest.kt": {
+            "category": "tests",
+            "code": 32,
+            "comment": 0
+          },
+          "backend-kotlin/src/main/kotlin/mortgagelab/MortgageLabApplication.kt": {
+            "category": "entry",
+            "code": 27,
+            "comment": 8
+          },
+          "backend-kotlin/src/main/kotlin/mortgagelab/domain/Annuity.kt": {
+            "category": "domain",
+            "code": 22,
+            "comment": 15
+          }
+        },
+        "main": 702
+      },
+      "buildFiles": {
+        "files": [
+          "settings.gradle.kts",
+          "build.gradle.kts",
+          "src/main/resources/application.yaml"
+        ],
+        "count": 3,
+        "nonBlankLines": 74
+      },
+      "directDependencies": [
+        "org.springframework.boot:spring-boot-starter-webmvc",
+        "org.springframework.boot:spring-boot-starter-validation",
+        "tools.jackson.module:jackson-module-kotlin",
+        "org.jetbrains.kotlin:kotlin-reflect",
+        "com.fasterxml.jackson.module:jackson-module-kotlin",
+        "org.springdoc:springdoc-openapi-starter-webmvc-api:3.2.0"
+      ]
+    },
+    "rust": {
+      "linesOfCode": {
+        "domain": 370,
+        "api": 715,
+        "store": 46,
+        "entry": 36,
+        "tests": 495,
+        "bench": 0,
+        "other": 0,
+        "files": {
+          "backend-rust/src/api/contract.rs": {
+            "category": "api",
+            "code": 297,
+            "comment": 39
+          },
+          "backend-rust/tests/api.rs": {
+            "category": "tests",
+            "code": 222,
+            "comment": 8
+          },
+          "backend-rust/tests/domain.rs": {
+            "category": "tests",
+            "code": 222,
+            "comment": 5
+          },
+          "backend-rust/src/api/mod.rs": {
+            "category": "api",
+            "code": 180,
+            "comment": 9
+          },
+          "backend-rust/src/api/validation.rs": {
+            "category": "api",
+            "code": 144,
+            "comment": 7
+          },
+          "backend-rust/src/domain/rules.rs": {
+            "category": "domain",
+            "code": 130,
+            "comment": 13
+          },
+          "backend-rust/src/domain/model.rs": {
+            "category": "domain",
+            "code": 104,
+            "comment": 9
+          },
+          "backend-rust/src/api/problem.rs": {
+            "category": "api",
+            "code": 94,
+            "comment": 11
+          },
+          "backend-rust/src/domain/mortgage.rs": {
+            "category": "domain",
+            "code": 70,
+            "comment": 3
+          },
+          "backend-rust/src/domain/annuity.rs": {
+            "category": "domain",
+            "code": 58,
+            "comment": 18
+          },
+          "backend-rust/tests/store.rs": {
+            "category": "tests",
+            "code": 51,
+            "comment": 0
+          },
+          "backend-rust/src/store.rs": {
+            "category": "store",
+            "code": 46,
+            "comment": 2
+          },
+          "backend-rust/src/main.rs": {
+            "category": "entry",
+            "code": 33,
+            "comment": 5
+          },
+          "backend-rust/src/domain/mod.rs": {
+            "category": "domain",
+            "code": 8,
+            "comment": 2
+          },
+          "backend-rust/src/lib.rs": {
+            "category": "entry",
+            "code": 3,
+            "comment": 5
+          }
+        },
+        "main": 1167
+      },
+      "buildFiles": {
+        "files": [
+          "Cargo.toml"
+        ],
+        "count": 1,
+        "nonBlankLines": 28
+      },
+      "directDependencies": [
+        "axum@0.8.9",
+        "rust_decimal@1.43.0",
+        "serde@1.0.229",
+        "serde_json@1.0.154",
+        "tokio@1.54.1",
+        "utoipa@6.0.0",
+        "yaml_serde@0.10.7"
+      ]
+    },
+    "java": {
+      "linesOfCode": {
+        "domain": 293,
+        "api": 777,
+        "store": 52,
+        "entry": 33,
+        "tests": 519,
+        "bench": 275,
+        "other": 0,
+        "files": {
+          "backend-java/src/bench/java/mortgagelab/bench/Bench.java": {
+            "category": "bench",
+            "code": 275,
+            "comment": 15
+          },
+          "backend-java/src/test/java/mortgagelab/domain/DomainTest.java": {
+            "category": "tests",
+            "code": 261,
+            "comment": 9
+          },
+          "backend-java/src/main/java/mortgagelab/api/Contract.java": {
+            "category": "api",
+            "code": 229,
+            "comment": 22
+          },
+          "backend-java/src/test/java/mortgagelab/api/ApiTest.java": {
+            "category": "tests",
+            "code": 218,
+            "comment": 3
+          },
+          "backend-java/src/main/java/mortgagelab/api/RequestValidation.java": {
+            "category": "api",
+            "code": 161,
+            "comment": 11
+          },
+          "backend-java/src/main/java/mortgagelab/domain/Rules.java": {
+            "category": "domain",
+            "code": 118,
+            "comment": 17
+          },
+          "backend-java/src/main/java/mortgagelab/api/MortgageController.java": {
+            "category": "api",
+            "code": 109,
+            "comment": 1
+          },
+          "backend-java/src/main/java/mortgagelab/api/OpenApiConfig.java": {
+            "category": "api",
+            "code": 95,
+            "comment": 8
+          },
+          "backend-java/src/main/java/mortgagelab/api/ProblemHandler.java": {
+            "category": "api",
+            "code": 71,
+            "comment": 7
+          },
+          "backend-java/src/main/java/mortgagelab/api/Problem.java": {
+            "category": "api",
+            "code": 61,
+            "comment": 6
+          },
+          "backend-java/src/main/java/mortgagelab/api/DocsController.java": {
+            "category": "api",
+            "code": 48,
+            "comment": 5
+          },
+          "backend-java/src/main/java/mortgagelab/domain/Mortgage.java": {
+            "category": "domain",
+            "code": 40,
+            "comment": 6
+          },
+          "backend-java/src/main/java/mortgagelab/store/ProgramStore.java": {
+            "category": "store",
+            "code": 40,
+            "comment": 5
+          },
+          "backend-java/src/test/java/mortgagelab/store/ProgramStoreTest.java": {
+            "category": "tests",
+            "code": 40,
+            "comment": 0
+          },
+          "backend-java/src/main/java/mortgagelab/domain/Annuity.java": {
+            "category": "domain",
+            "code": 32,
+            "comment": 22
+          },
+          "backend-java/src/main/java/mortgagelab/MortgageLabApplication.java": {
+            "category": "entry",
+            "code": 30,
+            "comment": 5
+          },
+          "backend-java/src/main/java/mortgagelab/domain/BankProgram.java": {
+            "category": "domain",
+            "code": 26,
+            "comment": 6
+          },
+          "backend-java/src/main/java/mortgagelab/domain/ReasonCode.java": {
+            "category": "domain",
+            "code": 14,
+            "comment": 1
+          },
+          "backend-java/src/main/java/mortgagelab/domain/PropertyType.java": {
+            "category": "domain",
+            "code": 13,
+            "comment": 0
+          },
+          "backend-java/src/main/java/mortgagelab/domain/Validated.java": {
+            "category": "domain",
+            "code": 13,
+            "comment": 1
+          },
+          "backend-java/src/main/java/mortgagelab/domain/Offer.java": {
+            "category": "domain",
+            "code": 10,
+            "comment": 4
+          },
+          "backend-java/src/main/java/mortgagelab/store/UpdateResult.java": {
+            "category": "store",
+            "code": 9,
+            "comment": 1
+          },
+          "backend-java/src/main/java/mortgagelab/domain/Application.java": {
+            "category": "domain",
+            "code": 8,
+            "comment": 6
+          },
+          "backend-java/src/main/java/mortgagelab/domain/TermsUpdate.java": {
+            "category": "domain",
+            "code": 5,
+            "comment": 1
+          },
+          "backend-java/src/main/java/mortgagelab/domain/Coded.java": {
+            "category": "domain",
+            "code": 4,
+            "comment": 1
+          },
+          "backend-java/src/main/java/mortgagelab/api/package-info.java": {
+            "category": "api",
+            "code": 3,
+            "comment": 1
+          },
+          "backend-java/src/main/java/mortgagelab/domain/Payment.java": {
+            "category": "domain",
+            "code": 3,
+            "comment": 6
+          },
+          "backend-java/src/main/java/mortgagelab/domain/package-info.java": {
+            "category": "domain",
+            "code": 3,
+            "comment": 4
+          },
+          "backend-java/src/main/java/mortgagelab/package-info.java": {
+            "category": "entry",
+            "code": 3,
+            "comment": 1
+          },
+          "backend-java/src/main/java/mortgagelab/store/package-info.java": {
+            "category": "store",
+            "code": 3,
+            "comment": 1
+          },
+          "backend-java/src/main/java/mortgagelab/domain/FieldError.java": {
+            "category": "domain",
+            "code": 2,
+            "comment": 6
+          },
+          "backend-java/src/main/java/mortgagelab/domain/Reason.java": {
+            "category": "domain",
+            "code": 2,
+            "comment": 1
+          }
+        },
+        "main": 1155
+      },
+      "buildFiles": {
+        "files": [
+          "settings.gradle.kts",
+          "build.gradle.kts",
+          "src/main/resources/application.yaml"
+        ],
+        "count": 3,
+        "nonBlankLines": 73
+      },
+      "directDependencies": [
+        "org.springframework.boot:spring-boot-starter-webmvc",
+        "org.springframework.boot:spring-boot-starter-validation",
+        "org.springdoc:springdoc-openapi-starter-webmvc-api:3.2.0",
+        "org.jspecify:jspecify"
+      ]
+    },
+    "php": {
+      "linesOfCode": {
+        "domain": 343,
+        "api": 813,
+        "store": 70,
+        "entry": 17,
+        "tests": 409,
+        "bench": 199,
+        "other": 40,
+        "files": {
+          "backend-php/bench/bench.php": {
+            "category": "bench",
+            "code": 199,
+            "comment": 58
+          },
+          "backend-php/tests/DomainTest.php": {
+            "category": "tests",
+            "code": 177,
+            "comment": 31
+          },
+          "backend-php/tests/ApiTest.php": {
+            "category": "tests",
+            "code": 171,
+            "comment": 35
+          },
+          "backend-php/src/Domain/Rules.php": {
+            "category": "domain",
+            "code": 117,
+            "comment": 30
+          },
+          "backend-php/src/Api/Http/MortgageController.php": {
+            "category": "api",
+            "code": 85,
+            "comment": 7
+          },
+          "backend-php/src/Store/ProgramStore.php": {
+            "category": "store",
+            "code": 70,
+            "comment": 25
+          },
+          "backend-php/src/Api/Http/RequestResolver.php": {
+            "category": "api",
+            "code": 69,
+            "comment": 18
+          },
+          "backend-php/src/Api/Docs/OpenApiDocument.php": {
+            "category": "api",
+            "code": 66,
+            "comment": 30
+          },
+          "backend-php/tests/StoreTest.php": {
+            "category": "tests",
+            "code": 61,
+            "comment": 8
+          },
+          "backend-php/src/Api/Contract/Shape.php": {
+            "category": "api",
+            "code": 59,
+            "comment": 17
+          },
+          "backend-php/src/Api/Problem.php": {
+            "category": "api",
+            "code": 51,
+            "comment": 6
+          },
+          "backend-php/src/Api/Docs/DocsController.php": {
+            "category": "api",
+            "code": 46,
+            "comment": 6
+          },
+          "backend-php/src/Api/Contract/CalculateRequest.php": {
+            "category": "api",
+            "code": 44,
+            "comment": 6
+          },
+          "backend-php/src/Api/Http/ProblemListener.php": {
+            "category": "api",
+            "code": 41,
+            "comment": 7
+          },
+          "backend-php/src/Api/Contract/DecimalString.php": {
+            "category": "api",
+            "code": 37,
+            "comment": 9
+          },
+          "backend-php/src/Api/Http/DecimalStringNormalizer.php": {
+            "category": "api",
+            "code": 35,
+            "comment": 5
+          },
+          "backend-php/src/Api/Contract/OfferDto.php": {
+            "category": "api",
+            "code": 34,
+            "comment": 9
+          },
+          "backend-php/src/Api/Docs/EnumDescriber.php": {
+            "category": "api",
+            "code": 32,
+            "comment": 6
+          },
+          "backend-php/src/Api/Contract/ProgramDto.php": {
+            "category": "api",
+            "code": 29,
+            "comment": 9
+          },
+          "backend-php/src/Api/Contract/UpdateProgramRequest.php": {
+            "category": "api",
+            "code": 29,
+            "comment": 3
+          },
+          "backend-php/src/Domain/Mortgage.php": {
+            "category": "domain",
+            "code": 29,
+            "comment": 14
+          },
+          "backend-php/src/Domain/Annuity.php": {
+            "category": "domain",
+            "code": 26,
+            "comment": 11
+          },
+          "backend-php/src/Domain/Program.php": {
+            "category": "domain",
+            "code": 25,
+            "comment": 7
+          },
+          "backend-php/src/Domain/Offer.php": {
+            "category": "domain",
+            "code": 22,
+            "comment": 6
+          },
+          "backend-php/src/Domain/Decimals.php": {
+            "category": "domain",
+            "code": 21,
+            "comment": 16
+          },
+          "backend-php/config/reference.php": {
+            "category": "other",
+            "code": 19,
+            "comment": 846
+          },
+          "backend-php/src/Api/Contract/PaymentDto.php": {
+            "category": "api",
+            "code": 18,
+            "comment": 5
+          },
+          "backend-php/src/Api/Contract/ReasonDto.php": {
+            "category": "api",
+            "code": 18,
+            "comment": 4
+          },
+          "backend-php/src/Api/Docs/OpenApiCommand.php": {
+            "category": "api",
+            "code": 17,
+            "comment": 2
+          },
+          "backend-php/src/Domain/Application.php": {
+            "category": "domain",
+            "code": 17,
+            "comment": 1
+          },
+          "backend-php/src/Api/Contract/CalculateResponse.php": {
+            "category": "api",
+            "code": 16,
+            "comment": 4
+          },
+          "backend-php/src/Api/Contract/ProgramList.php": {
+            "category": "api",
+            "code": 15,
+            "comment": 3
+          },
+          "backend-php/src/Api/Contract/ErrorModel.php": {
+            "category": "api",
+            "code": 14,
+            "comment": 7
+          },
+          "backend-php/src/Api/Contract/ErrorDetail.php": {
+            "category": "api",
+            "code": 13,
+            "comment": 4
+          },
+          "backend-php/src/Domain/FieldError.php": {
+            "category": "domain",
+            "code": 13,
+            "comment": 1
+          },
+          "backend-php/src/Domain/Payment.php": {
+            "category": "domain",
+            "code": 13,
+            "comment": 0
+          },
+          "backend-php/src/Domain/TermsUpdate.php": {
+            "category": "domain",
+            "code": 12,
+            "comment": 1
+          },
+          "backend-php/src/Domain/Reason.php": {
+            "category": "domain",
+            "code": 11,
+            "comment": 0
+          },
+          "backend-php/.php-cs-fixer.dist.php": {
+            "category": "other",
+            "code": 10,
+            "comment": 1
+          },
+          "backend-php/src/Api/Contract/ProgramId.php": {
+            "category": "api",
+            "code": 10,
+            "comment": 1
+          },
+          "backend-php/src/Domain/InvalidInput.php": {
+            "category": "domain",
+            "code": 10,
+            "comment": 2
+          },
+          "backend-php/src/Domain/MonthsOutOfRange.php": {
+            "category": "domain",
+            "code": 10,
+            "comment": 1
+          },
+          "backend-php/src/Api/Contract/Money.php": {
+            "category": "api",
+            "code": 9,
+            "comment": 1
+          },
+          "backend-php/src/Api/Contract/MoneyInput.php": {
+            "category": "api",
+            "code": 9,
+            "comment": 1
+          },
+          "backend-php/src/Api/Contract/Percent.php": {
+            "category": "api",
+            "code": 9,
+            "comment": 1
+          },
+          "backend-php/src/Domain/ReasonCode.php": {
+            "category": "domain",
+            "code": 9,
+            "comment": 1
+          },
+          "backend-php/src/Kernel.php": {
+            "category": "entry",
+            "code": 9,
+            "comment": 0
+          },
+          "backend-php/public/index.php": {
+            "category": "entry",
+            "code": 8,
+            "comment": 1
+          },
+          "backend-php/src/Api/Contract/RequestBody.php": {
+            "category": "api",
+            "code": 8,
+            "comment": 1
+          },
+          "backend-php/src/Domain/PropertyType.php": {
+            "category": "domain",
+            "code": 8,
+            "comment": 1
+          },
+          "backend-php/config/bundles.php": {
+            "category": "other",
+            "code": 6,
+            "comment": 0
+          },
+          "backend-php/config/preload.php": {
+            "category": "other",
+            "code": 5,
+            "comment": 1
+          }
+        },
+        "main": 1243
+      },
+      "buildFiles": {
+        "files": [
+          "composer.json",
+          "config/services.yaml",
+          "config/routes.yaml",
+          "config/bundles.php",
+          "config/packages/framework.yaml",
+          "config/packages/nelmio_api_doc.yaml",
+          "phpunit.dist.xml",
+          "phpstan.dist.neon",
+          ".php-cs-fixer.dist.php"
+        ],
+        "count": 9,
+        "nonBlankLines": 214
+      },
+      "directDependencies": [
+        "nelmio/api-doc-bundle@5.13.2",
+        "symfony/console@8.1.11",
+        "symfony/framework-bundle@8.1.11",
+        "symfony/property-access@8.1.11",
+        "symfony/property-info@8.1.11",
+        "symfony/runtime@8.1.11",
+        "symfony/serializer@8.1.11",
+        "symfony/validator@8.1.11",
+        "symfony/yaml@8.1.11",
+        "zircote/swagger-php@7.6.0"
+      ]
+    },
+    "python": {
+      "linesOfCode": {
+        "domain": 250,
+        "api": 443,
+        "store": 18,
+        "entry": 23,
+        "tests": 488,
+        "bench": 178,
+        "other": 0,
+        "files": {
+          "backend-python/tests/test_api.py": {
+            "category": "tests",
+            "code": 245,
+            "comment": 7
+          },
+          "backend-python/src/mortgage_lab/api/contract.py": {
+            "category": "api",
+            "code": 206,
+            "comment": 26
+          },
+          "backend-python/tests/test_domain.py": {
+            "category": "tests",
+            "code": 205,
+            "comment": 6
+          },
+          "backend-python/bench/compute.py": {
+            "category": "bench",
+            "code": 178,
+            "comment": 17
+          },
+          "backend-python/src/mortgage_lab/api/app.py": {
+            "category": "api",
+            "code": 84,
+            "comment": 31
+          },
+          "backend-python/src/mortgage_lab/api/routes.py": {
+            "category": "api",
+            "code": 83,
+            "comment": 13
+          },
+          "backend-python/src/mortgage_lab/api/problem.py": {
+            "category": "api",
+            "code": 68,
+            "comment": 6
+          },
+          "backend-python/src/mortgage_lab/domain/__init__.py": {
+            "category": "domain",
+            "code": 65,
+            "comment": 3
+          },
+          "backend-python/src/mortgage_lab/domain/rules.py": {
+            "category": "domain",
+            "code": 61,
+            "comment": 13
+          },
+          "backend-python/src/mortgage_lab/domain/model.py": {
+            "category": "domain",
+            "code": 57,
+            "comment": 9
+          },
+          "backend-python/tests/test_store.py": {
+            "category": "tests",
+            "code": 38,
+            "comment": 1
+          },
+          "backend-python/src/mortgage_lab/domain/mortgage.py": {
+            "category": "domain",
+            "code": 36,
+            "comment": 3
+          },
+          "backend-python/src/mortgage_lab/domain/annuity.py": {
+            "category": "domain",
+            "code": 31,
+            "comment": 13
+          },
+          "backend-python/src/mortgage_lab/store.py": {
+            "category": "store",
+            "code": 18,
+            "comment": 9
+          },
+          "backend-python/src/mortgage_lab/__main__.py": {
+            "category": "entry",
+            "code": 15,
+            "comment": 1
+          },
+          "backend-python/src/mortgage_lab/main.py": {
+            "category": "entry",
+            "code": 8,
+            "comment": 5
+          },
+          "backend-python/src/mortgage_lab/api/__init__.py": {
+            "category": "api",
+            "code": 2,
+            "comment": 1
+          },
+          "backend-python/src/mortgage_lab/__init__.py": {
+            "category": "entry",
+            "code": 0,
+            "comment": 6
+          }
+        },
+        "main": 734
+      },
+      "buildFiles": {
+        "files": [
+          "pyproject.toml"
+        ],
+        "count": 1,
+        "nonBlankLines": 40
+      },
+      "directDependencies": [
+        "fastapi[standard]@0.163.0",
+        "pydantic@2.14.3",
+        "pyyaml@6.0.3",
+        "starlette@1.10.0"
+      ]
+    }
+  }
+}

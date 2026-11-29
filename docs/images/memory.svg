@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="408" viewBox="0 0 900 408" role="img" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif">
+<title>Container memory</title>
+<desc>MiB at 1 vCPU, 1 GiB limit, runtime defaults, median of the passes. Lower is better.</desc>
+<rect width="900" height="408" fill="#fcfcfb"/>
+<text x="24" y="32" font-size="17" font-weight="600" fill="#0b0b0b">Container memory</text>
+<text x="24" y="54" font-size="13" fill="#52514e">MiB at 1 vCPU, 1 GiB limit, runtime defaults, median of the passes. Lower is better.</text>
+<rect x="24" y="61" width="10" height="10" rx="2" fill="#2a78d6"/>
+<text x="39" y="70" font-size="12" fill="#52514e">Go</text>
+<rect x="70.44" y="61" width="10" height="10" rx="2" fill="#eb6834"/>
+<text x="85.44" y="70" font-size="12" fill="#52514e">NestJS</text>
+<rect x="143.76" y="61" width="10" height="10" rx="2" fill="#1baf7a"/>
+<text x="158.76" y="70" font-size="12" fill="#52514e">.NET</text>
+<rect x="203.64" y="61" width="10" height="10" rx="2" fill="#eda100"/>
+<text x="218.64" y="70" font-size="12" fill="#52514e">Kotlin</text>
+<rect x="276.96" y="61" width="10" height="10" rx="2" fill="#e87ba4"/>
+<text x="291.96" y="70" font-size="12" fill="#52514e">Rust</text>
+<rect x="336.84" y="61" width="10" height="10" rx="2" fill="#008300"/>
+<text x="351.84" y="70" font-size="12" fill="#52514e">Java</text>
+<rect x="396.71999999999997" y="61" width="10" height="10" rx="2" fill="#6250d6"/>
+<text x="411.71999999999997" y="70" font-size="12" fill="#52514e">PHP</text>
+<rect x="449.88" y="61" width="10" height="10" rx="2" fill="#e34948"/>
+<text x="464.88" y="70" font-size="12" fill="#52514e">Python</text>
+<line x1="190.0" y1="86" x2="190.0" y2="366" stroke="#e4e3df" stroke-width="1"/>
+<text x="190.0" y="382" font-size="11" fill="#6f6e69" text-anchor="middle">0</text>
+<line x1="314.0" y1="86" x2="314.0" y2="366" stroke="#e4e3df" stroke-width="1"/>
+<text x="314.0" y="382" font-size="11" fill="#6f6e69" text-anchor="middle">100</text>
+<line x1="438.0" y1="86" x2="438.0" y2="366" stroke="#e4e3df" stroke-width="1"/>
+<text x="438.0" y="382" font-size="11" fill="#6f6e69" text-anchor="middle">200</text>
+<line x1="562.0" y1="86" x2="562.0" y2="366" stroke="#e4e3df" stroke-width="1"/>
+<text x="562.0" y="382" font-size="11" fill="#6f6e69" text-anchor="middle">300</text>
+<line x1="686.0" y1="86" x2="686.0" y2="366" stroke="#e4e3df" stroke-width="1"/>
+<text x="686.0" y="382" font-size="11" fill="#6f6e69" text-anchor="middle">400</text>
+<line x1="810.0" y1="86" x2="810.0" y2="366" stroke="#e4e3df" stroke-width="1"/>
+<text x="810.0" y="382" font-size="11" fill="#6f6e69" text-anchor="middle">500</text>
+<text x="178" y="153" font-size="12.5" fill="#0b0b0b" text-anchor="end">Idle</text>
+<text x="178" y="168" font-size="11" fill="#6f6e69" text-anchor="end">1 vCPU</text>
+<path d="M190,92 H194.35546875 Q198.35546875,92 198.35546875,96 V102 Q198.35546875,106 194.35546875,106 H190 Z" fill="#2a78d6"><title>Idle · Go: 6.7 MiB</title></path>
+<text x="204.4" y="103" font-size="11" fill="#0b0b0b">6.7 MiB</text>
+<path d="M190,108 H268.595625 Q272.595625,108 272.595625,112 V118 Q272.595625,122 268.595625,122 H190 Z" fill="#eb6834"><title>Idle · NestJS: 66.6 MiB</title></path>
+<text x="278.6" y="119" font-size="11" fill="#0b0b0b">66.6 MiB</text>
+<path d="M190,124 H213.7934375 Q217.7934375,124 217.7934375,128 V134 Q217.7934375,138 213.7934375,138 H190 Z" fill="#1baf7a"><title>Idle · .NET: 22.4 MiB</title></path>
+<text x="223.8" y="135" font-size="11" fill="#0b0b0b">22.4 MiB</text>
+<path d="M190,140 H396.13640625000005 Q400.13640625000005,140 400.13640625000005,144 V150 Q400.13640625000005,154 396.13640625000005,154 H190 Z" fill="#eda100"><title>Idle · Kotlin: 169 MiB</title></path>
+<text x="406.1" y="151" font-size="11" fill="#0b0b0b">169 MiB</text>
+<path d="M190,156 H191.51851562500002 Q193.03703125,156 193.03703125,157.518515625 V168.481484375 Q193.03703125,170 191.51851562500002,170 H190 Z" fill="#e87ba4"><title>Idle · Rust: 2.4 MiB</title></path>
+<text x="199.0" y="167" font-size="11" fill="#0b0b0b">2.4 MiB</text>
+<path d="M190,172 H363.12625 Q367.12625,172 367.12625,176 V182 Q367.12625,186 363.12625,186 H190 Z" fill="#008300"><title>Idle · Java: 143 MiB</title></path>
+<text x="373.1" y="183" font-size="11" fill="#0b0b0b">143 MiB</text>
+<path d="M190,188 H268.305 Q272.305,188 272.305,192 V198 Q272.305,202 268.305,202 H190 Z" fill="#6250d6"><title>Idle · PHP: 66.4 MiB</title></path>
+<text x="278.3" y="199" font-size="11" fill="#0b0b0b">66.4 MiB</text>
+<path d="M190,204 H267.045625 Q271.045625,204 271.045625,208 V214 Q271.045625,218 267.045625,218 H190 Z" fill="#e34948"><title>Idle · Python: 65.4 MiB</title></path>
+<text x="277.0" y="215" font-size="11" fill="#0b0b0b">65.4 MiB</text>
+<text x="178" y="297" font-size="12.5" fill="#0b0b0b" text-anchor="end">Under load</text>
+<text x="178" y="312" font-size="11" fill="#6f6e69" text-anchor="end">1 vCPU</text>
+<path d="M190,236 H207.01703125 Q211.01703125,236 211.01703125,240 V246 Q211.01703125,250 207.01703125,250 H190 Z" fill="#2a78d6"><title>Under load · Go: 16.9 MiB</title></path>
+<text x="217.0" y="247" font-size="11" fill="#0b0b0b">16.9 MiB</text>
+<path d="M190,252 H303.2671875 Q307.2671875,252 307.2671875,256 V262 Q307.2671875,266 303.2671875,266 H190 Z" fill="#eb6834"><title>Under load · NestJS: 94.6 MiB</title></path>
+<text x="313.3" y="263" font-size="11" fill="#0b0b0b">94.6 MiB</text>
+<path d="M190,268 H242.51203125 Q246.51203125,268 246.51203125,272 V278 Q246.51203125,282 242.51203125,282 H190 Z" fill="#1baf7a"><title>Under load · .NET: 45.6 MiB</title></path>
+<text x="252.5" y="279" font-size="11" fill="#0b0b0b">45.6 MiB</text>
+<path d="M190,284 H704.94484375 Q708.94484375,284 708.94484375,288 V294 Q708.94484375,298 704.94484375,298 H190 Z" fill="#eda100"><title>Under load · Kotlin: 419 MiB</title></path>
+<text x="714.9" y="295" font-size="11" fill="#0b0b0b">419 MiB</text>
+<path d="M190,300 H193.0128125 Q196.025625,300 196.025625,303.0128125 V310.9871875 Q196.025625,314 193.0128125,314 H190 Z" fill="#e87ba4"><title>Under load · Rust: 4.9 MiB</title></path>
+<text x="202.0" y="311" font-size="11" fill="#0b0b0b">4.9 MiB</text>
+<path d="M190,316 H678.07171875 Q682.07171875,316 682.07171875,320 V326 Q682.07171875,330 678.07171875,330 H190 Z" fill="#008300"><title>Under load · Java: 397 MiB</title></path>
+<text x="688.1" y="327" font-size="11" fill="#0b0b0b">397 MiB</text>
+<path d="M190,332 H275.764375 Q279.764375,332 279.764375,336 V342 Q279.764375,346 275.764375,346 H190 Z" fill="#6250d6"><title>Under load · PHP: 72.4 MiB</title></path>
+<text x="285.8" y="343" font-size="11" fill="#0b0b0b">72.4 MiB</text>
+<path d="M190,348 H267.95140625 Q271.95140625,348 271.95140625,352 V358 Q271.95140625,362 267.95140625,362 H190 Z" fill="#e34948"><title>Under load · Python: 66.1 MiB</title></path>
+<text x="278.0" y="359" font-size="11" fill="#0b0b0b">66.1 MiB</text>
+</svg>

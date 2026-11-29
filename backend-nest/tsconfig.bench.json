@@ -1,0 +1,11 @@
+{
+  "extends": "./tsconfig.json",
+  "compilerOptions": {
+    "outDir": "./dist-bench",
+    "incremental": false,
+    "declaration": false,
+    "sourceMap": false
+  },
+  "include": ["bench", "src/mortgage"],
+  "exclude": ["node_modules", "dist", "dist-bench", "**/*spec.ts"]
+}

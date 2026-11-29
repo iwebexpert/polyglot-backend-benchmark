@@ -1,0 +1,24 @@
+ Container mortgage-lab-java-tools-run-f8435fad97ba Creating 
+ Container mortgage-lab-java-tools-run-f8435fad97ba Created 
+Starting a Gradle Daemon, 1 incompatible and 1 stopped Daemons could not be reused, use --status for details
+> Task :compileJava
+> Task :processResources UP-TO-DATE
+> Task :classes
+> Task :compileTestJava UP-TO-DATE
+> Task :spotlessJava
+> Task :spotlessJavaCheck
+> Task :spotlessCheck
+> Task :processTestResources NO-SOURCE
+> Task :testClasses UP-TO-DATE
+OpenJDK 64-Bit Server VM warning: Sharing is only supported for boot loader classes because bootstrap classpath has been appended
+> Task :test
+
+BUILD SUCCESSFUL in 9s
+6 actionable tasks: 4 executed, 2 up-to-date
+Consider enabling configuration cache to speed up this build: https://docs.gradle.org/9.9.1/userguide/configuration_cache_enabling.html
+tests="33" skipped="0" failures="0" errors="0"
+tests="11" skipped="0" failures="0" errors="0"
+tests="11" skipped="0" failures="0" errors="0"
+tests="12" skipped="0" failures="0" errors="0"
+tests="4" skipped="0" failures="0" errors="0"
+tests="2" skipped="0" failures="0" errors="0"

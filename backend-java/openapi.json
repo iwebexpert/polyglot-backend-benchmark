@@ -1,0 +1,380 @@
+{
+  "openapi" : "3.1.0",
+  "info" : {
+    "title" : "Mortgage Lab API (Java)",
+    "description" : "Experimental mortgage calculator. All bank programs are fictional.",
+    "version" : "0.1.0"
+  },
+  "servers" : [ {
+    "url" : "/"
+  } ],
+  "paths" : {
+    "/api/calculate" : {
+      "post" : {
+        "tags" : [ "Calculator" ],
+        "summary" : "Calculate mortgage offers",
+        "description" : "Calculates an offer for every program.\n\nInvalid input is rejected with **422** in one error format, in two stages:\n1. **Structure** (the Java request type): required fields, JSON types, string patterns, `termYears` range, `propertyType` values, unknown fields.\n2. **Business rules** (domain code): `price > 0`, `downPayment < price`.\n\nAn unavailable program is **not** an error: its offer has `available: false`, no `payment` and a list of `reasons`.",
+        "operationId" : "calculate-offers",
+        "requestBody" : {
+          "content" : {
+            "application/json" : {
+              "schema" : {
+                "$ref" : "#/components/schemas/CalculateRequest"
+              }
+            }
+          },
+          "required" : true
+        },
+        "responses" : {
+          "200" : {
+            "description" : "OK",
+            "content" : {
+              "application/json" : {
+                "schema" : {
+                  "$ref" : "#/components/schemas/CalculateResponse"
+                }
+              }
+            }
+          },
+          "422" : {
+            "description" : "Invalid input",
+            "content" : {
+              "application/problem+json" : {
+                "schema" : {
+                  "$ref" : "#/components/schemas/ErrorModel"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/programs/{id}" : {
+      "patch" : {
+        "tags" : [ "Programs" ],
+        "summary" : "Update program terms",
+        "description" : "Changes the interest rate and/or the minimum down payment. Fields that are not sent stay unchanged. New terms apply to subsequent calculations.",
+        "operationId" : "update-program",
+        "parameters" : [ {
+          "name" : "id",
+          "in" : "path",
+          "description" : "Program ID.",
+          "required" : true,
+          "schema" : {
+            "type" : "string",
+            "maxLength" : 64,
+            "minLength" : 0
+          },
+          "example" : "bank-a"
+        } ],
+        "requestBody" : {
+          "content" : {
+            "application/json" : {
+              "schema" : {
+                "$ref" : "#/components/schemas/UpdateProgramRequest"
+              }
+            }
+          },
+          "required" : true
+        },
+        "responses" : {
+          "200" : {
+            "description" : "OK",
+            "content" : {
+              "application/json" : {
+                "schema" : {
+                  "$ref" : "#/components/schemas/Program"
+                }
+              }
+            }
+          },
+          "404" : {
+            "description" : "Program not found",
+            "content" : {
+              "application/problem+json" : {
+                "schema" : {
+                  "$ref" : "#/components/schemas/ErrorModel"
+                }
+              }
+            }
+          },
+          "422" : {
+            "description" : "Invalid input",
+            "content" : {
+              "application/problem+json" : {
+                "schema" : {
+                  "$ref" : "#/components/schemas/ErrorModel"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/programs" : {
+      "get" : {
+        "tags" : [ "Programs" ],
+        "summary" : "List bank programs",
+        "description" : "Returns all bank programs with their current terms and eligibility conditions.",
+        "operationId" : "list-programs",
+        "responses" : {
+          "200" : {
+            "description" : "OK",
+            "content" : {
+              "application/json" : {
+                "schema" : {
+                  "$ref" : "#/components/schemas/ProgramList"
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "components" : {
+    "schemas" : {
+      "CalculateRequest" : {
+        "type" : "object",
+        "properties" : {
+          "price" : {
+            "$ref" : "#/components/schemas/MoneyInput",
+            "description" : "Property price. Must be greater than 0.",
+            "examples" : [ "500000" ]
+          },
+          "downPayment" : {
+            "$ref" : "#/components/schemas/MoneyInput",
+            "description" : "Down payment. Must be less than the price.",
+            "examples" : [ "100000" ]
+          },
+          "termYears" : {
+            "type" : "integer",
+            "format" : "int32",
+            "description" : "Loan term in years.",
+            "example" : 30,
+            "maximum" : 30,
+            "minimum" : 5
+          },
+          "propertyType" : {
+            "$ref" : "#/components/schemas/PropertyType",
+            "example" : "new_building"
+          },
+          "familyProgram" : {
+            "type" : "boolean",
+            "description" : "The borrower meets the family mortgage program conditions.",
+            "example" : true
+          }
+        },
+        "required" : [ "downPayment", "familyProgram", "price", "propertyType", "termYears" ]
+      },
+      "PropertyType" : {
+        "type" : "string",
+        "description" : "`new_building` — primary market, `secondary` — resale.",
+        "enum" : [ "new_building", "secondary" ]
+      },
+      "ErrorDetail" : {
+        "type" : "object",
+        "properties" : {
+          "location" : {
+            "type" : "string",
+            "description" : "Where the error occurred, e.g. 'body.price' or 'path.id'."
+          },
+          "message" : {
+            "type" : "string"
+          },
+          "value" : { }
+        },
+        "required" : [ "location", "message" ]
+      },
+      "ErrorModel" : {
+        "type" : "object",
+        "properties" : {
+          "status" : {
+            "type" : "integer",
+            "format" : "int32"
+          },
+          "title" : {
+            "type" : "string"
+          },
+          "detail" : {
+            "type" : "string"
+          },
+          "errors" : {
+            "type" : "array",
+            "items" : {
+              "$ref" : "#/components/schemas/ErrorDetail"
+            }
+          }
+        },
+        "required" : [ "detail", "status", "title" ]
+      },
+      "CalculateResponse" : {
+        "type" : "object",
+        "properties" : {
+          "offers" : {
+            "type" : "array",
+            "description" : "One offer per program, in program order.",
+            "items" : {
+              "$ref" : "#/components/schemas/Offer"
+            }
+          }
+        },
+        "required" : [ "offers" ]
+      },
+      "Offer" : {
+        "type" : "object",
+        "properties" : {
+          "programId" : {
+            "type" : "string",
+            "example" : "bank-a"
+          },
+          "programName" : {
+            "type" : "string",
+            "example" : "Bank A"
+          },
+          "available" : {
+            "type" : "boolean"
+          },
+          "annualRate" : {
+            "$ref" : "#/components/schemas/Percent",
+            "description" : "Annual interest rate, %."
+          },
+          "loanAmount" : {
+            "$ref" : "#/components/schemas/Money",
+            "description" : "Price minus down payment.",
+            "examples" : [ "400000.00" ]
+          },
+          "payment" : {
+            "$ref" : "#/components/schemas/Payment",
+            "description" : "Present only when the program is available."
+          },
+          "reasons" : {
+            "type" : "array",
+            "description" : "Why the program is unavailable; empty when available.",
+            "items" : {
+              "$ref" : "#/components/schemas/Reason"
+            }
+          }
+        },
+        "required" : [ "annualRate", "available", "loanAmount", "programId", "programName", "reasons" ]
+      },
+      "Payment" : {
+        "type" : "object",
+        "properties" : {
+          "monthly" : {
+            "$ref" : "#/components/schemas/Money",
+            "description" : "Monthly annuity payment."
+          },
+          "total" : {
+            "$ref" : "#/components/schemas/Money",
+            "description" : "Sum of all payments.",
+            "examples" : [ "863352.00" ]
+          },
+          "overpayment" : {
+            "$ref" : "#/components/schemas/Money",
+            "description" : "Total minus loan amount.",
+            "examples" : [ "463352.00" ]
+          }
+        },
+        "required" : [ "monthly", "overpayment", "total" ]
+      },
+      "Reason" : {
+        "type" : "object",
+        "properties" : {
+          "code" : {
+            "$ref" : "#/components/schemas/ReasonCode"
+          },
+          "message" : {
+            "type" : "string"
+          }
+        },
+        "required" : [ "code", "message" ]
+      },
+      "ReasonCode" : {
+        "type" : "string",
+        "description" : "Machine-readable reason why a program is unavailable.",
+        "enum" : [ "down_payment_too_low", "property_type_not_allowed", "family_program_required" ]
+      },
+      "UpdateProgramRequest" : {
+        "type" : "object",
+        "minProperties" : 1,
+        "properties" : {
+          "annualRate" : {
+            "$ref" : "#/components/schemas/Percent",
+            "description" : "New annual interest rate, %. Must be greater than 0.",
+            "examples" : [ "5.50" ]
+          },
+          "minDownPaymentPercent" : {
+            "$ref" : "#/components/schemas/Percent",
+            "description" : "New minimum down payment, % of the property price.",
+            "examples" : [ "15.00" ]
+          }
+        }
+      },
+      "Program" : {
+        "type" : "object",
+        "properties" : {
+          "id" : {
+            "type" : "string",
+            "example" : "bank-a"
+          },
+          "name" : {
+            "type" : "string",
+            "example" : "Bank A"
+          },
+          "annualRate" : {
+            "$ref" : "#/components/schemas/Percent",
+            "description" : "Annual interest rate, %."
+          },
+          "minDownPaymentPercent" : {
+            "$ref" : "#/components/schemas/Percent",
+            "description" : "Minimum down payment, % of the property price.",
+            "examples" : [ "20.00" ]
+          },
+          "propertyTypes" : {
+            "type" : "array",
+            "description" : "Allowed property types; empty means any.",
+            "items" : {
+              "$ref" : "#/components/schemas/PropertyType"
+            }
+          },
+          "familyProgramOnly" : {
+            "type" : "boolean",
+            "description" : "Only for borrowers who meet the family program conditions."
+          }
+        },
+        "required" : [ "annualRate", "familyProgramOnly", "id", "minDownPaymentPercent", "name", "propertyTypes" ]
+      },
+      "ProgramList" : {
+        "type" : "object",
+        "properties" : {
+          "programs" : {
+            "type" : "array",
+            "items" : {
+              "$ref" : "#/components/schemas/Program"
+            }
+          }
+        },
+        "required" : [ "programs" ]
+      },
+      "MoneyInput" : {
+        "type" : "string",
+        "description" : "Non-negative amount in US dollars: a decimal string with up to 12 integer and 2 fractional digits.",
+        "examples" : [ "500000.00" ],
+        "pattern" : "^\\d{1,12}(\\.\\d{1,2})?$"
+      },
+      "Money" : {
+        "type" : "string",
+        "description" : "Amount in US dollars: a decimal string with exactly 2 fractional digits.",
+        "examples" : [ "2398.20" ],
+        "pattern" : "^-?\\d+\\.\\d{2}$"
+      },
+      "Percent" : {
+        "type" : "string",
+        "description" : "Percentage from 0 to 99.99: a decimal string with up to 2 fractional digits.",
+        "examples" : [ "6.00" ],
+        "pattern" : "^\\d{1,2}(\\.\\d{1,2})?$"
+      }
+    }
+  }
+}

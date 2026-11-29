@@ -1,0 +1,80 @@
+{
+  "reference": "go",
+  "types": {
+    "nest": {
+      "identical": 13,
+      "total": 13,
+      "different": [],
+      "errorModelDiffers": []
+    },
+    "dotnet": {
+      "identical": 13,
+      "total": 13,
+      "different": [],
+      "errorModelDiffers": [
+        "ErrorModel",
+        "ErrorDetail"
+      ]
+    },
+    "kotlin": {
+      "identical": 13,
+      "total": 13,
+      "different": [],
+      "errorModelDiffers": [
+        "ErrorModel",
+        "ErrorDetail"
+      ]
+    },
+    "rust": {
+      "identical": 13,
+      "total": 13,
+      "different": [],
+      "errorModelDiffers": [
+        "ErrorModel",
+        "ErrorDetail"
+      ]
+    },
+    "java": {
+      "identical": 13,
+      "total": 13,
+      "different": [],
+      "errorModelDiffers": [
+        "ErrorModel",
+        "ErrorDetail"
+      ]
+    },
+    "php": {
+      "identical": 13,
+      "total": 13,
+      "different": [],
+      "errorModelDiffers": [
+        "ErrorModel",
+        "ErrorDetail"
+      ]
+    },
+    "python": {
+      "identical": 13,
+      "total": 13,
+      "different": [],
+      "errorModelDiffers": [
+        "ErrorModel",
+        "ErrorDetail"
+      ]
+    }
+  },
+  "zod": {
+    "zCalculateRequest": {
+      "payloads": 14,
+      "mismatches": []
+    },
+    "zUpdateProgramRequest": {
+      "payloads": 5,
+      "mismatches": []
+    },
+    "zCalculateResponse": {
+      "payloads": 4,
+      "mismatches": []
+    }
+  },
+  "passed": true
+}

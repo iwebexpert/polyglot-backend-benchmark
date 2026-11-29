@@ -1,0 +1,4 @@
+build/
+.gradle/
+openapi.json
+**/.DS_Store

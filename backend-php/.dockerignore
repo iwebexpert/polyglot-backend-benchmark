@@ -1,0 +1,12 @@
+**/.DS_Store
+**/*.log
+.git/
+.php-cs-fixer.cache
+.phpunit.cache/
+var/
+vendor/
+compose.yaml
+Dockerfile
+README.md
+openapi.json
+config/reference.php

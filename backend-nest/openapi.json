@@ -1,0 +1,504 @@
+{
+  "openapi": "3.0.0",
+  "paths": {
+    "/api/programs": {
+      "get": {
+        "description": "Returns all bank programs with their current terms and eligibility conditions.",
+        "operationId": "list-programs",
+        "parameters": [],
+        "responses": {
+          "200": {
+            "description": "",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ProgramList"
+                }
+              }
+            }
+          }
+        },
+        "summary": "List bank programs",
+        "tags": [
+          "Programs"
+        ]
+      }
+    },
+    "/api/programs/{id}": {
+      "patch": {
+        "description": "Changes the interest rate and/or the minimum down payment. Fields that are not sent stay unchanged. New terms apply to subsequent calculations.",
+        "operationId": "update-program",
+        "parameters": [
+          {
+            "name": "id",
+            "required": true,
+            "in": "path",
+            "description": "Program ID.",
+            "schema": {
+              "type": "string",
+              "maxLength": 64,
+              "description": "Program ID.",
+              "example": "bank-a"
+            }
+          }
+        ],
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/UpdateProgramRequest"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Program"
+                }
+              }
+            }
+          },
+          "404": {
+            "description": "Program not found",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorModel"
+                }
+              }
+            }
+          },
+          "422": {
+            "description": "Invalid input",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorModel"
+                }
+              }
+            }
+          }
+        },
+        "summary": "Update program terms",
+        "tags": [
+          "Programs"
+        ]
+      }
+    },
+    "/api/calculate": {
+      "post": {
+        "description": "Calculates an offer for every program.\n\nInvalid input is rejected with **422** in one error format, in two stages:\n1. **Structure** (Zod schema): required fields, types, string patterns, `termYears` range, `propertyType` values, unknown fields.\n2. **Business rules** (domain code): `price > 0`, `downPayment < price`.\n\nAn unavailable program is **not** an error: its offer has `available: false`, no `payment` and a list of `reasons`.",
+        "operationId": "calculate-offers",
+        "parameters": [],
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/CalculateRequest"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/CalculateResponse"
+                }
+              }
+            }
+          },
+          "422": {
+            "description": "Invalid input",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorModel"
+                }
+              }
+            }
+          }
+        },
+        "summary": "Calculate mortgage offers",
+        "tags": [
+          "Calculator"
+        ]
+      }
+    }
+  },
+  "info": {
+    "title": "Mortgage Lab API (NestJS)",
+    "description": "Experimental mortgage calculator. All bank programs are fictional.",
+    "version": "0.1.0",
+    "contact": {}
+  },
+  "tags": [],
+  "servers": [],
+  "components": {
+    "schemas": {
+      "ProgramList": {
+        "type": "object",
+        "properties": {
+          "programs": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/Program"
+            }
+          }
+        },
+        "required": [
+          "programs"
+        ],
+        "additionalProperties": false
+      },
+      "Program": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "string",
+            "example": "bank-a"
+          },
+          "name": {
+            "type": "string",
+            "example": "Bank A"
+          },
+          "annualRate": {
+            "description": "Annual interest rate, %.",
+            "allOf": [
+              {
+                "$ref": "#/components/schemas/Percent"
+              }
+            ]
+          },
+          "minDownPaymentPercent": {
+            "description": "Minimum down payment, % of the property price.",
+            "allOf": [
+              {
+                "$ref": "#/components/schemas/Percent"
+              }
+            ],
+            "example": "20.00"
+          },
+          "propertyTypes": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/PropertyType"
+            },
+            "description": "Allowed property types; empty means any.",
+            "example": [
+              "new_building"
+            ]
+          },
+          "familyProgramOnly": {
+            "type": "boolean",
+            "description": "Only for borrowers who meet the family program conditions."
+          }
+        },
+        "required": [
+          "id",
+          "name",
+          "annualRate",
+          "minDownPaymentPercent",
+          "propertyTypes",
+          "familyProgramOnly"
+        ],
+        "additionalProperties": false
+      },
+      "Percent": {
+        "type": "string",
+        "pattern": "^\\d{1,2}(\\.\\d{1,2})?$",
+        "description": "Percentage from 0 to 99.99: a decimal string with up to 2 fractional digits.",
+        "example": "6.00"
+      },
+      "PropertyType": {
+        "type": "string",
+        "enum": [
+          "new_building",
+          "secondary"
+        ],
+        "description": "`new_building` — primary market, `secondary` — resale."
+      },
+      "UpdateProgramRequest": {
+        "type": "object",
+        "properties": {
+          "annualRate": {
+            "description": "New annual interest rate, %. Must be greater than 0.",
+            "allOf": [
+              {
+                "$ref": "#/components/schemas/Percent"
+              }
+            ],
+            "example": "5.50"
+          },
+          "minDownPaymentPercent": {
+            "description": "New minimum down payment, % of the property price.",
+            "allOf": [
+              {
+                "$ref": "#/components/schemas/Percent"
+              }
+            ],
+            "example": "15.00"
+          }
+        },
+        "additionalProperties": false,
+        "minProperties": 1
+      },
+      "ErrorModel": {
+        "type": "object",
+        "properties": {
+          "status": {
+            "description": "HTTP status code",
+            "type": "integer",
+            "minimum": -2147483648,
+            "maximum": 2147483647
+          },
+          "title": {
+            "description": "A short, human-readable summary of the problem type.",
+            "type": "string"
+          },
+          "detail": {
+            "description": "A human-readable explanation specific to this occurrence of the problem.",
+            "type": "string"
+          },
+          "errors": {
+            "description": "Optional list of individual error details",
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/ErrorDetail"
+            }
+          }
+        },
+        "additionalProperties": false
+      },
+      "ErrorDetail": {
+        "type": "object",
+        "properties": {
+          "location": {
+            "description": "Where the error occurred, e.g. 'body.price' or 'path.id'",
+            "type": "string"
+          },
+          "message": {
+            "description": "Error message text",
+            "type": "string"
+          },
+          "value": {
+            "description": "The value at the given location"
+          }
+        },
+        "additionalProperties": false
+      },
+      "CalculateRequest": {
+        "type": "object",
+        "properties": {
+          "price": {
+            "description": "Property price. Must be greater than 0.",
+            "allOf": [
+              {
+                "$ref": "#/components/schemas/MoneyInput"
+              }
+            ],
+            "example": "500000"
+          },
+          "downPayment": {
+            "description": "Down payment. Must be less than the price.",
+            "allOf": [
+              {
+                "$ref": "#/components/schemas/MoneyInput"
+              }
+            ],
+            "example": "100000"
+          },
+          "termYears": {
+            "type": "integer",
+            "minimum": 5,
+            "maximum": 30,
+            "description": "Loan term in years.",
+            "example": 30
+          },
+          "propertyType": {
+            "allOf": [
+              {
+                "$ref": "#/components/schemas/PropertyType"
+              }
+            ],
+            "example": "new_building"
+          },
+          "familyProgram": {
+            "type": "boolean",
+            "description": "The borrower meets the family mortgage program conditions.",
+            "example": true
+          }
+        },
+        "required": [
+          "price",
+          "downPayment",
+          "termYears",
+          "propertyType",
+          "familyProgram"
+        ],
+        "additionalProperties": false
+      },
+      "MoneyInput": {
+        "type": "string",
+        "pattern": "^\\d{1,12}(\\.\\d{1,2})?$",
+        "description": "Non-negative amount in US dollars: a decimal string with up to 12 integer and 2 fractional digits.",
+        "example": "500000.00"
+      },
+      "CalculateResponse": {
+        "type": "object",
+        "properties": {
+          "offers": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/Offer"
+            },
+            "description": "One offer per program, in program order."
+          }
+        },
+        "required": [
+          "offers"
+        ],
+        "additionalProperties": false
+      },
+      "Offer": {
+        "type": "object",
+        "properties": {
+          "programId": {
+            "type": "string",
+            "example": "bank-a"
+          },
+          "programName": {
+            "type": "string",
+            "example": "Bank A"
+          },
+          "available": {
+            "type": "boolean"
+          },
+          "annualRate": {
+            "description": "Annual interest rate, %.",
+            "allOf": [
+              {
+                "$ref": "#/components/schemas/Percent"
+              }
+            ]
+          },
+          "loanAmount": {
+            "description": "Price minus down payment.",
+            "allOf": [
+              {
+                "$ref": "#/components/schemas/Money"
+              }
+            ],
+            "example": "400000.00"
+          },
+          "payment": {
+            "description": "Present only when the program is available.",
+            "allOf": [
+              {
+                "$ref": "#/components/schemas/Payment"
+              }
+            ]
+          },
+          "reasons": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/Reason"
+            },
+            "description": "Why the program is unavailable; empty when available."
+          }
+        },
+        "required": [
+          "programId",
+          "programName",
+          "available",
+          "annualRate",
+          "loanAmount",
+          "reasons"
+        ],
+        "additionalProperties": false
+      },
+      "Money": {
+        "type": "string",
+        "pattern": "^-?\\d+\\.\\d{2}$",
+        "description": "Amount in US dollars: a decimal string with exactly 2 fractional digits.",
+        "example": "2398.20"
+      },
+      "Payment": {
+        "type": "object",
+        "properties": {
+          "monthly": {
+            "description": "Monthly annuity payment.",
+            "allOf": [
+              {
+                "$ref": "#/components/schemas/Money"
+              }
+            ]
+          },
+          "total": {
+            "description": "Sum of all payments.",
+            "allOf": [
+              {
+                "$ref": "#/components/schemas/Money"
+              }
+            ],
+            "example": "863352.00"
+          },
+          "overpayment": {
+            "description": "Total minus loan amount.",
+            "allOf": [
+              {
+                "$ref": "#/components/schemas/Money"
+              }
+            ],
+            "example": "463352.00"
+          }
+        },
+        "required": [
+          "monthly",
+          "total",
+          "overpayment"
+        ],
+        "additionalProperties": false
+      },
+      "Reason": {
+        "type": "object",
+        "properties": {
+          "code": {
+            "allOf": [
+              {
+                "$ref": "#/components/schemas/ReasonCode"
+              }
+            ],
+            "example": "down_payment_too_low"
+          },
+          "message": {
+            "type": "string",
+            "example": "down payment must be at least 30% of the price (3000000.00)"
+          }
+        },
+        "required": [
+          "code",
+          "message"
+        ],
+        "additionalProperties": false
+      },
+      "ReasonCode": {
+        "type": "string",
+        "enum": [
+          "down_payment_too_low",
+          "property_type_not_allowed",
+          "family_program_required"
+        ],
+        "description": "Machine-readable reason why a program is unavailable."
+      }
+    }
+  }
+}

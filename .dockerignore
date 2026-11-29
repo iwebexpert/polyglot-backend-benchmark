@@ -1,0 +1,10 @@
+# Build context of frontend/Dockerfile (the repository root): only the npm workspaces.
+*
+!package.json
+!package-lock.json
+!contracts/
+!frontend/
+!tools/package.json
+**/node_modules
+**/dist
+**/.DS_Store

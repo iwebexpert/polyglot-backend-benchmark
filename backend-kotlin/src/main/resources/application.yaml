@@ -1,0 +1,18 @@
+spring:
+  application:
+    name: mortgage-lab
+  jackson:
+    default-property-inclusion: non_null # optional fields are left out, never sent as null
+    find-and-add-modules: false # the Kotlin module is registered as a bean in MortgageLabApplication
+
+springdoc:
+  api-docs:
+    path: /openapi.json
+    version: openapi_3_1
+  writer-with-default-pretty-printer: true
+  default-produces-media-type: application/json
+  override-with-generic-response: false # error responses are declared per operation
+
+server:
+  error:
+    include-stacktrace: never

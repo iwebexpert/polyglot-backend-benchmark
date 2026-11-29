@@ -1,0 +1,99 @@
+{
+    "name": "mortgage-lab/backend-php",
+    "description": "The Mortgage Lab API in PHP (Symfony + NelmioApiDocBundle + BcMath\\Number)",
+    "type": "project",
+    "license": "MIT",
+    "minimum-stability": "stable",
+    "prefer-stable": true,
+    "require": {
+        "php": ">=8.5",
+        "ext-apcu": "*",
+        "ext-bcmath": "*",
+        "ext-ctype": "*",
+        "ext-iconv": "*",
+        "nelmio/api-doc-bundle": "5.13.2",
+        "symfony/console": "8.1.11",
+        "symfony/framework-bundle": "8.1.11",
+        "symfony/property-access": "8.1.11",
+        "symfony/property-info": "8.1.11",
+        "symfony/runtime": "8.1.11",
+        "symfony/serializer": "8.1.11",
+        "symfony/validator": "8.1.11",
+        "symfony/yaml": "8.1.11",
+        "zircote/swagger-php": "7.6.0"
+    },
+    "require-dev": {
+        "friendsofphp/php-cs-fixer": "3.95.30",
+        "phpstan/phpstan": "2.3.5",
+        "phpunit/phpunit": "13.4.7",
+        "symfony/browser-kit": "8.1.11"
+    },
+    "config": {
+        "allow-plugins": {
+            "symfony/runtime": true
+        },
+        "platform": {
+            "php": "8.5.12"
+        },
+        "policy": {
+            "cooldown": {
+                "period": "14 days"
+            },
+            "advisories": {
+                "ignore-id": {
+                    "PKSA-npfz-gx1q-56m6": "CVE-2026-133762, fixed in 8.1.12 (2026-11-25): HTTP workers under the CLI SAPI; FrankenPHP's worker mode sets APP_RUNTIME_MODE and is not affected.",
+                    "PKSA-y4cd-vht6-nc2m": "CVE-2026-133747, fixed in 8.1.12: scoped HTTP clients with caching; the API uses no HTTP client.",
+                    "PKSA-6hr5-x8r3-djyd": "CVE-2026-133745, fixed in 8.1.12: trailing-slash redirects of routes whose path starts with a placeholder accepting '/'; no route here has one.",
+                    "PKSA-k1tg-4k6j-w4xf": "CVE-2026-133743, fixed in 8.1.12: inline fragments with forwarded headers; the API renders no fragments and trusts no proxy.",
+                    "PKSA-pbtx-4qgh-mmkh": "CVE-2026-133746, fixed in 8.1.12: UrlGenerator host checks; the API generates no URLs.",
+                    "PKSA-2vy6-qchn-f13r": "CVE-2026-133754, fixed in 8.1.12: UrlGenerator host placeholders; the API generates no URLs.",
+                    "PKSA-1b51-1qqv-synq": "CVE-2026-133761, fixed in 8.1.12: CsvEncoder; the API decodes JSON only.",
+                    "PKSA-8kyx-1yw4-pbyj": "CVE-2026-133752, fixed in 8.1.12: #[Ignore] with discriminator maps or object_to_populate; the API uses neither."
+                }
+            }
+        },
+        "sort-packages": true
+    },
+    "replace": {
+        "symfony/polyfill-ctype": "*",
+        "symfony/polyfill-iconv": "*",
+        "symfony/polyfill-php72": "*",
+        "symfony/polyfill-php73": "*",
+        "symfony/polyfill-php74": "*",
+        "symfony/polyfill-php80": "*",
+        "symfony/polyfill-php81": "*",
+        "symfony/polyfill-php82": "*",
+        "symfony/polyfill-php83": "*",
+        "symfony/polyfill-php84": "*",
+        "symfony/polyfill-php85": "*"
+    },
+    "conflict": {
+        "symfony/symfony": "*"
+    },
+    "autoload": {
+        "psr-4": {
+            "App\\": "src/"
+        }
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "App\\Tests\\": "tests/"
+        }
+    },
+    "scripts": {
+        "lint": "php-cs-fixer check --diff --show-progress=none",
+        "analyse": "phpstan analyse --no-progress --memory-limit=1G",
+        "unit": "phpunit",
+        "test": [
+            "@lint",
+            "@analyse",
+            "@unit"
+        ]
+    },
+    "scripts-descriptions": {
+        "lint": "Check the coding standard (PHP-CS-Fixer, @Symfony rules)",
+        "analyse": "Static analysis (PHPStan, level max)",
+        "unit": "Domain, store and API tests (PHPUnit)",
+        "test": "All of the above: the gate of make test-php"
+    }
+}

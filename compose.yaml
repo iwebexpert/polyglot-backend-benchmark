@@ -1,0 +1,139 @@
+# Polyglot Backend Benchmark in Docker: the eight production backends of the Mortgage Lab demo API, the
+# shared frontend and the containers that run the checks. Only Docker is needed on the host.
+#
+#   docker compose up -d --build                    all backends + frontend (http://localhost:5173)
+#   BACKEND=kotlin docker compose up -d web          switch the frontend to another backend
+#   docker compose --profile tools run --rm toolbox tools/with-deps.sh npm run parity -w tools
+#
+# The Makefile wraps these commands (make up, make test, make research).
+# Host ports can be overridden when one is taken: NEST_PORT=3001 make up (GO_PORT, NEST_PORT,
+# DOTNET_PORT, KOTLIN_PORT, RUST_PORT, JAVA_PORT, PHP_PORT, PYTHON_PORT, WEB_PORT). The checks and
+# benchmarks reach the backends over Docker networks and do not depend on these ports.
+
+name: mortgage-lab
+
+x-backend: &backend
+  init: true # forward signals, reap zombies: the same for every runtime
+
+services:
+  go:
+    <<: *backend
+    build: { context: ./backend-go, target: prod }
+    image: mortgage-lab/go:local
+    ports: ["${GO_PORT:-8888}:8080"]
+
+  nest:
+    <<: *backend
+    build: { context: ./backend-nest, target: prod }
+    image: mortgage-lab/nest:local
+    ports: ["${NEST_PORT:-3000}:8080"]
+
+  dotnet:
+    <<: *backend
+    build: { context: ./backend-dotnet, target: prod }
+    image: mortgage-lab/dotnet:local
+    ports: ["${DOTNET_PORT:-8082}:8080"]
+
+  kotlin:
+    <<: *backend
+    build: { context: ./backend-kotlin, target: prod }
+    image: mortgage-lab/kotlin:local
+    ports: ["${KOTLIN_PORT:-8083}:8080"]
+
+  rust:
+    <<: *backend
+    build: { context: ./backend-rust, target: prod }
+    image: mortgage-lab/rust:local
+    ports: ["${RUST_PORT:-8084}:8080"]
+
+  java:
+    <<: *backend
+    build: { context: ./backend-java, target: prod }
+    image: mortgage-lab/java:local
+    ports: ["${JAVA_PORT:-8085}:8080"]
+
+  php:
+    <<: *backend
+    build: { context: ./backend-php, target: prod }
+    image: mortgage-lab/php:local
+    ports: ["${PHP_PORT:-8086}:8080"]
+
+  python:
+    <<: *backend
+    build: { context: ./backend-python, target: prod }
+    image: mortgage-lab/python:local
+    ports: ["${PYTHON_PORT:-8087}:8080"]
+
+  web:
+    build: { context: ., dockerfile: frontend/Dockerfile }
+    image: mortgage-lab/web:local
+    environment:
+      BACKEND: ${BACKEND:-go}
+    ports: ["${WEB_PORT:-5173}:80"]
+
+  # Node.js and Chromium for parity, e2e, contract checks, screenshots and reports.
+  toolbox:
+    profiles: [tools]
+    image: mcr.microsoft.com/playwright:v1.65.1-noble
+    working_dir: /repo
+    init: true
+    environment:
+      BACKENDS: go=http://go:8080,nest=http://nest:8080,dotnet=http://dotnet:8080,kotlin=http://kotlin:8080,rust=http://rust:8080,java=http://java:8080,php=http://php:8080,python=http://python:8080
+      npm_config_update_notifier: "false"
+    volumes:
+      - .:/repo
+      - toolbox-modules:/repo/node_modules # Linux packages, kept out of the host tree
+      - toolbox-modules-frontend:/repo/frontend/node_modules
+      - toolbox-modules-contracts:/repo/contracts/node_modules
+      - toolbox-modules-tools:/repo/tools/node_modules
+
+  # Unit and API tests of the Go and NestJS backends (the other six backends bring their own compose files).
+  go-tools:
+    profiles: [tools]
+    image: golang:1.27.4
+    working_dir: /src
+    volumes:
+      - ./backend-go:/src
+      - go-modules:/go/pkg/mod
+      - go-build-cache:/root/.cache/go-build
+
+  nest-tools:
+    profiles: [tools]
+    image: node:24.22.3-trixie-slim
+    working_dir: /src
+    environment:
+      npm_config_update_notifier: "false"
+    volumes:
+      - ./backend-nest:/src
+      - nest-modules:/src/node_modules
+      - nest-dist:/src/dist
+
+  # The benchmark runner (benchmarks/): drives sibling containers through the Docker socket.
+  bench:
+    profiles: [bench]
+    build: ./benchmarks
+    image: mortgage-lab/bench-runner:local
+    working_dir: /repo
+    init: true
+    environment:
+      HOST_REPO: ${HOST_REPO:-} # host path of this directory, for bind mounts of measurement containers
+      HOST_INFO: ${HOST_INFO:-} # hardware and OS of the host (benchmarks/host-info.sh)
+      MLB_CGROUP_PARENT: ${MLB_CGROUP_PARENT:-} # Linux: cgroup slice of the measurement containers (benchmarks/host-monitor.sh)
+    volumes:
+      - .:/repo
+      - /var/run/docker.sock:/var/run/docker.sock
+    networks: [bench]
+
+networks:
+  bench:
+    name: mortgage-lab-bench
+
+volumes:
+  toolbox-modules:
+  toolbox-modules-frontend:
+  toolbox-modules-contracts:
+  toolbox-modules-tools:
+  go-modules:
+  go-build-cache:
+  nest-modules:
+  nest-dist:

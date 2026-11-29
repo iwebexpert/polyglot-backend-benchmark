@@ -1,0 +1,33 @@
+[package]
+name = "mortgage-lab"
+version = "0.1.0"
+edition = "2024"
+rust-version = "1.100"
+publish = false
+default-run = "mortgage-lab"
+description = "The Mortgage Lab API in Rust (Axum + utoipa + rust_decimal)"
+license = "MIT"
+
+[dependencies]
+axum = "0.8.9"
+rust_decimal = { version = "1.43.0", default-features = false, features = ["std"] }
+serde = { version = "1.0.229", features = ["derive"] }
+serde_json = "1.0.154"
+tokio = { version = "1.54.1", features = ["rt-multi-thread", "macros", "net", "signal"] }
+utoipa = "6.0.0"
+yaml_serde = "0.10.7" # the YAML serializer utoipa uses
+
+[dev-dependencies]
+http-body-util = "0.1.5"
+rstest = { version = "0.28.0", default-features = false }
+tower = { version = "0.5.3", features = ["util"] }
+
+[lints.rust]
+unsafe_code = "deny"
+
+[lints.clippy]
+pedantic = { level = "warn", priority = -1 }
+module_name_repetitions = "allow"
+missing_errors_doc = "allow"
+missing_panics_doc = "allow"
+must_use_candidate = "allow"

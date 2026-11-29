@@ -1,0 +1,9 @@
+backend,image_bytes,base_image,artifact,artifact_bytes,artifact_files
+go,12338332,scratch,static binary,8655008,1
+nest,450104316,node:24.22.3-trixie-slim,dist/ + production node_modules/,64377985,11212
+dotnet,186702671,mcr.microsoft.com/dotnet/aspnet:10.0.15-noble-chiseled,published application (framework-dependent),2924812,14
+kotlin,514085807,eclipse-temurin:25.0.5_8-jre-noble,Spring Boot executable jar,32449018,1
+rust,47390584,gcr.io/distroless/cc-debian13:nonroot,"binary (glibc, dynamically linked)",3299104,1
+java,502325952,eclipse-temurin:25.0.5_8-jre-noble,Spring Boot executable jar,26246020,1
+php,358973004,debian:13.7-slim,sources + production vendor/ + warmed cache (the server binary is extra),29265312,3189
+python,303765326,python:3.14.10-slim-trixie,virtual environment: dependencies + the application wheel,84926312,5106

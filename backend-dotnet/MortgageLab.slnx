@@ -1,0 +1,12 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/MortgageLab.Api/MortgageLab.Api.csproj" />
+    <Project Path="src/MortgageLab.Domain/MortgageLab.Domain.csproj" />
+  </Folder>
+  <Folder Name="/bench/">
+    <Project Path="bench/MortgageLab.Bench/MortgageLab.Bench.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/MortgageLab.Tests/MortgageLab.Tests.csproj" />
+  </Folder>
+</Solution>

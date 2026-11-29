@@ -1,0 +1,9 @@
+{
+  "measured": "HTTP throughput, latency, CPU time, memory, cold start, the load-generator checks and the in-process arithmetic come from the five passes of this run.",
+  "previous": {
+    "date": "28 November 2026",
+    "items": "Image sizes, lines of code, dependencies, build times (a single measurement each) and the functional checks",
+    "files": ["footprint.json", "code.json", "build.json", "functional/"],
+    "basis": "on the same host with the same images: the images were built on 28 November and not rebuilt, so every production image had the same size to the byte on both days. After that run only code comments changed in six source files (a sentence about a future database removed, one count corrected, long lines rewrapped); no code changed."
+  }
+}

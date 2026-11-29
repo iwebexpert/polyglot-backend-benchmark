@@ -1,0 +1,18 @@
+{
+  "mode": "full",
+  "suites": {
+    "http": {
+      "seconds": 15875.301,
+      "waitingForQuietSeconds": 0
+    },
+    "footprint": {
+      "seconds": 4.531,
+      "waitingForQuietSeconds": 0
+    },
+    "code": {
+      "seconds": 2.442,
+      "waitingForQuietSeconds": 0
+    }
+  },
+  "measurementSeconds": 15875.301
+}

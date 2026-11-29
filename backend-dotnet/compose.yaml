@@ -1,0 +1,55 @@
+# The .NET backend runs only in Docker: no .NET SDK or runtime on the host.
+# Source code stays in this directory on the host (bind mount); build output
+# and the NuGet cache live in Docker volumes.
+#
+#   docker compose up dev                      API with hot reload on http://localhost:8082
+#   docker compose run --rm tools dotnet test  tests (own build output, can run next to `dev`)
+#   docker compose --profile prod up --build prod   production image on the same port
+
+name: mortgage-lab-dotnet
+
+x-sdk: &sdk
+  image: mcr.microsoft.com/dotnet/sdk:10.0.404 # multi-arch: native arm64 on Apple Silicon
+  working_dir: /src
+
+x-env: &env
+  DOTNET_CLI_TELEMETRY_OPTOUT: "1"
+  DOTNET_NOLOGO: "1"
+  NUGET_XMLDOC_MODE: skip
+
+services:
+  dev:
+    <<: *sdk
+    command: dotnet watch --project src/MortgageLab.Api run --no-launch-profile
+    ports:
+      - "8082:8080"
+    environment:
+      <<: *env
+      ASPNETCORE_ENVIRONMENT: Development
+      ASPNETCORE_HTTP_PORTS: "8080"
+      DOTNET_USE_POLLING_FILE_WATCHER: "true" # file events from macOS bind mounts are not reliable
+      DOTNET_WATCH_RESTART_ON_RUDE_EDIT: "true" # restart instead of asking when hot reload can't apply an edit
+    volumes:
+      - .:/src
+      - artifacts-dev:/src/artifacts
+      - nuget:/root/.nuget/packages
+
+  tools:
+    <<: *sdk
+    profiles: [tools]
+    environment: *env
+    volumes:
+      - .:/src
+      - artifacts-tools:/src/artifacts
+      - nuget:/root/.nuget/packages
+
+  prod:
+    profiles: [prod]
+    build: .
+    ports:
+      - "8082:8080"
+
+volumes:
+  artifacts-dev:
+  artifacts-tools:
+  nuget:

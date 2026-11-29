@@ -1,0 +1,58 @@
+# The Kotlin backend runs only in Docker: no JDK, Kotlin or Gradle on the host.
+# Source code stays in this directory on the host (bind mount); build output,
+# Gradle caches and downloaded dependencies live in Docker volumes.
+#
+#   docker compose up dev                      API on http://localhost:8083, restarts on code changes
+#   docker compose run --rm tools gradle test  tests (own build output, can run next to `dev`)
+#   docker compose --profile prod up --build prod   production image on the same port
+
+name: mortgage-lab-kotlin
+
+x-gradle: &gradle
+  image: gradle:9.9.1-jdk25-noble@sha256:f08dd054e21b26be04f62b10899dcd3e61990bf30e592a7927373aa873e40a90 # official image (Gradle 9.9.1 with JDK 25.0.5+8, pinned by digest), JDK 25 (Temurin), native arm64 on Apple Silicon
+  working_dir: /src
+  environment:
+    GRADLE_USER_HOME: /home/gradle/.gradle # dependency cache: a Docker volume
+    GRADLE_OPTS: -Dorg.gradle.welcome=never
+
+services:
+  dev:
+    <<: *gradle
+    # Spring Boot DevTools restarts the app when classes change; a continuous
+    # Gradle build next to bootRun recompiles them when sources change. The first
+    # compilation runs alone: two builds compiling into build/classes at once race.
+    command: sh -c "gradle classes --quiet && { gradle classes --continuous --quiet & exec gradle bootRun --quiet; }"
+    ports:
+      - "8083:8080"
+    volumes:
+      - .:/src
+      - gradle-dev:/home/gradle/.gradle # Gradle can't share its home across containers:
+      - build-dev:/src/build            # its cross-process locks talk over localhost
+      - project-dev:/src/.gradle
+      - kotlin-dev:/src/.kotlin
+
+  tools:
+    <<: *gradle
+    profiles: [tools]
+    volumes:
+      - .:/src
+      - gradle-tools:/home/gradle/.gradle
+      - build-tools:/src/build
+      - project-tools:/src/.gradle
+      - kotlin-tools:/src/.kotlin
+
+  prod:
+    profiles: [prod]
+    build: .
+    ports:
+      - "8083:8080"
+
+volumes:
+  gradle-dev:
+  gradle-tools:
+  build-dev:
+  project-dev:
+  kotlin-dev:
+  build-tools:
+  project-tools:
+  kotlin-tools:

@@ -1,0 +1,104 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="714" viewBox="0 0 900 714" role="img" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif">
+<title>HTTP throughput</title>
+<desc>Requests per second at 2 vCPUs and at 1 vCPU (k6, closed model, full mode, median of 5 passes). Higher is better.</desc>
+<rect width="900" height="714" fill="#1a1a19"/>
+<text x="24" y="32" font-size="17" font-weight="600" fill="#f0efec">HTTP throughput</text>
+<text x="24" y="54" font-size="13" fill="#c3c2b7">Requests per second at 2 vCPUs and at 1 vCPU (k6, closed model, full mode, median of 5 passes). Higher is better.</text>
+<rect x="24" y="61" width="10" height="10" rx="2" fill="#3987e5"/>
+<text x="39" y="70" font-size="12" fill="#c3c2b7">Go</text>
+<rect x="70.44" y="61" width="10" height="10" rx="2" fill="#d95926"/>
+<text x="85.44" y="70" font-size="12" fill="#c3c2b7">NestJS</text>
+<rect x="143.76" y="61" width="10" height="10" rx="2" fill="#199e70"/>
+<text x="158.76" y="70" font-size="12" fill="#c3c2b7">.NET</text>
+<rect x="203.64" y="61" width="10" height="10" rx="2" fill="#c98500"/>
+<text x="218.64" y="70" font-size="12" fill="#c3c2b7">Kotlin</text>
+<rect x="276.96" y="61" width="10" height="10" rx="2" fill="#d55181"/>
+<text x="291.96" y="70" font-size="12" fill="#c3c2b7">Rust</text>
+<rect x="336.84" y="61" width="10" height="10" rx="2" fill="#0ca30c"/>
+<text x="351.84" y="70" font-size="12" fill="#c3c2b7">Java</text>
+<rect x="396.71999999999997" y="61" width="10" height="10" rx="2" fill="#9085e9"/>
+<text x="411.71999999999997" y="70" font-size="12" fill="#c3c2b7">PHP</text>
+<rect x="449.88" y="61" width="10" height="10" rx="2" fill="#e66767"/>
+<text x="464.88" y="70" font-size="12" fill="#c3c2b7">Python</text>
+<line x1="190.0" y1="86" x2="190.0" y2="654" stroke="#383835" stroke-width="1"/>
+<text x="190.0" y="670" font-size="11" fill="#9a998f" text-anchor="middle">0</text>
+<line x1="396.7" y1="86" x2="396.7" y2="654" stroke="#383835" stroke-width="1"/>
+<text x="396.7" y="670" font-size="11" fill="#9a998f" text-anchor="middle">50k</text>
+<line x1="603.3" y1="86" x2="603.3" y2="654" stroke="#383835" stroke-width="1"/>
+<text x="603.3" y="670" font-size="11" fill="#9a998f" text-anchor="middle">100k</text>
+<line x1="810.0" y1="86" x2="810.0" y2="654" stroke="#383835" stroke-width="1"/>
+<text x="810.0" y="670" font-size="11" fill="#9a998f" text-anchor="middle">150k</text>
+<text x="178" y="153" font-size="12.5" fill="#f0efec" text-anchor="end">GET /api/programs</text>
+<text x="178" y="168" font-size="11" fill="#9a998f" text-anchor="end">32 connections, 2 vCPUs</text>
+<path d="M190,92 H486.26737777777777 Q490.26737777777777,92 490.26737777777777,96 V102 Q490.26737777777777,106 486.26737777777777,106 H190 Z" fill="#3987e5"><title>GET /api/programs · Go: 72.6k</title></path>
+<text x="496.3" y="103" font-size="11" fill="#f0efec">72.6k</text>
+<path d="M190,108 H286.68992888888886 Q290.68992888888886,108 290.68992888888886,112 V118 Q290.68992888888886,122 286.68992888888886,122 H190 Z" fill="#d95926"><title>GET /api/programs · NestJS: 24.4k</title></path>
+<text x="296.7" y="119" font-size="11" fill="#f0efec">24.4k</text>
+<path d="M190,124 H602.6355911111111 Q606.6355911111111,124 606.6355911111111,128 V134 Q606.6355911111111,138 602.6355911111111,138 H190 Z" fill="#199e70"><title>GET /api/programs · .NET: 100.8k</title></path>
+<text x="612.6" y="135" font-size="11" fill="#f0efec">100.8k</text>
+<path d="M190,140 H396.03230222222226 Q400.03230222222226,140 400.03230222222226,144 V150 Q400.03230222222226,154 396.03230222222226,154 H190 Z" fill="#c98500"><title>GET /api/programs · Kotlin: 50.8k</title></path>
+<text x="406.0" y="151" font-size="11" fill="#f0efec">50.8k</text>
+<path d="M190,156 H767.3456177777778 Q771.3456177777778,156 771.3456177777778,160 V166 Q771.3456177777778,170 767.3456177777778,170 H190 Z" fill="#d55181"><title>GET /api/programs · Rust: 140.6k</title></path>
+<text x="777.3" y="167" font-size="11" fill="#f0efec">140.6k</text>
+<path d="M190,172 H400.10556444444444 Q404.10556444444444,172 404.10556444444444,176 V182 Q404.10556444444444,186 400.10556444444444,186 H190 Z" fill="#0ca30c"><title>GET /api/programs · Java: 51.8k</title></path>
+<text x="410.1" y="183" font-size="11" fill="#f0efec">51.8k</text>
+<path d="M190,188 H212.11412444444446 Q216.11412444444446,188 216.11412444444446,192 V198 Q216.11412444444446,202 212.11412444444446,202 H190 Z" fill="#9085e9"><title>GET /api/programs · PHP: 6,318</title></path>
+<text x="222.1" y="199" font-size="11" fill="#f0efec">6,318</text>
+<path d="M190,204 H223.52350222222222 Q227.52350222222222,204 227.52350222222222,208 V214 Q227.52350222222222,218 223.52350222222222,218 H190 Z" fill="#e66767"><title>GET /api/programs · Python: 9,078</title></path>
+<text x="233.5" y="215" font-size="11" fill="#f0efec">9,078</text>
+<text x="178" y="297" font-size="12.5" fill="#f0efec" text-anchor="end">POST /api/calculate</text>
+<text x="178" y="312" font-size="11" fill="#9a998f" text-anchor="end">32 connections, 2 vCPUs</text>
+<path d="M190,236 H289.0223 Q293.0223,236 293.0223,240 V246 Q293.0223,250 289.0223,250 H190 Z" fill="#3987e5"><title>POST /api/calculate · Go: 24.9k</title></path>
+<text x="299.0" y="247" font-size="11" fill="#f0efec">24.9k</text>
+<path d="M190,252 H220.63547333333332 Q224.63547333333332,252 224.63547333333332,256 V262 Q224.63547333333332,266 220.63547333333332,266 H190 Z" fill="#d95926"><title>POST /api/calculate · NestJS: 8,380</title></path>
+<text x="230.6" y="263" font-size="11" fill="#f0efec">8,380</text>
+<path d="M190,268 H405.88858 Q409.88858,268 409.88858,272 V278 Q409.88858,282 405.88858,282 H190 Z" fill="#199e70"><title>POST /api/calculate · .NET: 53.2k</title></path>
+<text x="415.9" y="279" font-size="11" fill="#f0efec">53.2k</text>
+<path d="M190,284 H274.75486 Q278.75486,284 278.75486,288 V294 Q278.75486,298 274.75486,298 H190 Z" fill="#c98500"><title>POST /api/calculate · Kotlin: 21.5k</title></path>
+<text x="284.8" y="295" font-size="11" fill="#f0efec">21.5k</text>
+<path d="M190,300 H641.45138 Q645.45138,300 645.45138,304 V310 Q645.45138,314 641.45138,314 H190 Z" fill="#d55181"><title>POST /api/calculate · Rust: 110.2k</title></path>
+<text x="651.5" y="311" font-size="11" fill="#f0efec">110.2k</text>
+<path d="M190,316 H273.5729333333333 Q277.5729333333333,316 277.5729333333333,320 V326 Q277.5729333333333,330 273.5729333333333,330 H190 Z" fill="#0ca30c"><title>POST /api/calculate · Java: 21.2k</title></path>
+<text x="283.6" y="327" font-size="11" fill="#f0efec">21.2k</text>
+<path d="M190,332 H199.75759333333332 Q203.75759333333332,332 203.75759333333332,336 V342 Q203.75759333333332,346 199.75759333333332,346 H190 Z" fill="#9085e9"><title>POST /api/calculate · PHP: 3,328</title></path>
+<text x="209.8" y="343" font-size="11" fill="#f0efec">3,328</text>
+<path d="M190,348 H207.47638666666666 Q211.47638666666666,348 211.47638666666666,352 V358 Q211.47638666666666,362 207.47638666666666,362 H190 Z" fill="#e66767"><title>POST /api/calculate · Python: 5,196</title></path>
+<text x="217.5" y="359" font-size="11" fill="#f0efec">5,196</text>
+<text x="178" y="441" font-size="12.5" fill="#f0efec" text-anchor="end">GET /api/programs</text>
+<text x="178" y="456" font-size="11" fill="#9a998f" text-anchor="end">32 connections, 1 vCPU</text>
+<path d="M190,380 H382.96407999999997 Q386.96407999999997,380 386.96407999999997,384 V390 Q386.96407999999997,394 382.96407999999997,394 H190 Z" fill="#3987e5"><title>GET /api/programs · Go: 47.7k</title></path>
+<text x="393.0" y="391" font-size="11" fill="#f0efec">47.7k</text>
+<path d="M190,396 H286.5039288888889 Q290.5039288888889,396 290.5039288888889,400 V406 Q290.5039288888889,410 286.5039288888889,410 H190 Z" fill="#d95926"><title>GET /api/programs · NestJS: 24.3k</title></path>
+<text x="296.5" y="407" font-size="11" fill="#f0efec">24.3k</text>
+<path d="M190,412 H437.24962666666664 Q441.24962666666664,412 441.24962666666664,416 V422 Q441.24962666666664,426 437.24962666666664,426 H190 Z" fill="#199e70"><title>GET /api/programs · .NET: 60.8k</title></path>
+<text x="447.2" y="423" font-size="11" fill="#f0efec">60.8k</text>
+<path d="M190,428 H345.23363555555557 Q349.23363555555557,428 349.23363555555557,432 V438 Q349.23363555555557,442 345.23363555555557,442 H190 Z" fill="#c98500"><title>GET /api/programs · Kotlin: 38.5k</title></path>
+<text x="355.2" y="439" font-size="11" fill="#f0efec">38.5k</text>
+<path d="M190,444 H544.1649066666666 Q548.1649066666666,444 548.1649066666666,448 V454 Q548.1649066666666,458 544.1649066666666,458 H190 Z" fill="#d55181"><title>GET /api/programs · Rust: 86.7k</title></path>
+<text x="554.2" y="455" font-size="11" fill="#f0efec">86.7k</text>
+<path d="M190,460 H346.8795288888889 Q350.8795288888889,460 350.8795288888889,464 V470 Q350.8795288888889,474 346.8795288888889,474 H190 Z" fill="#0ca30c"><title>GET /api/programs · Java: 38.9k</title></path>
+<text x="356.9" y="471" font-size="11" fill="#f0efec">38.9k</text>
+<path d="M190,476 H203.10924444444444 Q207.10924444444444,476 207.10924444444444,480 V486 Q207.10924444444444,490 203.10924444444444,490 H190 Z" fill="#9085e9"><title>GET /api/programs · PHP: 4,139</title></path>
+<text x="213.1" y="487" font-size="11" fill="#f0efec">4,139</text>
+<path d="M190,492 H223.58991111111112 Q227.58991111111112,492 227.58991111111112,496 V502 Q227.58991111111112,506 223.58991111111112,506 H190 Z" fill="#e66767"><title>GET /api/programs · Python: 9,094</title></path>
+<text x="233.6" y="503" font-size="11" fill="#f0efec">9,094</text>
+<text x="178" y="585" font-size="12.5" fill="#f0efec" text-anchor="end">POST /api/calculate</text>
+<text x="178" y="600" font-size="11" fill="#9a998f" text-anchor="end">32 connections, 1 vCPU</text>
+<path d="M190,524 H248.53361333333334 Q252.53361333333334,524 252.53361333333334,528 V534 Q252.53361333333334,538 248.53361333333334,538 H190 Z" fill="#3987e5"><title>POST /api/calculate · Go: 15.1k</title></path>
+<text x="258.5" y="535" font-size="11" fill="#f0efec">15.1k</text>
+<path d="M190,540 H220.39718666666667 Q224.39718666666667,540 224.39718666666667,544 V550 Q224.39718666666667,554 220.39718666666667,554 H190 Z" fill="#d95926"><title>POST /api/calculate · NestJS: 8,322</title></path>
+<text x="230.4" y="551" font-size="11" fill="#f0efec">8,322</text>
+<path d="M190,556 H317.85540000000003 Q321.85540000000003,556 321.85540000000003,560 V566 Q321.85540000000003,570 317.85540000000003,570 H190 Z" fill="#199e70"><title>POST /api/calculate · .NET: 31.9k</title></path>
+<text x="327.9" y="567" font-size="11" fill="#f0efec">31.9k</text>
+<path d="M190,572 H238.45634 Q242.45634,572 242.45634,576 V582 Q242.45634,586 238.45634,586 H190 Z" fill="#c98500"><title>POST /api/calculate · Kotlin: 12.7k</title></path>
+<text x="248.5" y="583" font-size="11" fill="#f0efec">12.7k</text>
+<path d="M190,588 H442.12406666666664 Q446.12406666666664,588 446.12406666666664,592 V598 Q446.12406666666664,602 442.12406666666664,602 H190 Z" fill="#d55181"><title>POST /api/calculate · Rust: 62.0k</title></path>
+<text x="452.1" y="599" font-size="11" fill="#f0efec">62.0k</text>
+<path d="M190,604 H232.27370000000002 Q236.27370000000002,604 236.27370000000002,608 V614 Q236.27370000000002,618 232.27370000000002,618 H190 Z" fill="#0ca30c"><title>POST /api/calculate · Java: 11.2k</title></path>
+<text x="242.3" y="615" font-size="11" fill="#f0efec">11.2k</text>
+<path d="M190,620 H193.86673333333331 Q197.73346666666666,620 197.73346666666666,623.8667333333333 V630.1332666666667 Q197.73346666666666,634 193.86673333333331,634 H190 Z" fill="#9085e9"><title>POST /api/calculate · PHP: 1,871</title></path>
+<text x="203.7" y="631" font-size="11" fill="#f0efec">1,871</text>
+<path d="M190,636 H207.31849333333332 Q211.31849333333332,636 211.31849333333332,640 V646 Q211.31849333333332,650 207.31849333333332,650 H190 Z" fill="#e66767"><title>POST /api/calculate · Python: 5,158</title></path>
+<text x="217.3" y="647" font-size="11" fill="#f0efec">5,158</text>
+<text x="24" y="702" font-size="11" fill="#9a998f">Rust GET at 2 vCPUs: at least 90% of the load generator's ceiling, a lower bound.</text>
+</svg>

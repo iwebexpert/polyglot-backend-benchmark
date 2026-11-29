@@ -1,0 +1,105 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="696" viewBox="0 0 900 696" role="img" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif">
+<title>Financial arithmetic in-process on the two machines</title>
+<desc>Microseconds per operation, median of five runs per machine, log scale. Lower is better.</desc>
+<rect width="900" height="696" fill="#fcfcfb"/>
+<text x="24" y="32" font-size="17" font-weight="600" fill="#0b0b0b">Financial arithmetic in-process on the two machines</text>
+<text x="24" y="54" font-size="13" fill="#52514e">Microseconds per operation, median of five runs per machine, log scale. Lower is better.</text>
+<rect x="24" y="61" width="10" height="10" rx="2" fill="#2a78d6"/>
+<text x="39" y="70" font-size="12" fill="#52514e">Go</text>
+<rect x="70.44" y="61" width="10" height="10" rx="2" fill="#eb6834"/>
+<text x="85.44" y="70" font-size="12" fill="#52514e">NestJS</text>
+<rect x="143.76" y="61" width="10" height="10" rx="2" fill="#1baf7a"/>
+<text x="158.76" y="70" font-size="12" fill="#52514e">.NET</text>
+<rect x="203.64" y="61" width="10" height="10" rx="2" fill="#eda100"/>
+<text x="218.64" y="70" font-size="12" fill="#52514e">Kotlin</text>
+<rect x="276.96" y="61" width="10" height="10" rx="2" fill="#e87ba4"/>
+<text x="291.96" y="70" font-size="12" fill="#52514e">Rust</text>
+<rect x="336.84" y="61" width="10" height="10" rx="2" fill="#008300"/>
+<text x="351.84" y="70" font-size="12" fill="#52514e">Java</text>
+<rect x="396.71999999999997" y="61" width="10" height="10" rx="2" fill="#6250d6"/>
+<text x="411.71999999999997" y="70" font-size="12" fill="#52514e">PHP</text>
+<rect x="449.88" y="61" width="10" height="10" rx="2" fill="#e34948"/>
+<text x="464.88" y="70" font-size="12" fill="#52514e">Python</text>
+<line x1="190.0" y1="86" x2="190.0" y2="654" stroke="#e4e3df" stroke-width="1"/>
+<text x="190.0" y="670" font-size="11" fill="#6f6e69" text-anchor="middle">0.1</text>
+<line x1="345.0" y1="86" x2="345.0" y2="654" stroke="#e4e3df" stroke-width="1"/>
+<text x="345.0" y="670" font-size="11" fill="#6f6e69" text-anchor="middle">1</text>
+<line x1="500.0" y1="86" x2="500.0" y2="654" stroke="#e4e3df" stroke-width="1"/>
+<text x="500.0" y="670" font-size="11" fill="#6f6e69" text-anchor="middle">10</text>
+<line x1="655.0" y1="86" x2="655.0" y2="654" stroke="#e4e3df" stroke-width="1"/>
+<text x="655.0" y="670" font-size="11" fill="#6f6e69" text-anchor="middle">100</text>
+<line x1="810.0" y1="86" x2="810.0" y2="654" stroke="#e4e3df" stroke-width="1"/>
+<text x="810.0" y="670" font-size="11" fill="#6f6e69" text-anchor="middle">1000</text>
+<text x="178" y="153" font-size="12.5" fill="#0b0b0b" text-anchor="end">One annuity payment</text>
+<text x="178" y="168" font-size="11" fill="#6f6e69" text-anchor="end">Apple M4 Max</text>
+<path d="M190,92 H536.1405673820143 Q540.1405673820143,92 540.1405673820143,96 V102 Q540.1405673820143,106 536.1405673820143,106 H190 Z" fill="#2a78d6"><title>One annuity payment · Go: 18.2</title></path>
+<text x="546.1" y="103" font-size="11" fill="#0b0b0b">18.2</text>
+<path d="M190,108 H522.3467031752621 Q526.3467031752621,108 526.3467031752621,112 V118 Q526.3467031752621,122 522.3467031752621,122 H190 Z" fill="#eb6834"><title>One annuity payment · NestJS: 14.8</title></path>
+<text x="532.3" y="119" font-size="11" fill="#0b0b0b">14.8</text>
+<path d="M190,124 H299.250977678662 Q303.250977678662,124 303.250977678662,128 V134 Q303.250977678662,138 299.250977678662,138 H190 Z" fill="#1baf7a"><title>One annuity payment · .NET: 0.54</title></path>
+<text x="309.3" y="135" font-size="11" fill="#0b0b0b">0.54</text>
+<path d="M190,140 H588.0273849955352 Q592.0273849955352,140 592.0273849955352,144 V150 Q592.0273849955352,154 588.0273849955352,154 H190 Z" fill="#eda100"><title>One annuity payment · Kotlin: 39.2</title></path>
+<text x="598.0" y="151" font-size="11" fill="#0b0b0b">39.2</text>
+<path d="M190,156 H308.2203404944169 Q312.2203404944169,156 312.2203404944169,160 V166 Q312.2203404944169,170 308.2203404944169,170 H190 Z" fill="#e87ba4"><title>One annuity payment · Rust: 0.61</title></path>
+<text x="318.2" y="167" font-size="11" fill="#0b0b0b">0.61</text>
+<path d="M190,172 H586.993224331938 Q590.993224331938,172 590.993224331938,176 V182 Q590.993224331938,186 586.993224331938,186 H190 Z" fill="#008300"><title>One annuity payment · Java: 38.6</title></path>
+<text x="597.0" y="183" font-size="11" fill="#0b0b0b">38.6</text>
+<path d="M190,188 H650.7835111872877 Q654.7835111872877,188 654.7835111872877,192 V198 Q654.7835111872877,202 650.7835111872877,202 H190 Z" fill="#6250d6"><title>One annuity payment · PHP: 99.7</title></path>
+<text x="660.8" y="199" font-size="11" fill="#0b0b0b">99.7</text>
+<path d="M190,204 H408.8360380085047 Q412.8360380085047,204 412.8360380085047,208 V214 Q412.8360380085047,218 408.8360380085047,218 H190 Z" fill="#e34948"><title>One annuity payment · Python: 2.74</title></path>
+<text x="418.8" y="215" font-size="11" fill="#0b0b0b">2.74</text>
+<text x="178" y="297" font-size="12.5" fill="#0b0b0b" text-anchor="end">One annuity payment</text>
+<text x="178" y="312" font-size="11" fill="#6f6e69" text-anchor="end">AMD Ryzen 7 H 255</text>
+<path d="M190,236 H559.0881337523389 Q563.0881337523389,236 563.0881337523389,240 V246 Q563.0881337523389,250 559.0881337523389,250 H190 Z" fill="#2a78d6"><title>One annuity payment · Go: 25.5</title></path>
+<text x="569.1" y="247" font-size="11" fill="#0b0b0b">25.5</text>
+<path d="M190,252 H562.1679144338824 Q566.1679144338824,252 566.1679144338824,256 V262 Q566.1679144338824,266 562.1679144338824,266 H190 Z" fill="#eb6834"><title>One annuity payment · NestJS: 26.7</title></path>
+<text x="572.2" y="263" font-size="11" fill="#0b0b0b">26.7</text>
+<path d="M190,268 H309.604685928614 Q313.604685928614,268 313.604685928614,272 V278 Q313.604685928614,282 309.604685928614,282 H190 Z" fill="#1baf7a"><title>One annuity payment · .NET: 0.63</title></path>
+<text x="319.6" y="279" font-size="11" fill="#0b0b0b">0.63</text>
+<path d="M190,284 H587.1179037884535 Q591.1179037884535,284 591.1179037884535,288 V294 Q591.1179037884535,298 587.1179037884535,298 H190 Z" fill="#eda100"><title>One annuity payment · Kotlin: 38.7</title></path>
+<text x="597.1" y="295" font-size="11" fill="#0b0b0b">38.7</text>
+<path d="M190,300 H351.7010884811415 Q355.7010884811415,300 355.7010884811415,304 V310 Q355.7010884811415,314 351.7010884811415,314 H190 Z" fill="#e87ba4"><title>One annuity payment · Rust: 1.17</title></path>
+<text x="361.7" y="311" font-size="11" fill="#0b0b0b">1.17</text>
+<path d="M190,316 H585.6586950808107 Q589.6586950808107,316 589.6586950808107,320 V326 Q589.6586950808107,330 585.6586950808107,330 H190 Z" fill="#008300"><title>One annuity payment · Java: 37.9</title></path>
+<text x="595.7" y="327" font-size="11" fill="#0b0b0b">37.9</text>
+<path d="M190,332 H662.725378642973 Q666.725378642973,332 666.725378642973,336 V342 Q666.725378642973,346 662.725378642973,346 H190 Z" fill="#6250d6"><title>One annuity payment · PHP: 119.0</title></path>
+<text x="672.7" y="343" font-size="11" fill="#0b0b0b">119.0</text>
+<path d="M190,348 H443.90045687225006 Q447.90045687225006,348 447.90045687225006,352 V358 Q447.90045687225006,362 443.90045687225006,362 H190 Z" fill="#e34948"><title>One annuity payment · Python: 4.61</title></path>
+<text x="453.9" y="359" font-size="11" fill="#0b0b0b">4.61</text>
+<text x="178" y="441" font-size="12.5" fill="#0b0b0b" text-anchor="end">Offers, 1 thread</text>
+<text x="178" y="456" font-size="11" fill="#6f6e69" text-anchor="end">Apple M4 Max</text>
+<path d="M190,380 H517.7263642706002 Q521.7263642706002,380 521.7263642706002,384 V390 Q521.7263642706002,394 517.7263642706002,394 H190 Z" fill="#2a78d6"><title>Offers, 1 thread · Go: 13.8</title></path>
+<text x="527.7" y="391" font-size="11" fill="#0b0b0b">13.8</text>
+<path d="M190,396 H531.4421391402351 Q535.4421391402351,396 535.4421391402351,400 V406 Q535.4421391402351,410 531.4421391402351,410 H190 Z" fill="#eb6834"><title>Offers, 1 thread · NestJS: 16.9</title></path>
+<text x="541.4" y="407" font-size="11" fill="#0b0b0b">16.9</text>
+<path d="M190,412 H352.1620311147442 Q356.1620311147442,412 356.1620311147442,416 V422 Q356.1620311147442,426 352.1620311147442,426 H190 Z" fill="#1baf7a"><title>Offers, 1 thread · .NET: 1.18</title></path>
+<text x="362.2" y="423" font-size="11" fill="#0b0b0b">1.18</text>
+<path d="M190,428 H547.1561130390007 Q551.1561130390007,428 551.1561130390007,432 V438 Q551.1561130390007,442 547.1561130390007,442 H190 Z" fill="#eda100"><title>Offers, 1 thread · Kotlin: 21.4</title></path>
+<text x="557.2" y="439" font-size="11" fill="#0b0b0b">21.4</text>
+<path d="M190,444 H340.77833947777935 Q344.77833947777935,444 344.77833947777935,448 V454 Q344.77833947777935,458 340.77833947777935,458 H190 Z" fill="#e87ba4"><title>Offers, 1 thread · Rust: 1.00</title></path>
+<text x="350.8" y="455" font-size="11" fill="#0b0b0b">1.00</text>
+<path d="M190,460 H548.3060566717118 Q552.3060566717118,460 552.3060566717118,464 V470 Q552.3060566717118,474 548.3060566717118,474 H190 Z" fill="#008300"><title>Offers, 1 thread · Java: 21.7</title></path>
+<text x="558.3" y="471" font-size="11" fill="#0b0b0b">21.7</text>
+<path d="M190,476 H582.7464757269308 Q586.7464757269308,476 586.7464757269308,480 V486 Q586.7464757269308,490 582.7464757269308,490 H190 Z" fill="#6250d6"><title>Offers, 1 thread · PHP: 36.3</title></path>
+<text x="592.7" y="487" font-size="11" fill="#0b0b0b">36.3</text>
+<path d="M190,492 H481.5423897463255 Q485.5423897463255,492 485.5423897463255,496 V502 Q485.5423897463255,506 481.5423897463255,506 H190 Z" fill="#e34948"><title>Offers, 1 thread · Python: 8.07</title></path>
+<text x="491.5" y="503" font-size="11" fill="#0b0b0b">8.07</text>
+<text x="178" y="585" font-size="12.5" fill="#0b0b0b" text-anchor="end">Offers, 1 thread</text>
+<text x="178" y="600" font-size="11" fill="#6f6e69" text-anchor="end">AMD Ryzen 7 H 255</text>
+<path d="M190,524 H540.7060575802329 Q544.7060575802329,524 544.7060575802329,528 V534 Q544.7060575802329,538 540.7060575802329,538 H190 Z" fill="#2a78d6"><title>Offers, 1 thread · Go: 19.4</title></path>
+<text x="550.7" y="535" font-size="11" fill="#0b0b0b">19.4</text>
+<path d="M190,540 H565.5980652605297 Q569.5980652605297,540 569.5980652605297,544 V550 Q569.5980652605297,554 565.5980652605297,554 H190 Z" fill="#eb6834"><title>Offers, 1 thread · NestJS: 28.1</title></path>
+<text x="575.6" y="551" font-size="11" fill="#0b0b0b">28.1</text>
+<path d="M190,556 H366.26913267125553 Q370.26913267125553,556 370.26913267125553,560 V566 Q370.26913267125553,570 366.26913267125553,570 H190 Z" fill="#1baf7a"><title>Offers, 1 thread · .NET: 1.46</title></path>
+<text x="376.3" y="567" font-size="11" fill="#0b0b0b">1.46</text>
+<path d="M190,572 H551.8937668755837 Q555.8937668755837,572 555.8937668755837,576 V582 Q555.8937668755837,586 551.8937668755837,586 H190 Z" fill="#eda100"><title>Offers, 1 thread · Kotlin: 22.9</title></path>
+<text x="561.9" y="583" font-size="11" fill="#0b0b0b">22.9</text>
+<path d="M190,588 H373.99733415743174 Q377.99733415743174,588 377.99733415743174,592 V598 Q377.99733415743174,602 373.99733415743174,602 H190 Z" fill="#e87ba4"><title>Offers, 1 thread · Rust: 1.63</title></path>
+<text x="384.0" y="599" font-size="11" fill="#0b0b0b">1.63</text>
+<path d="M190,604 H553.128735700123 Q557.128735700123,604 557.128735700123,608 V614 Q557.128735700123,618 553.128735700123,618 H190 Z" fill="#008300"><title>Offers, 1 thread · Java: 23.4</title></path>
+<text x="563.1" y="615" font-size="11" fill="#0b0b0b">23.4</text>
+<path d="M190,620 H594.1316844861044 Q598.1316844861044,620 598.1316844861044,624 V630 Q598.1316844861044,634 594.1316844861044,634 H190 Z" fill="#6250d6"><title>Offers, 1 thread · PHP: 43.0</title></path>
+<text x="604.1" y="631" font-size="11" fill="#0b0b0b">43.0</text>
+<path d="M190,636 H516.0960784977904 Q520.0960784977904,636 520.0960784977904,640 V646 Q520.0960784977904,650 516.0960784977904,650 H190 Z" fill="#e34948"><title>Offers, 1 thread · Python: 13.5</title></path>
+<text x="526.1" y="647" font-size="11" fill="#0b0b0b">13.5</text>
+</svg>

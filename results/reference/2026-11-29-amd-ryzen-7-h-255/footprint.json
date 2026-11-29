@@ -1,0 +1,72 @@
+{
+  "backends": {
+    "go": {
+      "imageBytes": 12338332,
+      "baseImage": "scratch",
+      "baseImageBytes": 0,
+      "artifact": "static binary",
+      "artifactBytes": 8655008,
+      "artifactFiles": 1
+    },
+    "nest": {
+      "imageBytes": 450104316,
+      "baseImage": "node:24.22.3-trixie-slim",
+      "baseImageBytes": 334758390,
+      "artifact": "dist/ + production node_modules/",
+      "artifactBytes": 64377985,
+      "artifactFiles": 11212,
+      "breakdown": {
+        "dist": 11323818,
+        "nodeModules": 64315529
+      }
+    },
+    "dotnet": {
+      "imageBytes": 186702671,
+      "baseImage": "mcr.microsoft.com/dotnet/aspnet:10.0.15-noble-chiseled",
+      "baseImageBytes": 181722650,
+      "artifact": "published application (framework-dependent)",
+      "artifactBytes": 2924812,
+      "artifactFiles": 14
+    },
+    "kotlin": {
+      "imageBytes": 514085807,
+      "baseImage": "eclipse-temurin:25.0.5_8-jre-noble",
+      "baseImageBytes": 452323764,
+      "artifact": "Spring Boot executable jar",
+      "artifactBytes": 32449018,
+      "artifactFiles": 1
+    },
+    "rust": {
+      "imageBytes": 47390584,
+      "baseImage": "gcr.io/distroless/cc-debian13:nonroot",
+      "baseImageBytes": 42948026,
+      "artifact": "binary (glibc, dynamically linked)",
+      "artifactBytes": 3299104,
+      "artifactFiles": 1
+    },
+    "java": {
+      "imageBytes": 502325952,
+      "baseImage": "eclipse-temurin:25.0.5_8-jre-noble",
+      "baseImageBytes": 452323764,
+      "artifact": "Spring Boot executable jar",
+      "artifactBytes": 26246020,
+      "artifactFiles": 1
+    },
+    "php": {
+      "imageBytes": 358973004,
+      "baseImage": "debian:13.7-slim",
+      "baseImageBytes": 117565252,
+      "artifact": "sources + production vendor/ + warmed cache (the server binary is extra)",
+      "artifactBytes": 29265312,
+      "artifactFiles": 3189
+    },
+    "python": {
+      "imageBytes": 303765326,
+      "baseImage": "python:3.14.10-slim-trixie",
+      "baseImageBytes": 178294865,
+      "artifact": "virtual environment: dependencies + the application wheel",
+      "artifactBytes": 84926312,
+      "artifactFiles": 5106
+    }
+  }
+}

@@ -1,0 +1,3621 @@
+{
+  "pass": 2,
+  "backend": "java",
+  "cpus": 1,
+  "variant": "control",
+  "cpuset": "2",
+  "javaToolOptions": null,
+  "dockerRun": [
+    "run",
+    "-d",
+    "--name",
+    "mlb-java",
+    "--network",
+    "mortgage-lab-bench",
+    "--cpuset-cpus",
+    "2",
+    "--memory",
+    "1g",
+    "--memory-swap",
+    "1g",
+    "--cgroup-parent",
+    "mortgagelab.slice",
+    "-v",
+    "<repository>/results/local/jvm-warmup-2026-11-29/pass-2/java-1vcpu-control:/jvmlogs",
+    "mortgage-lab/java:local"
+  ],
+  "containerId": "f5c4deb0803597764f12b35d75f0972475720bedb787b0d9f9e14ede82641eff",
+  "quiet": {
+    "foreignCpuCores": 0
+  },
+  "startedAt": "2026-11-29T19:26:40.455Z",
+  "readyMs": 4986.7844779998995,
+  "firstCalculateMs": 152.3886469998397,
+  "k6StartMs": 1795980405932,
+  "phases": [
+    {
+      "name": "warmup",
+      "endpoint": "mixed",
+      "model": "closed",
+      "concurrency": 32,
+      "rate": null,
+      "durationSeconds": 30,
+      "requests": 95802,
+      "rps": 3193.4,
+      "latencyMs": {
+        "avg": 9.975480325441993,
+        "min": 0.148765,
+        "p50": 6.6337335,
+        "p90": 17.240324800000007,
+        "p95": 29.652582299999978,
+        "p99": 69.83135703,
+        "max": 340.218271
+      },
+      "badResponses": 0,
+      "failedRate": 0,
+      "droppedIterations": 0,
+      "backendCpuCores": 0.9904019315532591,
+      "backendMemoryMaxBytes": 220946432,
+      "loadgenCpuCores": 0.4761650468700955,
+      "fromMs": 1795980405932,
+      "toMs": 1795980435932
+    },
+    {
+      "name": "warm_calc_1",
+      "endpoint": "calculate",
+      "model": "closed",
+      "concurrency": 32,
+      "rate": null,
+      "durationSeconds": 10,
+      "requests": 56660,
+      "rps": 5666,
+      "latencyMs": {
+        "avg": 5.6094197227673614,
+        "min": 0.141001,
+        "p50": 4.306917,
+        "p90": 8.929663999999999,
+        "p95": 11.006921049999999,
+        "p99": 27.394363609999978,
+        "max": 124.426954
+      },
+      "badResponses": 0,
+      "failedRate": 0,
+      "droppedIterations": 0,
+      "backendCpuCores": 0.966226286330021,
+      "backendMemoryMaxBytes": 231636992,
+      "loadgenCpuCores": 0.6910690421314739,
+      "fromMs": 1795980436432,
+      "toMs": 1795980446432
+    },
+    {
+      "name": "warm_calc_2",
+      "endpoint": "calculate",
+      "model": "closed",
+      "concurrency": 32,
+      "rate": null,
+      "durationSeconds": 10,
+      "requests": 106861,
+      "rps": 10686.1,
+      "latencyMs": {
+        "avg": 2.9598512224759306,
+        "min": 0.09246,
+        "p50": 2.7751,
+        "p90": 3.963177,
+        "p95": 4.662679,
+        "p99": 9.378376399999983,
+        "max": 58.160149
+      },
+      "badResponses": 0,
+      "failedRate": 0,
+      "droppedIterations": 0,
+      "backendCpuCores": 0.9852580524641212,
+      "backendMemoryMaxBytes": 252137472,
+      "loadgenCpuCores": 1.185445532303688,
+      "fromMs": 1795980446932,
+      "toMs": 1795980456932
+    },
+    {
+      "name": "warm_calc_3",
+      "endpoint": "calculate",
+      "model": "closed",
+      "concurrency": 32,
+      "rate": null,
+      "durationSeconds": 10,
+      "requests": 108337,
+      "rps": 10833.7,
+      "latencyMs": {
+        "avg": 2.9192265223792284,
+        "min": 0.093012,
+        "p50": 2.762388,
+        "p90": 3.8461050000000006,
+        "p95": 4.456755399999999,
+        "p99": 9.68732024,
+        "max": 48.129145
+      },
+      "badResponses": 0,
+      "failedRate": 0,
+      "droppedIterations": 0,
+      "backendCpuCores": 0.9517088978419037,
+      "backendMemoryMaxBytes": 271237120,
+      "loadgenCpuCores": 1.1245190828619513,
+      "fromMs": 1795980457432,
+      "toMs": 1795980467432
+    },
+    {
+      "name": "warm_calc_4",
+      "endpoint": "calculate",
+      "model": "closed",
+      "concurrency": 32,
+      "rate": null,
+      "durationSeconds": 10,
+      "requests": 109645,
+      "rps": 10964.5,
+      "latencyMs": {
+        "avg": 2.8843839499840547,
+        "min": 0.104493,
+        "p50": 2.753441,
+        "p90": 3.809230600000001,
+        "p95": 4.345222999999998,
+        "p99": 8.28484392,
+        "max": 46.906825
+      },
+      "badResponses": 0,
+      "failedRate": 0,
+      "droppedIterations": 0,
+      "backendCpuCores": 0.9941473109142097,
+      "backendMemoryMaxBytes": 290963456,
+      "loadgenCpuCores": 1.1674735670626573,
+      "fromMs": 1795980467932,
+      "toMs": 1795980477932
+    },
+    {
+      "name": "warm_calc_5",
+      "endpoint": "calculate",
+      "model": "closed",
+      "concurrency": 32,
+      "rate": null,
+      "durationSeconds": 10,
+      "requests": 108965,
+      "rps": 10896.5,
+      "latencyMs": {
+        "avg": 2.901694305400809,
+        "min": 0.095237,
+        "p50": 2.730609,
+        "p90": 3.8159946,
+        "p95": 4.420162,
+        "p99": 10.095631600000003,
+        "max": 45.143473
+      },
+      "badResponses": 0,
+      "failedRate": 0,
+      "droppedIterations": 0,
+      "backendCpuCores": 0.9496254492969299,
+      "backendMemoryMaxBytes": 311607296,
+      "loadgenCpuCores": 1.1036630674445786,
+      "fromMs": 1795980478432,
+      "toMs": 1795980488432
+    },
+    {
+      "name": "warm_calc_6",
+      "endpoint": "calculate",
+      "model": "closed",
+      "concurrency": 32,
+      "rate": null,
+      "durationSeconds": 10,
+      "requests": 109646,
+      "rps": 10964.6,
+      "latencyMs": {
+        "avg": 2.8844094697937073,
+        "min": 0.095576,
+        "p50": 2.753676,
+        "p90": 3.8182340000000003,
+        "p95": 4.3988955,
+        "p99": 8.470787600000019,
+        "max": 47.365651
+      },
+      "badResponses": 0,
+      "failedRate": 0,
+      "droppedIterations": 0,
+      "backendCpuCores": 0.9891770723107575,
+      "backendMemoryMaxBytes": 330973184,
+      "loadgenCpuCores": 1.143039534496511,
+      "fromMs": 1795980488932,
+      "toMs": 1795980498932
+    },
+    {
+      "name": "warm_calc_7",
+      "endpoint": "calculate",
+      "model": "closed",
+      "concurrency": 32,
+      "rate": null,
+      "durationSeconds": 10,
+      "requests": 108388,
+      "rps": 10838.8,
+      "latencyMs": {
+        "avg": 2.91874547535703,
+        "min": 0.088424,
+        "p50": 2.7705575,
+        "p90": 3.8899903,
+        "p95": 4.53711815,
+        "p99": 9.028259990000032,
+        "max": 40.354028
+      },
+      "badResponses": 0,
+      "failedRate": 0,
+      "droppedIterations": 0,
+      "backendCpuCores": 0.9544073443619339,
+      "backendMemoryMaxBytes": 351219712,
+      "loadgenCpuCores": 1.0778104223890075,
+      "fromMs": 1795980499432,
+      "toMs": 1795980509432
+    },
+    {
+      "name": "warm_calc_8",
+      "endpoint": "calculate",
+      "model": "closed",
+      "concurrency": 32,
+      "rate": null,
+      "durationSeconds": 10,
+      "requests": 112352,
+      "rps": 11235.2,
+      "latencyMs": {
+        "avg": 2.8147475346767195,
+        "min": 0.101096,
+        "p50": 2.663654,
+        "p90": 3.734394,
+        "p95": 4.2559574,
+        "p99": 7.054365890000003,
+        "max": 50.942554
+      },
+      "badResponses": 0,
+      "failedRate": 0,
+      "droppedIterations": 0,
+      "backendCpuCores": 0.9806410482053909,
+      "backendMemoryMaxBytes": 421158912,
+      "loadgenCpuCores": 1.1406874226491837,
+      "fromMs": 1795980509932,
+      "toMs": 1795980519932
+    },
+    {
+      "name": "warm_calc_9",
+      "endpoint": "calculate",
+      "model": "closed",
+      "concurrency": 32,
+      "rate": null,
+      "durationSeconds": 10,
+      "requests": 120056,
+      "rps": 12005.6,
+      "latencyMs": {
+        "avg": 2.6330898536266427,
+        "min": 0.09755,
+        "p50": 2.5623924999999996,
+        "p90": 3.5574925,
+        "p95": 3.9048592500000003,
+        "p99": 5.075692399999996,
+        "max": 30.955741
+      },
+      "badResponses": 0,
+      "failedRate": 0,
+      "droppedIterations": 0,
+      "backendCpuCores": 0.9612660147410355,
+      "backendMemoryMaxBytes": 421154816,
+      "loadgenCpuCores": 1.1530572711518143,
+      "fromMs": 1795980520432,
+      "toMs": 1795980530432
+    },
+    {
+      "name": "warm_calc_10",
+      "endpoint": "calculate",
+      "model": "closed",
+      "concurrency": 32,
+      "rate": null,
+      "durationSeconds": 10,
+      "requests": 120220,
+      "rps": 12022,
+      "latencyMs": {
+        "avg": 2.6286987711778456,
+        "min": 0.090278,
+        "p50": 2.5701315,
+        "p90": 3.518655,
+        "p95": 3.8921979999999996,
+        "p99": 5.039694319999998,
+        "max": 41.411482
+      },
+      "badResponses": 0,
+      "failedRate": 0,
+      "droppedIterations": 0,
+      "backendCpuCores": 0.9731098613545807,
+      "backendMemoryMaxBytes": 421154816,
+      "loadgenCpuCores": 1.181515857839232,
+      "fromMs": 1795980530932,
+      "toMs": 1795980540932
+    },
+    {
+      "name": "warm_calc_11",
+      "endpoint": "calculate",
+      "model": "closed",
+      "concurrency": 32,
+      "rate": null,
+      "durationSeconds": 10,
+      "requests": 120099,
+      "rps": 12009.9,
+      "latencyMs": {
+        "avg": 2.6315218484417526,
+        "min": 0.097801,
+        "p50": 2.56375,
+        "p90": 3.5345075999999995,
+        "p95": 3.9150029999999996,
+        "p99": 4.98481702,
+        "max": 34.713579
+      },
+      "badResponses": 0,
+      "failedRate": 0,
+      "droppedIterations": 0,
+      "backendCpuCores": 0.9677024806683716,
+      "backendMemoryMaxBytes": 421220352,
+      "loadgenCpuCores": 1.167376972654689,
+      "fromMs": 1795980541432,
+      "toMs": 1795980551432
+    },
+    {
+      "name": "warm_calc_12",
+      "endpoint": "calculate",
+      "model": "closed",
+      "concurrency": 32,
+      "rate": null,
+      "durationSeconds": 10,
+      "requests": 119961,
+      "rps": 11996.1,
+      "latencyMs": {
+        "avg": 2.6342686915913966,
+        "min": 0.082793,
+        "p50": 2.55285,
+        "p90": 3.539684,
+        "p95": 3.91646,
+        "p99": 5.1144917999999935,
+        "max": 44.744784
+      },
+      "badResponses": 0,
+      "failedRate": 0,
+      "droppedIterations": 0,
+      "backendCpuCores": 0.965376097163733,
+      "backendMemoryMaxBytes": 421220352,
+      "loadgenCpuCores": 1.1699090415297027,
+      "fromMs": 1795980551932,
+      "toMs": 1795980561932
+    },
+    {
+      "name": "warm_calc_13",
+      "endpoint": "calculate",
+      "model": "closed",
+      "concurrency": 32,
+      "rate": null,
+      "durationSeconds": 10,
+      "requests": 118261,
+      "rps": 11826.1,
+      "latencyMs": {
+        "avg": 2.673409375973477,
+        "min": 0.090678,
+        "p50": 2.571545,
+        "p90": 3.603853,
+        "p95": 4.052392,
+        "p99": 5.868704399999997,
+        "max": 55.474269
+      },
+      "badResponses": 0,
+      "failedRate": 0,
+      "droppedIterations": 0,
+      "backendCpuCores": 0.9752048387836487,
+      "backendMemoryMaxBytes": 421310464,
+      "loadgenCpuCores": 1.1466596258070405,
+      "fromMs": 1795980562432,
+      "toMs": 1795980572432
+    },
+    {
+      "name": "warm_calc_14",
+      "endpoint": "calculate",
+      "model": "closed",
+      "concurrency": 32,
+      "rate": null,
+      "durationSeconds": 10,
+      "requests": 119274,
+      "rps": 11927.4,
+      "latencyMs": {
+        "avg": 2.6504337622616805,
+        "min": 0.093033,
+        "p50": 2.564943,
+        "p90": 3.5907169999999997,
+        "p95": 3.9928433499999993,
+        "p99": 5.166589840000006,
+        "max": 24.31324
+      },
+      "badResponses": 0,
+      "failedRate": 0,
+      "droppedIterations": 0,
+      "backendCpuCores": 0.9598463858526001,
+      "backendMemoryMaxBytes": 421318656,
+      "loadgenCpuCores": 1.1435981641434265,
+      "fromMs": 1795980572932,
+      "toMs": 1795980582932
+    },
+    {
+      "name": "warm_calc_15",
+      "endpoint": "calculate",
+      "model": "closed",
+      "concurrency": 32,
+      "rate": null,
+      "durationSeconds": 10,
+      "requests": 120195,
+      "rps": 12019.5,
+      "latencyMs": {
+        "avg": 2.629290314355902,
+        "min": 0.098603,
+        "p50": 2.549735,
+        "p90": 3.5037036,
+        "p95": 3.8829166999999996,
+        "p99": 5.172113379999995,
+        "max": 39.202487
+      },
+      "badResponses": 0,
+      "failedRate": 0,
+      "droppedIterations": 0,
+      "backendCpuCores": 0.9821508049067932,
+      "backendMemoryMaxBytes": 421449728,
+      "loadgenCpuCores": 1.1771301673482055,
+      "fromMs": 1795980583432,
+      "toMs": 1795980593432
+    },
+    {
+      "name": "warm_calc_16",
+      "endpoint": "calculate",
+      "model": "closed",
+      "concurrency": 32,
+      "rate": null,
+      "durationSeconds": 10,
+      "requests": 120919,
+      "rps": 12091.9,
+      "latencyMs": {
+        "avg": 2.613960828405806,
+        "min": 0.08604,
+        "p50": 2.540657,
+        "p90": 3.490391,
+        "p95": 3.8849970999999988,
+        "p99": 4.979050799999999,
+        "max": 36.289832
+      },
+      "badResponses": 0,
+      "failedRate": 0,
+      "droppedIterations": 0,
+      "backendCpuCores": 0.9549318564720184,
+      "backendMemoryMaxBytes": 421462016,
+      "loadgenCpuCores": 1.137948727607724,
+      "fromMs": 1795980593932,
+      "toMs": 1795980603932
+    },
+    {
+      "name": "warm_calc_17",
+      "endpoint": "calculate",
+      "model": "closed",
+      "concurrency": 32,
+      "rate": null,
+      "durationSeconds": 10,
+      "requests": 120887,
+      "rps": 12088.7,
+      "latencyMs": {
+        "avg": 2.614512928900508,
+        "min": 0.089506,
+        "p50": 2.537111,
+        "p90": 3.490874,
+        "p95": 3.8709336999999993,
+        "p99": 4.990251139999999,
+        "max": 35.941498
+      },
+      "badResponses": 0,
+      "failedRate": 0,
+      "droppedIterations": 0,
+      "backendCpuCores": 0.9931249404785645,
+      "backendMemoryMaxBytes": 421482496,
+      "loadgenCpuCores": 1.1827851804780884,
+      "fromMs": 1795980604432,
+      "toMs": 1795980614432
+    },
+    {
+      "name": "warm_calc_18",
+      "endpoint": "calculate",
+      "model": "closed",
+      "concurrency": 32,
+      "rate": null,
+      "durationSeconds": 10,
+      "requests": 120024,
+      "rps": 12002.4,
+      "latencyMs": {
+        "avg": 2.632330972938763,
+        "min": 0.088454,
+        "p50": 2.5601485,
+        "p90": 3.5329364,
+        "p95": 3.9138854999999992,
+        "p99": 5.172401410000003,
+        "max": 37.612428
+      },
+      "badResponses": 0,
+      "failedRate": 0,
+      "droppedIterations": 0,
+      "backendCpuCores": 0.9509708305513763,
+      "backendMemoryMaxBytes": 421539840,
+      "loadgenCpuCores": 1.158540844516153,
+      "fromMs": 1795980614932,
+      "toMs": 1795980624932
+    },
+    {
+      "name": "warm_calc_19",
+      "endpoint": "calculate",
+      "model": "closed",
+      "concurrency": 32,
+      "rate": null,
+      "durationSeconds": 10,
+      "requests": 120976,
+      "rps": 12097.6,
+      "latencyMs": {
+        "avg": 2.612594961810602,
+        "min": 0.098653,
+        "p50": 2.541003,
+        "p90": 3.4941595000000003,
+        "p95": 3.86235775,
+        "p99": 5.07751225,
+        "max": 41.293163
+      },
+      "badResponses": 0,
+      "failedRate": 0,
+      "droppedIterations": 0,
+      "backendCpuCores": 0.9944329129482086,
+      "backendMemoryMaxBytes": 421580800,
+      "loadgenCpuCores": 1.1777447796610168,
+      "fromMs": 1795980625432,
+      "toMs": 1795980635432
+    },
+    {
+      "name": "warm_calc_20",
+      "endpoint": "calculate",
+      "model": "closed",
+      "concurrency": 32,
+      "rate": null,
+      "durationSeconds": 10,
+      "requests": 120368,
+      "rps": 12036.8,
+      "latencyMs": {
+        "avg": 2.625638373936576,
+        "min": 0.090728,
+        "p50": 2.5455810000000003,
+        "p90": 3.519343,
+        "p95": 3.8920078499999997,
+        "p99": 5.11054123,
+        "max": 39.035379
+      },
+      "badResponses": 0,
+      "failedRate": 0,
+      "droppedIterations": 0,
+      "backendCpuCores": 0.9543065626121643,
+      "backendMemoryMaxBytes": 421642240,
+      "loadgenCpuCores": 1.1386951430041534,
+      "fromMs": 1795980635932,
+      "toMs": 1795980645932
+    },
+    {
+      "name": "warm_calc_21",
+      "endpoint": "calculate",
+      "model": "closed",
+      "concurrency": 32,
+      "rate": null,
+      "durationSeconds": 10,
+      "requests": 120418,
+      "rps": 12041.8,
+      "latencyMs": {
+        "avg": 2.624572750643557,
+        "min": 0.086358,
+        "p50": 2.542771,
+        "p90": 3.5243610000000003,
+        "p95": 3.9232128499999996,
+        "p99": 5.037264820000005,
+        "max": 39.572861
+      },
+      "badResponses": 0,
+      "failedRate": 0,
+      "droppedIterations": 0,
+      "backendCpuCores": 0.9845252255234314,
+      "backendMemoryMaxBytes": 421650432,
+      "loadgenCpuCores": 1.1734227232071717,
+      "fromMs": 1795980646432,
+      "toMs": 1795980656432
+    },
+    {
+      "name": "calculate_rate1000",
+      "endpoint": "calculate",
+      "model": "open",
+      "concurrency": null,
+      "rate": 1000,
+      "durationSeconds": 30,
+      "requests": 30000,
+      "rps": 1000,
+      "latencyMs": {
+        "avg": 0.2089903476666668,
+        "min": 0.120032,
+        "p50": 0.1953655,
+        "p90": 0.2751101000000001,
+        "p95": 0.3093825,
+        "p99": 0.3791926899999997,
+        "max": 2.652654
+      },
+      "badResponses": 0,
+      "failedRate": 0,
+      "droppedIterations": 0,
+      "backendCpuCores": 0.14339315861035767,
+      "backendMemoryMaxBytes": 423579648,
+      "loadgenCpuCores": 0.2297335774331024,
+      "fromMs": 1795980656932,
+      "toMs": 1795980686932
+    },
+    {
+      "name": "programs_c32",
+      "endpoint": "programs",
+      "model": "closed",
+      "concurrency": 32,
+      "rate": null,
+      "durationSeconds": 15,
+      "requests": 647924,
+      "rps": 43194.933333333334,
+      "latencyMs": {
+        "avg": 0.7123596041232841,
+        "min": 0.044622,
+        "p50": 0.677693,
+        "p90": 0.902859,
+        "p95": 1.0062784999999999,
+        "p99": 1.3976317000000003,
+        "max": 13.646299
+      },
+      "badResponses": 0,
+      "failedRate": 0,
+      "droppedIterations": 0,
+      "backendCpuCores": 0.9706011484878683,
+      "backendMemoryMaxBytes": 423206912,
+      "loadgenCpuCores": 3.24004374959398,
+      "fromMs": 1795980687432,
+      "toMs": 1795980702432
+    },
+    {
+      "name": "calculate_c32",
+      "endpoint": "calculate",
+      "model": "closed",
+      "concurrency": 32,
+      "rate": null,
+      "durationSeconds": 20,
+      "requests": 241929,
+      "rps": 12096.45,
+      "latencyMs": {
+        "avg": 2.6124953214455524,
+        "min": 0.079406,
+        "p50": 2.544313,
+        "p90": 3.4966042,
+        "p95": 3.8718719999999993,
+        "p99": 5.0003676,
+        "max": 35.713627
+      },
+      "badResponses": 0,
+      "failedRate": 0,
+      "droppedIterations": 0,
+      "backendCpuCores": 0.983114818819638,
+      "backendMemoryMaxBytes": 422858752,
+      "loadgenCpuCores": 1.195131734534915,
+      "fromMs": 1795980702932,
+      "toMs": 1795980722932
+    }
+  ],
+  "samples": [
+    {
+      "t": 1795980400687,
+      "cpuNs": 37804000,
+      "usage": 3723264,
+      "inactiveFile": 32768,
+      "anon": 2600960,
+      "file": 32768,
+      "pids": 2
+    },
+    {
+      "t": 1795980401689,
+      "cpuNs": 1036586000,
+      "usage": 57982976,
+      "inactiveFile": 32768,
+      "anon": 56623104,
+      "file": 32768,
+      "pids": 14
+    },
+    {
+      "t": 1795980402691,
+      "cpuNs": 2038577000,
+      "usage": 81432576,
+      "inactiveFile": 32768,
+      "anon": 80113664,
+      "file": 32768,
+      "pids": 14
+    },
+    {
+      "t": 1795980403693,
+      "cpuNs": 3040570000,
+      "usage": 103190528,
+      "inactiveFile": 32768,
+      "anon": 101806080,
+      "file": 32768,
+      "pids": 14
+    },
+    {
+      "t": 1795980404696,
+      "cpuNs": 4042522000,
+      "usage": 132870144,
+      "inactiveFile": 32768,
+      "anon": 131305472,
+      "file": 32768,
+      "pids": 17
+    },
+    {
+      "t": 1795980405697,
+      "cpuNs": 5023695000,
+      "usage": 159903744,
+      "inactiveFile": 32768,
+      "anon": 157839360,
+      "file": 32768,
+      "pids": 29
+    },
+    {
+      "t": 1795980406700,
+      "cpuNs": 5790304000,
+      "usage": 160882688,
+      "inactiveFile": 32768,
+      "anon": 157933568,
+      "file": 32768,
+      "pids": 52
+    },
+    {
+      "t": 1795980407703,
+      "cpuNs": 6793454000,
+      "usage": 162648064,
+      "inactiveFile": 32768,
+      "anon": 159690752,
+      "file": 32768,
+      "pids": 52
+    },
+    {
+      "t": 1795980408707,
+      "cpuNs": 7795925000,
+      "usage": 177905664,
+      "inactiveFile": 32768,
+      "anon": 174952448,
+      "file": 32768,
+      "pids": 52
+    },
+    {
+      "t": 1795980409712,
+      "cpuNs": 8799793000,
+      "usage": 181866496,
+      "inactiveFile": 32768,
+      "anon": 178921472,
+      "file": 32768,
+      "pids": 53
+    },
+    {
+      "t": 1795980410714,
+      "cpuNs": 9798405000,
+      "usage": 184147968,
+      "inactiveFile": 32768,
+      "anon": 181149696,
+      "file": 32768,
+      "pids": 53
+    },
+    {
+      "t": 1795980411718,
+      "cpuNs": 10800936000,
+      "usage": 186880000,
+      "inactiveFile": 32768,
+      "anon": 183586816,
+      "file": 32768,
+      "pids": 53
+    },
+    {
+      "t": 1795980412721,
+      "cpuNs": 11803533000,
+      "usage": 189648896,
+      "inactiveFile": 32768,
+      "anon": 186626048,
+      "file": 32768,
+      "pids": 53
+    },
+    {
+      "t": 1795980413724,
+      "cpuNs": 12804491000,
+      "usage": 190513152,
+      "inactiveFile": 32768,
+      "anon": 187203584,
+      "file": 32768,
+      "pids": 53
+    },
+    {
+      "t": 1795980414727,
+      "cpuNs": 13803720000,
+      "usage": 192270336,
+      "inactiveFile": 32768,
+      "anon": 189198336,
+      "file": 32768,
+      "pids": 53
+    },
+    {
+      "t": 1795980415730,
+      "cpuNs": 14805959000,
+      "usage": 202424320,
+      "inactiveFile": 32768,
+      "anon": 199118848,
+      "file": 32768,
+      "pids": 53
+    },
+    {
+      "t": 1795980416734,
+      "cpuNs": 15809684000,
+      "usage": 208003072,
+      "inactiveFile": 32768,
+      "anon": 204910592,
+      "file": 32768,
+      "pids": 53
+    },
+    {
+      "t": 1795980417737,
+      "cpuNs": 16811685000,
+      "usage": 211501056,
+      "inactiveFile": 32768,
+      "anon": 208416768,
+      "file": 32768,
+      "pids": 53
+    },
+    {
+      "t": 1795980418739,
+      "cpuNs": 17812008000,
+      "usage": 212148224,
+      "inactiveFile": 32768,
+      "anon": 209084416,
+      "file": 32768,
+      "pids": 53
+    },
+    {
+      "t": 1795980419743,
+      "cpuNs": 18812871000,
+      "usage": 215146496,
+      "inactiveFile": 32768,
+      "anon": 211783680,
+      "file": 32768,
+      "pids": 53
+    },
+    {
+      "t": 1795980420747,
+      "cpuNs": 19812158000,
+      "usage": 215908352,
+      "inactiveFile": 32768,
+      "anon": 212520960,
+      "file": 32768,
+      "pids": 53
+    },
+    {
+      "t": 1795980421749,
+      "cpuNs": 20812698000,
+      "usage": 216600576,
+      "inactiveFile": 32768,
+      "anon": 213237760,
+      "file": 32768,
+      "pids": 53
+    },
+    {
+      "t": 1795980422752,
+      "cpuNs": 21811986000,
+      "usage": 217313280,
+      "inactiveFile": 32768,
+      "anon": 213962752,
+      "file": 32768,
+      "pids": 53
+    },
+    {
+      "t": 1795980423755,
+      "cpuNs": 22813622000,
+      "usage": 217829376,
+      "inactiveFile": 32768,
+      "anon": 214732800,
+      "file": 32768,
+      "pids": 53
+    },
+    {
+      "t": 1795980424758,
+      "cpuNs": 23815679000,
+      "usage": 218656768,
+      "inactiveFile": 32768,
+      "anon": 215515136,
+      "file": 32768,
+      "pids": 53
+    },
+    {
+      "t": 1795980425761,
+      "cpuNs": 24815769000,
+      "usage": 211165184,
+      "inactiveFile": 32768,
+      "anon": 208015360,
+      "file": 32768,
+      "pids": 53
+    },
+    {
+      "t": 1795980426764,
+      "cpuNs": 25817090000,
+      "usage": 212119552,
+      "inactiveFile": 32768,
+      "anon": 208785408,
+      "file": 32768,
+      "pids": 53
+    },
+    {
+      "t": 1795980427767,
+      "cpuNs": 26816330000,
+      "usage": 212762624,
+      "inactiveFile": 32768,
+      "anon": 209612800,
+      "file": 32768,
+      "pids": 53
+    },
+    {
+      "t": 1795980428772,
+      "cpuNs": 27817257000,
+      "usage": 213852160,
+      "inactiveFile": 32768,
+      "anon": 210460672,
+      "file": 32768,
+      "pids": 53
+    },
+    {
+      "t": 1795980429774,
+      "cpuNs": 28812883000,
+      "usage": 214319104,
+      "inactiveFile": 32768,
+      "anon": 211177472,
+      "file": 32768,
+      "pids": 53
+    },
+    {
+      "t": 1795980430778,
+      "cpuNs": 29815898000,
+      "usage": 215130112,
+      "inactiveFile": 32768,
+      "anon": 211980288,
+      "file": 32768,
+      "pids": 53
+    },
+    {
+      "t": 1795980431780,
+      "cpuNs": 30813706000,
+      "usage": 215998464,
+      "inactiveFile": 32768,
+      "anon": 212848640,
+      "file": 32768,
+      "pids": 53
+    },
+    {
+      "t": 1795980432784,
+      "cpuNs": 31813733000,
+      "usage": 216883200,
+      "inactiveFile": 32768,
+      "anon": 213778432,
+      "file": 32768,
+      "pids": 53
+    },
+    {
+      "t": 1795980433787,
+      "cpuNs": 32812992000,
+      "usage": 218054656,
+      "inactiveFile": 32768,
+      "anon": 214642688,
+      "file": 32768,
+      "pids": 53
+    },
+    {
+      "t": 1795980434789,
+      "cpuNs": 33812789000,
+      "usage": 219099136,
+      "inactiveFile": 32768,
+      "anon": 215683072,
+      "file": 32768,
+      "pids": 53
+    },
+    {
+      "t": 1795980435794,
+      "cpuNs": 34810442000,
+      "usage": 220008448,
+      "inactiveFile": 32768,
+      "anon": 216616960,
+      "file": 32768,
+      "pids": 53
+    },
+    {
+      "t": 1795980436795,
+      "cpuNs": 35571530000,
+      "usage": 220979200,
+      "inactiveFile": 32768,
+      "anon": 217571328,
+      "file": 32768,
+      "pids": 53
+    },
+    {
+      "t": 1795980437798,
+      "cpuNs": 36571790000,
+      "usage": 221368320,
+      "inactiveFile": 32768,
+      "anon": 218230784,
+      "file": 32768,
+      "pids": 53
+    },
+    {
+      "t": 1795980438802,
+      "cpuNs": 37569932000,
+      "usage": 222728192,
+      "inactiveFile": 32768,
+      "anon": 219295744,
+      "file": 32768,
+      "pids": 53
+    },
+    {
+      "t": 1795980439804,
+      "cpuNs": 38569698000,
+      "usage": 223756288,
+      "inactiveFile": 32768,
+      "anon": 220327936,
+      "file": 32768,
+      "pids": 53
+    },
+    {
+      "t": 1795980440808,
+      "cpuNs": 39571820000,
+      "usage": 224829440,
+      "inactiveFile": 32768,
+      "anon": 221405184,
+      "file": 32768,
+      "pids": 53
+    },
+    {
+      "t": 1795980441811,
+      "cpuNs": 40572748000,
+      "usage": 226017280,
+      "inactiveFile": 32768,
+      "anon": 222584832,
+      "file": 32768,
+      "pids": 53
+    },
+    {
+      "t": 1795980442816,
+      "cpuNs": 41575847000,
+      "usage": 227115008,
+      "inactiveFile": 32768,
+      "anon": 223768576,
+      "file": 32768,
+      "pids": 53
+    },
+    {
+      "t": 1795980443820,
+      "cpuNs": 42579490000,
+      "usage": 228134912,
+      "inactiveFile": 32768,
+      "anon": 224944128,
+      "file": 32768,
+      "pids": 53
+    },
+    {
+      "t": 1795980444823,
+      "cpuNs": 43582038000,
+      "usage": 229351424,
+      "inactiveFile": 32768,
+      "anon": 226160640,
+      "file": 32768,
+      "pids": 53
+    },
+    {
+      "t": 1795980445826,
+      "cpuNs": 44584452000,
+      "usage": 230772736,
+      "inactiveFile": 32768,
+      "anon": 227577856,
+      "file": 32768,
+      "pids": 53
+    },
+    {
+      "t": 1795980446829,
+      "cpuNs": 45202376000,
+      "usage": 231669760,
+      "inactiveFile": 32768,
+      "anon": 228347904,
+      "file": 32768,
+      "pids": 53
+    },
+    {
+      "t": 1795980447833,
+      "cpuNs": 46100344000,
+      "usage": 233279488,
+      "inactiveFile": 32768,
+      "anon": 230072320,
+      "file": 32768,
+      "pids": 53
+    },
+    {
+      "t": 1795980448836,
+      "cpuNs": 47100357000,
+      "usage": 235188224,
+      "inactiveFile": 32768,
+      "anon": 231981056,
+      "file": 32768,
+      "pids": 53
+    },
+    {
+      "t": 1795980449840,
+      "cpuNs": 48102706000,
+      "usage": 237137920,
+      "inactiveFile": 32768,
+      "anon": 233922560,
+      "file": 32768,
+      "pids": 53
+    },
+    {
+      "t": 1795980450843,
+      "cpuNs": 49104260000,
+      "usage": 239091712,
+      "inactiveFile": 32768,
+      "anon": 235859968,
+      "file": 32768,
+      "pids": 53
+    },
+    {
+      "t": 1795980451846,
+      "cpuNs": 50105657000,
+      "usage": 241401856,
+      "inactiveFile": 32768,
+      "anon": 237924352,
+      "file": 32768,
+      "pids": 53
+    },
+    {
+      "t": 1795980452850,
+      "cpuNs": 51106718000,
+      "usage": 243163136,
+      "inactiveFile": 32768,
+      "anon": 239935488,
+      "file": 32768,
+      "pids": 53
+    },
+    {
+      "t": 1795980453854,
+      "cpuNs": 52108254000,
+      "usage": 245174272,
+      "inactiveFile": 32768,
+      "anon": 241942528,
+      "file": 32768,
+      "pids": 53
+    },
+    {
+      "t": 1795980454856,
+      "cpuNs": 53107654000,
+      "usage": 247414784,
+      "inactiveFile": 32768,
+      "anon": 243920896,
+      "file": 32768,
+      "pids": 53
+    },
+    {
+      "t": 1795980455861,
+      "cpuNs": 54111043000,
+      "usage": 249171968,
+      "inactiveFile": 32768,
+      "anon": 245948416,
+      "file": 32768,
+      "pids": 53
+    },
+    {
+      "t": 1795980456863,
+      "cpuNs": 55112309000,
+      "usage": 251666432,
+      "inactiveFile": 32768,
+      "anon": 247910400,
+      "file": 32768,
+      "pids": 53
+    },
+    {
+      "t": 1795980457866,
+      "cpuNs": 55617730000,
+      "usage": 252170240,
+      "inactiveFile": 32768,
+      "anon": 248811520,
+      "file": 32768,
+      "pids": 53
+    },
+    {
+      "t": 1795980458870,
+      "cpuNs": 56618454000,
+      "usage": 254164992,
+      "inactiveFile": 32768,
+      "anon": 250912768,
+      "file": 32768,
+      "pids": 53
+    },
+    {
+      "t": 1795980459874,
+      "cpuNs": 57620412000,
+      "usage": 256118784,
+      "inactiveFile": 32768,
+      "anon": 252866560,
+      "file": 32768,
+      "pids": 53
+    },
+    {
+      "t": 1795980460878,
+      "cpuNs": 58621898000,
+      "usage": 258080768,
+      "inactiveFile": 32768,
+      "anon": 254828544,
+      "file": 32768,
+      "pids": 53
+    },
+    {
+      "t": 1795980461881,
+      "cpuNs": 59623738000,
+      "usage": 260358144,
+      "inactiveFile": 32768,
+      "anon": 256835584,
+      "file": 32768,
+      "pids": 53
+    },
+    {
+      "t": 1795980462884,
+      "cpuNs": 60624809000,
+      "usage": 262025216,
+      "inactiveFile": 32768,
+      "anon": 258781184,
+      "file": 32768,
+      "pids": 53
+    },
+    {
+      "t": 1795980463888,
+      "cpuNs": 61626313000,
+      "usage": 264302592,
+      "inactiveFile": 32768,
+      "anon": 260780032,
+      "file": 32768,
+      "pids": 53
+    },
+    {
+      "t": 1795980464891,
+      "cpuNs": 62627605000,
+      "usage": 265990144,
+      "inactiveFile": 32768,
+      "anon": 262733824,
+      "file": 32768,
+      "pids": 53
+    },
+    {
+      "t": 1795980465896,
+      "cpuNs": 63629397000,
+      "usage": 267956224,
+      "inactiveFile": 32768,
+      "anon": 264699904,
+      "file": 32768,
+      "pids": 53
+    },
+    {
+      "t": 1795980466899,
+      "cpuNs": 64630087000,
+      "usage": 270020608,
+      "inactiveFile": 32768,
+      "anon": 266739712,
+      "file": 32768,
+      "pids": 53
+    },
+    {
+      "t": 1795980467901,
+      "cpuNs": 65167812000,
+      "usage": 271269888,
+      "inactiveFile": 32768,
+      "anon": 267866112,
+      "file": 32768,
+      "pids": 53
+    },
+    {
+      "t": 1795980468904,
+      "cpuNs": 66137620000,
+      "usage": 272982016,
+      "inactiveFile": 32768,
+      "anon": 269697024,
+      "file": 32768,
+      "pids": 53
+    },
+    {
+      "t": 1795980469907,
+      "cpuNs": 67138251000,
+      "usage": 275054592,
+      "inactiveFile": 32768,
+      "anon": 271777792,
+      "file": 32768,
+      "pids": 53
+    },
+    {
+      "t": 1795980470910,
+      "cpuNs": 68139355000,
+      "usage": 277147648,
+      "inactiveFile": 32768,
+      "anon": 273850368,
+      "file": 32768,
+      "pids": 53
+    },
+    {
+      "t": 1795980471914,
+      "cpuNs": 69140285000,
+      "usage": 279318528,
+      "inactiveFile": 32768,
+      "anon": 275763200,
+      "file": 32768,
+      "pids": 53
+    },
+    {
+      "t": 1795980472917,
+      "cpuNs": 70142697000,
+      "usage": 281407488,
+      "inactiveFile": 32768,
+      "anon": 277860352,
+      "file": 32768,
+      "pids": 53
+    },
+    {
+      "t": 1795980473921,
+      "cpuNs": 71136575000,
+      "usage": 283639808,
+      "inactiveFile": 32768,
+      "anon": 279822336,
+      "file": 32768,
+      "pids": 53
+    },
+    {
+      "t": 1795980474924,
+      "cpuNs": 72138222000,
+      "usage": 285077504,
+      "inactiveFile": 32768,
+      "anon": 281788416,
+      "file": 32768,
+      "pids": 53
+    },
+    {
+      "t": 1795980475929,
+      "cpuNs": 73140948000,
+      "usage": 287100928,
+      "inactiveFile": 32768,
+      "anon": 283815936,
+      "file": 32768,
+      "pids": 53
+    },
+    {
+      "t": 1795980476935,
+      "cpuNs": 74143564000,
+      "usage": 289099776,
+      "inactiveFile": 32768,
+      "anon": 285794304,
+      "file": 32768,
+      "pids": 53
+    },
+    {
+      "t": 1795980477936,
+      "cpuNs": 75143254000,
+      "usage": 290996224,
+      "inactiveFile": 32768,
+      "anon": 287821824,
+      "file": 32768,
+      "pids": 53
+    },
+    {
+      "t": 1795980478939,
+      "cpuNs": 75649120000,
+      "usage": 292515840,
+      "inactiveFile": 32768,
+      "anon": 288976896,
+      "file": 32768,
+      "pids": 53
+    },
+    {
+      "t": 1795980479942,
+      "cpuNs": 76649282000,
+      "usage": 294068224,
+      "inactiveFile": 32768,
+      "anon": 290746368,
+      "file": 32768,
+      "pids": 53
+    },
+    {
+      "t": 1795980480948,
+      "cpuNs": 77653153000,
+      "usage": 296325120,
+      "inactiveFile": 32768,
+      "anon": 292814848,
+      "file": 32768,
+      "pids": 53
+    },
+    {
+      "t": 1795980481950,
+      "cpuNs": 78652630000,
+      "usage": 298627072,
+      "inactiveFile": 32768,
+      "anon": 294801408,
+      "file": 32768,
+      "pids": 53
+    },
+    {
+      "t": 1795980482953,
+      "cpuNs": 79652914000,
+      "usage": 300085248,
+      "inactiveFile": 32768,
+      "anon": 296767488,
+      "file": 32768,
+      "pids": 53
+    },
+    {
+      "t": 1795980483956,
+      "cpuNs": 80653947000,
+      "usage": 302145536,
+      "inactiveFile": 32768,
+      "anon": 298819584,
+      "file": 32768,
+      "pids": 53
+    },
+    {
+      "t": 1795980484959,
+      "cpuNs": 81652393000,
+      "usage": 304054272,
+      "inactiveFile": 32768,
+      "anon": 300732416,
+      "file": 32768,
+      "pids": 53
+    },
+    {
+      "t": 1795980485962,
+      "cpuNs": 82653498000,
+      "usage": 306053120,
+      "inactiveFile": 32768,
+      "anon": 302727168,
+      "file": 32768,
+      "pids": 53
+    },
+    {
+      "t": 1795980486965,
+      "cpuNs": 83655025000,
+      "usage": 308277248,
+      "inactiveFile": 32768,
+      "anon": 304742400,
+      "file": 32768,
+      "pids": 53
+    },
+    {
+      "t": 1795980487969,
+      "cpuNs": 84656702000,
+      "usage": 310104064,
+      "inactiveFile": 32768,
+      "anon": 306774016,
+      "file": 32768,
+      "pids": 53
+    },
+    {
+      "t": 1795980488973,
+      "cpuNs": 85161880000,
+      "usage": 311640064,
+      "inactiveFile": 32768,
+      "anon": 308326400,
+      "file": 32768,
+      "pids": 53
+    },
+    {
+      "t": 1795980489977,
+      "cpuNs": 86164200000,
+      "usage": 313155584,
+      "inactiveFile": 32768,
+      "anon": 309841920,
+      "file": 32768,
+      "pids": 53
+    },
+    {
+      "t": 1795980490979,
+      "cpuNs": 87163402000,
+      "usage": 315211776,
+      "inactiveFile": 32768,
+      "anon": 311865344,
+      "file": 32768,
+      "pids": 53
+    },
+    {
+      "t": 1795980491982,
+      "cpuNs": 88165643000,
+      "usage": 317259776,
+      "inactiveFile": 32768,
+      "anon": 313917440,
+      "file": 32768,
+      "pids": 53
+    },
+    {
+      "t": 1795980492986,
+      "cpuNs": 89166929000,
+      "usage": 319549440,
+      "inactiveFile": 32768,
+      "anon": 315936768,
+      "file": 32768,
+      "pids": 53
+    },
+    {
+      "t": 1795980493989,
+      "cpuNs": 90167070000,
+      "usage": 321302528,
+      "inactiveFile": 32768,
+      "anon": 317952000,
+      "file": 32768,
+      "pids": 53
+    },
+    {
+      "t": 1795980494994,
+      "cpuNs": 91170785000,
+      "usage": 323272704,
+      "inactiveFile": 32768,
+      "anon": 319934464,
+      "file": 32768,
+      "pids": 53
+    },
+    {
+      "t": 1795980495996,
+      "cpuNs": 92170993000,
+      "usage": 325570560,
+      "inactiveFile": 32768,
+      "anon": 321953792,
+      "file": 32768,
+      "pids": 53
+    },
+    {
+      "t": 1795980497001,
+      "cpuNs": 93173358000,
+      "usage": 327254016,
+      "inactiveFile": 32768,
+      "anon": 323887104,
+      "file": 32768,
+      "pids": 53
+    },
+    {
+      "t": 1795980498004,
+      "cpuNs": 94172459000,
+      "usage": 329510912,
+      "inactiveFile": 32768,
+      "anon": 325885952,
+      "file": 32768,
+      "pids": 53
+    },
+    {
+      "t": 1795980499008,
+      "cpuNs": 95103498000,
+      "usage": 331005952,
+      "inactiveFile": 32768,
+      "anon": 327770112,
+      "file": 32768,
+      "pids": 53
+    },
+    {
+      "t": 1795980500011,
+      "cpuNs": 95680584000,
+      "usage": 332279808,
+      "inactiveFile": 32768,
+      "anon": 328908800,
+      "file": 32768,
+      "pids": 53
+    },
+    {
+      "t": 1795980501015,
+      "cpuNs": 96682102000,
+      "usage": 334069760,
+      "inactiveFile": 32768,
+      "anon": 330690560,
+      "file": 32768,
+      "pids": 53
+    },
+    {
+      "t": 1795980502018,
+      "cpuNs": 97684331000,
+      "usage": 336109568,
+      "inactiveFile": 32768,
+      "anon": 332738560,
+      "file": 32768,
+      "pids": 53
+    },
+    {
+      "t": 1795980503021,
+      "cpuNs": 98685673000,
+      "usage": 338096128,
+      "inactiveFile": 32768,
+      "anon": 334716928,
+      "file": 32768,
+      "pids": 53
+    },
+    {
+      "t": 1795980504024,
+      "cpuNs": 99686891000,
+      "usage": 340115456,
+      "inactiveFile": 32768,
+      "anon": 336732160,
+      "file": 32768,
+      "pids": 53
+    },
+    {
+      "t": 1795980505028,
+      "cpuNs": 100688804000,
+      "usage": 342134784,
+      "inactiveFile": 32768,
+      "anon": 338771968,
+      "file": 32768,
+      "pids": 53
+    },
+    {
+      "t": 1795980506033,
+      "cpuNs": 101691357000,
+      "usage": 344399872,
+      "inactiveFile": 32768,
+      "anon": 340754432,
+      "file": 32768,
+      "pids": 53
+    },
+    {
+      "t": 1795980507035,
+      "cpuNs": 102691152000,
+      "usage": 346099712,
+      "inactiveFile": 32768,
+      "anon": 342695936,
+      "file": 32768,
+      "pids": 53
+    },
+    {
+      "t": 1795980508038,
+      "cpuNs": 103692028000,
+      "usage": 348176384,
+      "inactiveFile": 32768,
+      "anon": 344780800,
+      "file": 32768,
+      "pids": 53
+    },
+    {
+      "t": 1795980509042,
+      "cpuNs": 104694374000,
+      "usage": 350216192,
+      "inactiveFile": 32768,
+      "anon": 346820608,
+      "file": 32768,
+      "pids": 53
+    },
+    {
+      "t": 1795980510046,
+      "cpuNs": 105201909000,
+      "usage": 351252480,
+      "inactiveFile": 32768,
+      "anon": 347594752,
+      "file": 32768,
+      "pids": 53
+    },
+    {
+      "t": 1795980511050,
+      "cpuNs": 106202865000,
+      "usage": 353275904,
+      "inactiveFile": 32768,
+      "anon": 349859840,
+      "file": 32768,
+      "pids": 53
+    },
+    {
+      "t": 1795980512053,
+      "cpuNs": 107205058000,
+      "usage": 355172352,
+      "inactiveFile": 32768,
+      "anon": 351739904,
+      "file": 32768,
+      "pids": 53
+    },
+    {
+      "t": 1795980513056,
+      "cpuNs": 108206184000,
+      "usage": 357261312,
+      "inactiveFile": 32768,
+      "anon": 353841152,
+      "file": 32768,
+      "pids": 53
+    },
+    {
+      "t": 1795980514060,
+      "cpuNs": 109207952000,
+      "usage": 359157760,
+      "inactiveFile": 32768,
+      "anon": 355745792,
+      "file": 32768,
+      "pids": 53
+    },
+    {
+      "t": 1795980515064,
+      "cpuNs": 110208539000,
+      "usage": 361177088,
+      "inactiveFile": 32768,
+      "anon": 357752832,
+      "file": 32768,
+      "pids": 53
+    },
+    {
+      "t": 1795980516067,
+      "cpuNs": 111212083000,
+      "usage": 421191680,
+      "inactiveFile": 32768,
+      "anon": 417382400,
+      "file": 32768,
+      "pids": 53
+    },
+    {
+      "t": 1795980517071,
+      "cpuNs": 112214757000,
+      "usage": 421191680,
+      "inactiveFile": 32768,
+      "anon": 417382400,
+      "file": 32768,
+      "pids": 53
+    },
+    {
+      "t": 1795980518074,
+      "cpuNs": 113218539000,
+      "usage": 421183488,
+      "inactiveFile": 32768,
+      "anon": 417382400,
+      "file": 32768,
+      "pids": 53
+    },
+    {
+      "t": 1795980519078,
+      "cpuNs": 114221509000,
+      "usage": 421183488,
+      "inactiveFile": 32768,
+      "anon": 417382400,
+      "file": 32768,
+      "pids": 53
+    },
+    {
+      "t": 1795980520085,
+      "cpuNs": 115081329000,
+      "usage": 420794368,
+      "inactiveFile": 32768,
+      "anon": 417382400,
+      "file": 32768,
+      "pids": 53
+    },
+    {
+      "t": 1795980521089,
+      "cpuNs": 115736637000,
+      "usage": 420929536,
+      "inactiveFile": 32768,
+      "anon": 417382400,
+      "file": 32768,
+      "pids": 53
+    },
+    {
+      "t": 1795980522091,
+      "cpuNs": 116738256000,
+      "usage": 420929536,
+      "inactiveFile": 32768,
+      "anon": 417382400,
+      "file": 32768,
+      "pids": 53
+    },
+    {
+      "t": 1795980523095,
+      "cpuNs": 117740804000,
+      "usage": 420925440,
+      "inactiveFile": 32768,
+      "anon": 417382400,
+      "file": 32768,
+      "pids": 53
+    },
+    {
+      "t": 1795980524098,
+      "cpuNs": 118743993000,
+      "usage": 420925440,
+      "inactiveFile": 32768,
+      "anon": 417382400,
+      "file": 32768,
+      "pids": 53
+    },
+    {
+      "t": 1795980525103,
+      "cpuNs": 119747802000,
+      "usage": 420929536,
+      "inactiveFile": 32768,
+      "anon": 417382400,
+      "file": 32768,
+      "pids": 53
+    },
+    {
+      "t": 1795980526105,
+      "cpuNs": 120750195000,
+      "usage": 421187584,
+      "inactiveFile": 32768,
+      "anon": 417382400,
+      "file": 32768,
+      "pids": 53
+    },
+    {
+      "t": 1795980527108,
+      "cpuNs": 121753439000,
+      "usage": 420925440,
+      "inactiveFile": 32768,
+      "anon": 417382400,
+      "file": 32768,
+      "pids": 53
+    },
+    {
+      "t": 1795980528112,
+      "cpuNs": 122755499000,
+      "usage": 420917248,
+      "inactiveFile": 32768,
+      "anon": 417382400,
+      "file": 32768,
+      "pids": 53
+    },
+    {
+      "t": 1795980529115,
+      "cpuNs": 123758116000,
+      "usage": 420933632,
+      "inactiveFile": 32768,
+      "anon": 417382400,
+      "file": 32768,
+      "pids": 53
+    },
+    {
+      "t": 1795980530118,
+      "cpuNs": 124761805000,
+      "usage": 421183488,
+      "inactiveFile": 32768,
+      "anon": 417382400,
+      "file": 32768,
+      "pids": 53
+    },
+    {
+      "t": 1795980531122,
+      "cpuNs": 125269145000,
+      "usage": 421175296,
+      "inactiveFile": 32768,
+      "anon": 417382400,
+      "file": 32768,
+      "pids": 53
+    },
+    {
+      "t": 1795980532125,
+      "cpuNs": 126272940000,
+      "usage": 421183488,
+      "inactiveFile": 32768,
+      "anon": 417382400,
+      "file": 32768,
+      "pids": 53
+    },
+    {
+      "t": 1795980533128,
+      "cpuNs": 127275007000,
+      "usage": 420937728,
+      "inactiveFile": 32768,
+      "anon": 417382400,
+      "file": 32768,
+      "pids": 53
+    },
+    {
+      "t": 1795980534133,
+      "cpuNs": 128278998000,
+      "usage": 421187584,
+      "inactiveFile": 32768,
+      "anon": 417382400,
+      "file": 32768,
+      "pids": 53
+    },
+    {
+      "t": 1795980535135,
+      "cpuNs": 129281375000,
+      "usage": 420925440,
+      "inactiveFile": 32768,
+      "anon": 417382400,
+      "file": 32768,
+      "pids": 53
+    },
+    {
+      "t": 1795980536139,
+      "cpuNs": 130284464000,
+      "usage": 420925440,
+      "inactiveFile": 32768,
+      "anon": 417382400,
+      "file": 32768,
+      "pids": 53
+    },
+    {
+      "t": 1795980537143,
+      "cpuNs": 131287983000,
+      "usage": 421183488,
+      "inactiveFile": 32768,
+      "anon": 417382400,
+      "file": 32768,
+      "pids": 53
+    },
+    {
+      "t": 1795980538146,
+      "cpuNs": 132290104000,
+      "usage": 420929536,
+      "inactiveFile": 32768,
+      "anon": 417382400,
+      "file": 32768,
+      "pids": 53
+    },
+    {
+      "t": 1795980539149,
+      "cpuNs": 133293624000,
+      "usage": 420933632,
+      "inactiveFile": 32768,
+      "anon": 417382400,
+      "file": 32768,
+      "pids": 53
+    },
+    {
+      "t": 1795980540153,
+      "cpuNs": 134296911000,
+      "usage": 420933632,
+      "inactiveFile": 32768,
+      "anon": 417382400,
+      "file": 32768,
+      "pids": 53
+    },
+    {
+      "t": 1795980541157,
+      "cpuNs": 135079647000,
+      "usage": 420786176,
+      "inactiveFile": 32768,
+      "anon": 417382400,
+      "file": 32768,
+      "pids": 53
+    },
+    {
+      "t": 1795980542161,
+      "cpuNs": 135808019000,
+      "usage": 420937728,
+      "inactiveFile": 32768,
+      "anon": 417398784,
+      "file": 32768,
+      "pids": 53
+    },
+    {
+      "t": 1795980543164,
+      "cpuNs": 136809683000,
+      "usage": 421203968,
+      "inactiveFile": 32768,
+      "anon": 417398784,
+      "file": 32768,
+      "pids": 53
+    },
+    {
+      "t": 1795980544167,
+      "cpuNs": 137813611000,
+      "usage": 421199872,
+      "inactiveFile": 32768,
+      "anon": 417398784,
+      "file": 32768,
+      "pids": 53
+    },
+    {
+      "t": 1795980545170,
+      "cpuNs": 138815977000,
+      "usage": 420941824,
+      "inactiveFile": 32768,
+      "anon": 417398784,
+      "file": 32768,
+      "pids": 53
+    },
+    {
+      "t": 1795980546174,
+      "cpuNs": 139818555000,
+      "usage": 420937728,
+      "inactiveFile": 32768,
+      "anon": 417398784,
+      "file": 32768,
+      "pids": 53
+    },
+    {
+      "t": 1795980547177,
+      "cpuNs": 140822132000,
+      "usage": 421203968,
+      "inactiveFile": 32768,
+      "anon": 417398784,
+      "file": 32768,
+      "pids": 53
+    },
+    {
+      "t": 1795980548181,
+      "cpuNs": 141825634000,
+      "usage": 420950016,
+      "inactiveFile": 32768,
+      "anon": 417398784,
+      "file": 32768,
+      "pids": 53
+    },
+    {
+      "t": 1795980549185,
+      "cpuNs": 142828346000,
+      "usage": 421195776,
+      "inactiveFile": 32768,
+      "anon": 417398784,
+      "file": 32768,
+      "pids": 53
+    },
+    {
+      "t": 1795980550188,
+      "cpuNs": 143831877000,
+      "usage": 420941824,
+      "inactiveFile": 32768,
+      "anon": 417398784,
+      "file": 32768,
+      "pids": 53
+    },
+    {
+      "t": 1795980551192,
+      "cpuNs": 144835282000,
+      "usage": 420941824,
+      "inactiveFile": 32768,
+      "anon": 417398784,
+      "file": 32768,
+      "pids": 53
+    },
+    {
+      "t": 1795980552197,
+      "cpuNs": 145341526000,
+      "usage": 421253120,
+      "inactiveFile": 32768,
+      "anon": 417447936,
+      "file": 32768,
+      "pids": 53
+    },
+    {
+      "t": 1795980553199,
+      "cpuNs": 146343080000,
+      "usage": 421007360,
+      "inactiveFile": 32768,
+      "anon": 417447936,
+      "file": 32768,
+      "pids": 53
+    },
+    {
+      "t": 1795980554202,
+      "cpuNs": 147346776000,
+      "usage": 420995072,
+      "inactiveFile": 32768,
+      "anon": 417447936,
+      "file": 32768,
+      "pids": 53
+    },
+    {
+      "t": 1795980555205,
+      "cpuNs": 148349286000,
+      "usage": 420995072,
+      "inactiveFile": 32768,
+      "anon": 417447936,
+      "file": 32768,
+      "pids": 53
+    },
+    {
+      "t": 1795980556209,
+      "cpuNs": 149346116000,
+      "usage": 421249024,
+      "inactiveFile": 32768,
+      "anon": 417447936,
+      "file": 32768,
+      "pids": 53
+    },
+    {
+      "t": 1795980557213,
+      "cpuNs": 150350778000,
+      "usage": 421249024,
+      "inactiveFile": 32768,
+      "anon": 417447936,
+      "file": 32768,
+      "pids": 53
+    },
+    {
+      "t": 1795980558217,
+      "cpuNs": 151354100000,
+      "usage": 420990976,
+      "inactiveFile": 32768,
+      "anon": 417447936,
+      "file": 32768,
+      "pids": 53
+    },
+    {
+      "t": 1795980559220,
+      "cpuNs": 152357130000,
+      "usage": 421249024,
+      "inactiveFile": 32768,
+      "anon": 417447936,
+      "file": 32768,
+      "pids": 53
+    },
+    {
+      "t": 1795980560224,
+      "cpuNs": 153360673000,
+      "usage": 421253120,
+      "inactiveFile": 32768,
+      "anon": 417447936,
+      "file": 32768,
+      "pids": 53
+    },
+    {
+      "t": 1795980561228,
+      "cpuNs": 154363313000,
+      "usage": 421003264,
+      "inactiveFile": 32768,
+      "anon": 417447936,
+      "file": 32768,
+      "pids": 53
+    },
+    {
+      "t": 1795980562231,
+      "cpuNs": 155073515000,
+      "usage": 420917248,
+      "inactiveFile": 32768,
+      "anon": 417509376,
+      "file": 32768,
+      "pids": 53
+    },
+    {
+      "t": 1795980563234,
+      "cpuNs": 155874316000,
+      "usage": 421322752,
+      "inactiveFile": 32768,
+      "anon": 417521664,
+      "file": 32768,
+      "pids": 53
+    },
+    {
+      "t": 1795980564237,
+      "cpuNs": 156876129000,
+      "usage": 421076992,
+      "inactiveFile": 32768,
+      "anon": 417538048,
+      "file": 32768,
+      "pids": 53
+    },
+    {
+      "t": 1795980565240,
+      "cpuNs": 157880117000,
+      "usage": 421343232,
+      "inactiveFile": 32768,
+      "anon": 417538048,
+      "file": 32768,
+      "pids": 53
+    },
+    {
+      "t": 1795980566245,
+      "cpuNs": 158884499000,
+      "usage": 421085184,
+      "inactiveFile": 32768,
+      "anon": 417538048,
+      "file": 32768,
+      "pids": 53
+    },
+    {
+      "t": 1795980567247,
+      "cpuNs": 159885517000,
+      "usage": 421335040,
+      "inactiveFile": 32768,
+      "anon": 417538048,
+      "file": 32768,
+      "pids": 53
+    },
+    {
+      "t": 1795980568250,
+      "cpuNs": 160887698000,
+      "usage": 421081088,
+      "inactiveFile": 32768,
+      "anon": 417538048,
+      "file": 32768,
+      "pids": 53
+    },
+    {
+      "t": 1795980569253,
+      "cpuNs": 161891232000,
+      "usage": 421093376,
+      "inactiveFile": 32768,
+      "anon": 417538048,
+      "file": 32768,
+      "pids": 53
+    },
+    {
+      "t": 1795980570257,
+      "cpuNs": 162893913000,
+      "usage": 421076992,
+      "inactiveFile": 32768,
+      "anon": 417538048,
+      "file": 32768,
+      "pids": 53
+    },
+    {
+      "t": 1795980571260,
+      "cpuNs": 163898011000,
+      "usage": 421343232,
+      "inactiveFile": 32768,
+      "anon": 417538048,
+      "file": 32768,
+      "pids": 53
+    },
+    {
+      "t": 1795980572264,
+      "cpuNs": 164901213000,
+      "usage": 421085184,
+      "inactiveFile": 32768,
+      "anon": 417538048,
+      "file": 32768,
+      "pids": 53
+    },
+    {
+      "t": 1795980573267,
+      "cpuNs": 165407668000,
+      "usage": 421081088,
+      "inactiveFile": 32768,
+      "anon": 417538048,
+      "file": 32768,
+      "pids": 53
+    },
+    {
+      "t": 1795980574272,
+      "cpuNs": 166411521000,
+      "usage": 421085184,
+      "inactiveFile": 32768,
+      "anon": 417538048,
+      "file": 32768,
+      "pids": 53
+    },
+    {
+      "t": 1795980575275,
+      "cpuNs": 167414691000,
+      "usage": 421085184,
+      "inactiveFile": 32768,
+      "anon": 417538048,
+      "file": 32768,
+      "pids": 53
+    },
+    {
+      "t": 1795980576279,
+      "cpuNs": 168416885000,
+      "usage": 421339136,
+      "inactiveFile": 32768,
+      "anon": 417538048,
+      "file": 32768,
+      "pids": 53
+    },
+    {
+      "t": 1795980577282,
+      "cpuNs": 169419462000,
+      "usage": 421339136,
+      "inactiveFile": 32768,
+      "anon": 417538048,
+      "file": 32768,
+      "pids": 53
+    },
+    {
+      "t": 1795980578285,
+      "cpuNs": 170422911000,
+      "usage": 421351424,
+      "inactiveFile": 32768,
+      "anon": 417538048,
+      "file": 32768,
+      "pids": 53
+    },
+    {
+      "t": 1795980579288,
+      "cpuNs": 171425587000,
+      "usage": 421081088,
+      "inactiveFile": 32768,
+      "anon": 417538048,
+      "file": 32768,
+      "pids": 53
+    },
+    {
+      "t": 1795980580291,
+      "cpuNs": 172428042000,
+      "usage": 421076992,
+      "inactiveFile": 32768,
+      "anon": 417538048,
+      "file": 32768,
+      "pids": 53
+    },
+    {
+      "t": 1795980581295,
+      "cpuNs": 173431264000,
+      "usage": 421343232,
+      "inactiveFile": 32768,
+      "anon": 417538048,
+      "file": 32768,
+      "pids": 53
+    },
+    {
+      "t": 1795980582298,
+      "cpuNs": 174434092000,
+      "usage": 421339136,
+      "inactiveFile": 32768,
+      "anon": 417538048,
+      "file": 32768,
+      "pids": 53
+    },
+    {
+      "t": 1795980583302,
+      "cpuNs": 175072099000,
+      "usage": 420966400,
+      "inactiveFile": 32768,
+      "anon": 417538048,
+      "file": 32768,
+      "pids": 53
+    },
+    {
+      "t": 1795980584305,
+      "cpuNs": 175937956000,
+      "usage": 421228544,
+      "inactiveFile": 32768,
+      "anon": 417677312,
+      "file": 32768,
+      "pids": 53
+    },
+    {
+      "t": 1795980585309,
+      "cpuNs": 176934056000,
+      "usage": 421224448,
+      "inactiveFile": 32768,
+      "anon": 417677312,
+      "file": 32768,
+      "pids": 53
+    },
+    {
+      "t": 1795980586312,
+      "cpuNs": 177937709000,
+      "usage": 421228544,
+      "inactiveFile": 32768,
+      "anon": 417677312,
+      "file": 32768,
+      "pids": 53
+    },
+    {
+      "t": 1795980587315,
+      "cpuNs": 178940373000,
+      "usage": 421482496,
+      "inactiveFile": 32768,
+      "anon": 417677312,
+      "file": 32768,
+      "pids": 53
+    },
+    {
+      "t": 1795980588321,
+      "cpuNs": 179945011000,
+      "usage": 421228544,
+      "inactiveFile": 32768,
+      "anon": 417677312,
+      "file": 32768,
+      "pids": 53
+    },
+    {
+      "t": 1795980589323,
+      "cpuNs": 180947009000,
+      "usage": 421228544,
+      "inactiveFile": 32768,
+      "anon": 417677312,
+      "file": 32768,
+      "pids": 53
+    },
+    {
+      "t": 1795980590326,
+      "cpuNs": 181950033000,
+      "usage": 421224448,
+      "inactiveFile": 32768,
+      "anon": 417677312,
+      "file": 32768,
+      "pids": 53
+    },
+    {
+      "t": 1795980591330,
+      "cpuNs": 182952601000,
+      "usage": 421224448,
+      "inactiveFile": 32768,
+      "anon": 417677312,
+      "file": 32768,
+      "pids": 53
+    },
+    {
+      "t": 1795980592333,
+      "cpuNs": 183955123000,
+      "usage": 421478400,
+      "inactiveFile": 32768,
+      "anon": 417677312,
+      "file": 32768,
+      "pids": 53
+    },
+    {
+      "t": 1795980593336,
+      "cpuNs": 184957550000,
+      "usage": 421228544,
+      "inactiveFile": 32768,
+      "anon": 417677312,
+      "file": 32768,
+      "pids": 53
+    },
+    {
+      "t": 1795980594340,
+      "cpuNs": 185462497000,
+      "usage": 421224448,
+      "inactiveFile": 32768,
+      "anon": 417681408,
+      "file": 32768,
+      "pids": 53
+    },
+    {
+      "t": 1795980595344,
+      "cpuNs": 186466806000,
+      "usage": 421494784,
+      "inactiveFile": 32768,
+      "anon": 417681408,
+      "file": 32768,
+      "pids": 53
+    },
+    {
+      "t": 1795980596346,
+      "cpuNs": 187468645000,
+      "usage": 421490688,
+      "inactiveFile": 32768,
+      "anon": 417681408,
+      "file": 32768,
+      "pids": 53
+    },
+    {
+      "t": 1795980597351,
+      "cpuNs": 188473130000,
+      "usage": 421490688,
+      "inactiveFile": 32768,
+      "anon": 417685504,
+      "file": 32768,
+      "pids": 53
+    },
+    {
+      "t": 1795980598354,
+      "cpuNs": 189474834000,
+      "usage": 421228544,
+      "inactiveFile": 32768,
+      "anon": 417685504,
+      "file": 32768,
+      "pids": 53
+    },
+    {
+      "t": 1795980599357,
+      "cpuNs": 190478255000,
+      "usage": 421490688,
+      "inactiveFile": 32768,
+      "anon": 417685504,
+      "file": 32768,
+      "pids": 53
+    },
+    {
+      "t": 1795980600361,
+      "cpuNs": 191480983000,
+      "usage": 421240832,
+      "inactiveFile": 32768,
+      "anon": 417685504,
+      "file": 32768,
+      "pids": 53
+    },
+    {
+      "t": 1795980601366,
+      "cpuNs": 192485785000,
+      "usage": 421494784,
+      "inactiveFile": 32768,
+      "anon": 417685504,
+      "file": 32768,
+      "pids": 53
+    },
+    {
+      "t": 1795980602369,
+      "cpuNs": 193488552000,
+      "usage": 421228544,
+      "inactiveFile": 32768,
+      "anon": 417685504,
+      "file": 32768,
+      "pids": 53
+    },
+    {
+      "t": 1795980603373,
+      "cpuNs": 194491104000,
+      "usage": 421228544,
+      "inactiveFile": 32768,
+      "anon": 417685504,
+      "file": 32768,
+      "pids": 53
+    },
+    {
+      "t": 1795980604376,
+      "cpuNs": 195057223000,
+      "usage": 421109760,
+      "inactiveFile": 32768,
+      "anon": 417689600,
+      "file": 32768,
+      "pids": 53
+    },
+    {
+      "t": 1795980605379,
+      "cpuNs": 196002350000,
+      "usage": 421244928,
+      "inactiveFile": 32768,
+      "anon": 417705984,
+      "file": 32768,
+      "pids": 53
+    },
+    {
+      "t": 1795980606382,
+      "cpuNs": 197004880000,
+      "usage": 421240832,
+      "inactiveFile": 32768,
+      "anon": 417705984,
+      "file": 32768,
+      "pids": 53
+    },
+    {
+      "t": 1795980607387,
+      "cpuNs": 198010001000,
+      "usage": 421511168,
+      "inactiveFile": 32768,
+      "anon": 417705984,
+      "file": 32768,
+      "pids": 53
+    },
+    {
+      "t": 1795980608391,
+      "cpuNs": 199013487000,
+      "usage": 421515264,
+      "inactiveFile": 32768,
+      "anon": 417705984,
+      "file": 32768,
+      "pids": 53
+    },
+    {
+      "t": 1795980609393,
+      "cpuNs": 200014752000,
+      "usage": 421253120,
+      "inactiveFile": 32768,
+      "anon": 417705984,
+      "file": 32768,
+      "pids": 53
+    },
+    {
+      "t": 1795980610397,
+      "cpuNs": 201017466000,
+      "usage": 421249024,
+      "inactiveFile": 32768,
+      "anon": 417705984,
+      "file": 32768,
+      "pids": 53
+    },
+    {
+      "t": 1795980611400,
+      "cpuNs": 202021363000,
+      "usage": 421515264,
+      "inactiveFile": 32768,
+      "anon": 417705984,
+      "file": 32768,
+      "pids": 53
+    },
+    {
+      "t": 1795980612404,
+      "cpuNs": 203024359000,
+      "usage": 421511168,
+      "inactiveFile": 32768,
+      "anon": 417705984,
+      "file": 32768,
+      "pids": 53
+    },
+    {
+      "t": 1795980613407,
+      "cpuNs": 204026665000,
+      "usage": 421257216,
+      "inactiveFile": 32768,
+      "anon": 417705984,
+      "file": 32768,
+      "pids": 53
+    },
+    {
+      "t": 1795980614410,
+      "cpuNs": 205030132000,
+      "usage": 421253120,
+      "inactiveFile": 32768,
+      "anon": 417705984,
+      "file": 32768,
+      "pids": 53
+    },
+    {
+      "t": 1795980615413,
+      "cpuNs": 205536611000,
+      "usage": 421257216,
+      "inactiveFile": 32768,
+      "anon": 417714176,
+      "file": 32768,
+      "pids": 53
+    },
+    {
+      "t": 1795980616417,
+      "cpuNs": 206540262000,
+      "usage": 421269504,
+      "inactiveFile": 32768,
+      "anon": 417722368,
+      "file": 32768,
+      "pids": 53
+    },
+    {
+      "t": 1795980617421,
+      "cpuNs": 207542641000,
+      "usage": 421269504,
+      "inactiveFile": 32768,
+      "anon": 417722368,
+      "file": 32768,
+      "pids": 53
+    },
+    {
+      "t": 1795980618424,
+      "cpuNs": 208546343000,
+      "usage": 421277696,
+      "inactiveFile": 32768,
+      "anon": 417730560,
+      "file": 32768,
+      "pids": 53
+    },
+    {
+      "t": 1795980619427,
+      "cpuNs": 209548972000,
+      "usage": 421527552,
+      "inactiveFile": 32768,
+      "anon": 417730560,
+      "file": 32768,
+      "pids": 53
+    },
+    {
+      "t": 1795980620431,
+      "cpuNs": 210552692000,
+      "usage": 421273600,
+      "inactiveFile": 32768,
+      "anon": 417730560,
+      "file": 32768,
+      "pids": 53
+    },
+    {
+      "t": 1795980621434,
+      "cpuNs": 211549114000,
+      "usage": 421289984,
+      "inactiveFile": 32768,
+      "anon": 417730560,
+      "file": 32768,
+      "pids": 53
+    },
+    {
+      "t": 1795980622438,
+      "cpuNs": 212551758000,
+      "usage": 421306368,
+      "inactiveFile": 32768,
+      "anon": 417759232,
+      "file": 32768,
+      "pids": 53
+    },
+    {
+      "t": 1795980623441,
+      "cpuNs": 213554633000,
+      "usage": 421572608,
+      "inactiveFile": 32768,
+      "anon": 417759232,
+      "file": 32768,
+      "pids": 53
+    },
+    {
+      "t": 1795980624444,
+      "cpuNs": 214557482000,
+      "usage": 421568512,
+      "inactiveFile": 32768,
+      "anon": 417763328,
+      "file": 32768,
+      "pids": 53
+    },
+    {
+      "t": 1795980625448,
+      "cpuNs": 215063493000,
+      "usage": 421310464,
+      "inactiveFile": 32768,
+      "anon": 417763328,
+      "file": 32768,
+      "pids": 53
+    },
+    {
+      "t": 1795980626452,
+      "cpuNs": 216067866000,
+      "usage": 421343232,
+      "inactiveFile": 32768,
+      "anon": 417800192,
+      "file": 32768,
+      "pids": 53
+    },
+    {
+      "t": 1795980627454,
+      "cpuNs": 217068452000,
+      "usage": 421355520,
+      "inactiveFile": 32768,
+      "anon": 417800192,
+      "file": 32768,
+      "pids": 53
+    },
+    {
+      "t": 1795980628457,
+      "cpuNs": 218071193000,
+      "usage": 421347328,
+      "inactiveFile": 32768,
+      "anon": 417800192,
+      "file": 32768,
+      "pids": 53
+    },
+    {
+      "t": 1795980629460,
+      "cpuNs": 219073554000,
+      "usage": 421601280,
+      "inactiveFile": 32768,
+      "anon": 417800192,
+      "file": 32768,
+      "pids": 53
+    },
+    {
+      "t": 1795980630464,
+      "cpuNs": 220076997000,
+      "usage": 421613568,
+      "inactiveFile": 32768,
+      "anon": 417800192,
+      "file": 32768,
+      "pids": 53
+    },
+    {
+      "t": 1795980631467,
+      "cpuNs": 221080763000,
+      "usage": 421609472,
+      "inactiveFile": 32768,
+      "anon": 417804288,
+      "file": 32768,
+      "pids": 53
+    },
+    {
+      "t": 1795980632471,
+      "cpuNs": 222083068000,
+      "usage": 421355520,
+      "inactiveFile": 32768,
+      "anon": 417804288,
+      "file": 32768,
+      "pids": 53
+    },
+    {
+      "t": 1795980633475,
+      "cpuNs": 223087258000,
+      "usage": 421359616,
+      "inactiveFile": 32768,
+      "anon": 417804288,
+      "file": 32768,
+      "pids": 53
+    },
+    {
+      "t": 1795980634478,
+      "cpuNs": 224090314000,
+      "usage": 421613568,
+      "inactiveFile": 32768,
+      "anon": 417804288,
+      "file": 32768,
+      "pids": 53
+    },
+    {
+      "t": 1795980635482,
+      "cpuNs": 225047423000,
+      "usage": 421253120,
+      "inactiveFile": 32768,
+      "anon": 417832960,
+      "file": 32768,
+      "pids": 53
+    },
+    {
+      "t": 1795980636485,
+      "cpuNs": 225598692000,
+      "usage": 421376000,
+      "inactiveFile": 32768,
+      "anon": 417832960,
+      "file": 32768,
+      "pids": 53
+    },
+    {
+      "t": 1795980637488,
+      "cpuNs": 226602034000,
+      "usage": 421646336,
+      "inactiveFile": 32768,
+      "anon": 417832960,
+      "file": 32768,
+      "pids": 53
+    },
+    {
+      "t": 1795980638492,
+      "cpuNs": 227604906000,
+      "usage": 421642240,
+      "inactiveFile": 32768,
+      "anon": 417832960,
+      "file": 32768,
+      "pids": 53
+    },
+    {
+      "t": 1795980639495,
+      "cpuNs": 228608433000,
+      "usage": 421380096,
+      "inactiveFile": 32768,
+      "anon": 417832960,
+      "file": 32768,
+      "pids": 53
+    },
+    {
+      "t": 1795980640502,
+      "cpuNs": 229615058000,
+      "usage": 421404672,
+      "inactiveFile": 32768,
+      "anon": 417853440,
+      "file": 32768,
+      "pids": 53
+    },
+    {
+      "t": 1795980641504,
+      "cpuNs": 230616539000,
+      "usage": 421658624,
+      "inactiveFile": 32768,
+      "anon": 417853440,
+      "file": 32768,
+      "pids": 53
+    },
+    {
+      "t": 1795980642509,
+      "cpuNs": 231621253000,
+      "usage": 421662720,
+      "inactiveFile": 32768,
+      "anon": 417853440,
+      "file": 32768,
+      "pids": 53
+    },
+    {
+      "t": 1795980643512,
+      "cpuNs": 232622879000,
+      "usage": 421400576,
+      "inactiveFile": 32768,
+      "anon": 417853440,
+      "file": 32768,
+      "pids": 53
+    },
+    {
+      "t": 1795980644516,
+      "cpuNs": 233626412000,
+      "usage": 421675008,
+      "inactiveFile": 32768,
+      "anon": 417869824,
+      "file": 32768,
+      "pids": 53
+    },
+    {
+      "t": 1795980645521,
+      "cpuNs": 234631190000,
+      "usage": 421670912,
+      "inactiveFile": 32768,
+      "anon": 417869824,
+      "file": 32768,
+      "pids": 53
+    },
+    {
+      "t": 1795980646524,
+      "cpuNs": 235135442000,
+      "usage": 421416960,
+      "inactiveFile": 32768,
+      "anon": 417869824,
+      "file": 32768,
+      "pids": 53
+    },
+    {
+      "t": 1795980647526,
+      "cpuNs": 236137856000,
+      "usage": 421416960,
+      "inactiveFile": 32768,
+      "anon": 417869824,
+      "file": 32768,
+      "pids": 53
+    },
+    {
+      "t": 1795980648529,
+      "cpuNs": 237140688000,
+      "usage": 421666816,
+      "inactiveFile": 32768,
+      "anon": 417869824,
+      "file": 32768,
+      "pids": 53
+    },
+    {
+      "t": 1795980649533,
+      "cpuNs": 238144222000,
+      "usage": 421416960,
+      "inactiveFile": 32768,
+      "anon": 417869824,
+      "file": 32768,
+      "pids": 53
+    },
+    {
+      "t": 1795980650537,
+      "cpuNs": 239147206000,
+      "usage": 421666816,
+      "inactiveFile": 32768,
+      "anon": 417869824,
+      "file": 32768,
+      "pids": 53
+    },
+    {
+      "t": 1795980651541,
+      "cpuNs": 240151185000,
+      "usage": 421416960,
+      "inactiveFile": 32768,
+      "anon": 417869824,
+      "file": 32768,
+      "pids": 53
+    },
+    {
+      "t": 1795980652543,
+      "cpuNs": 241152107000,
+      "usage": 421675008,
+      "inactiveFile": 32768,
+      "anon": 417869824,
+      "file": 32768,
+      "pids": 53
+    },
+    {
+      "t": 1795980653547,
+      "cpuNs": 242155676000,
+      "usage": 421421056,
+      "inactiveFile": 32768,
+      "anon": 417869824,
+      "file": 32768,
+      "pids": 53
+    },
+    {
+      "t": 1795980654551,
+      "cpuNs": 243160053000,
+      "usage": 421683200,
+      "inactiveFile": 32768,
+      "anon": 417869824,
+      "file": 32768,
+      "pids": 53
+    },
+    {
+      "t": 1795980655555,
+      "cpuNs": 244162792000,
+      "usage": 421421056,
+      "inactiveFile": 32768,
+      "anon": 417869824,
+      "file": 32768,
+      "pids": 53
+    },
+    {
+      "t": 1795980656558,
+      "cpuNs": 245045306000,
+      "usage": 421543936,
+      "inactiveFile": 32768,
+      "anon": 417869824,
+      "file": 32768,
+      "pids": 53
+    },
+    {
+      "t": 1795980657562,
+      "cpuNs": 245137238000,
+      "usage": 422551552,
+      "inactiveFile": 32768,
+      "anon": 418316288,
+      "file": 32768,
+      "pids": 53
+    },
+    {
+      "t": 1795980658565,
+      "cpuNs": 245276538000,
+      "usage": 422891520,
+      "inactiveFile": 32768,
+      "anon": 418693120,
+      "file": 32768,
+      "pids": 53
+    },
+    {
+      "t": 1795980659567,
+      "cpuNs": 245418062000,
+      "usage": 422940672,
+      "inactiveFile": 32768,
+      "anon": 418701312,
+      "file": 32768,
+      "pids": 53
+    },
+    {
+      "t": 1795980660569,
+      "cpuNs": 245561799000,
+      "usage": 423612416,
+      "inactiveFile": 32768,
+      "anon": 418701312,
+      "file": 32768,
+      "pids": 53
+    },
+    {
+      "t": 1795980661573,
+      "cpuNs": 245706241000,
+      "usage": 422940672,
+      "inactiveFile": 32768,
+      "anon": 418701312,
+      "file": 32768,
+      "pids": 53
+    },
+    {
+      "t": 1795980662577,
+      "cpuNs": 245849710000,
+      "usage": 422936576,
+      "inactiveFile": 32768,
+      "anon": 418701312,
+      "file": 32768,
+      "pids": 53
+    },
+    {
+      "t": 1795980663579,
+      "cpuNs": 245992478000,
+      "usage": 422678528,
+      "inactiveFile": 32768,
+      "anon": 418701312,
+      "file": 32768,
+      "pids": 53
+    },
+    {
+      "t": 1795980664583,
+      "cpuNs": 246139948000,
+      "usage": 422944768,
+      "inactiveFile": 32768,
+      "anon": 418709504,
+      "file": 32768,
+      "pids": 53
+    },
+    {
+      "t": 1795980665585,
+      "cpuNs": 246283276000,
+      "usage": 423211008,
+      "inactiveFile": 32768,
+      "anon": 418725888,
+      "file": 32768,
+      "pids": 53
+    },
+    {
+      "t": 1795980666587,
+      "cpuNs": 246425173000,
+      "usage": 423481344,
+      "inactiveFile": 32768,
+      "anon": 418729984,
+      "file": 32768,
+      "pids": 53
+    },
+    {
+      "t": 1795980667591,
+      "cpuNs": 246568476000,
+      "usage": 423231488,
+      "inactiveFile": 32768,
+      "anon": 418734080,
+      "file": 32768,
+      "pids": 53
+    },
+    {
+      "t": 1795980668593,
+      "cpuNs": 246711782000,
+      "usage": 423231488,
+      "inactiveFile": 32768,
+      "anon": 418734080,
+      "file": 32768,
+      "pids": 53
+    },
+    {
+      "t": 1795980669596,
+      "cpuNs": 246856923000,
+      "usage": 423034880,
+      "inactiveFile": 32768,
+      "anon": 418734080,
+      "file": 32768,
+      "pids": 53
+    },
+    {
+      "t": 1795980670598,
+      "cpuNs": 247003672000,
+      "usage": 422977536,
+      "inactiveFile": 32768,
+      "anon": 418734080,
+      "file": 32768,
+      "pids": 53
+    },
+    {
+      "t": 1795980671601,
+      "cpuNs": 247146848000,
+      "usage": 422715392,
+      "inactiveFile": 32768,
+      "anon": 418734080,
+      "file": 32768,
+      "pids": 53
+    },
+    {
+      "t": 1795980672604,
+      "cpuNs": 247289057000,
+      "usage": 422977536,
+      "inactiveFile": 32768,
+      "anon": 418738176,
+      "file": 32768,
+      "pids": 53
+    },
+    {
+      "t": 1795980673607,
+      "cpuNs": 247426925000,
+      "usage": 422973440,
+      "inactiveFile": 32768,
+      "anon": 418738176,
+      "file": 32768,
+      "pids": 53
+    },
+    {
+      "t": 1795980674610,
+      "cpuNs": 247571397000,
+      "usage": 422707200,
+      "inactiveFile": 32768,
+      "anon": 418738176,
+      "file": 32768,
+      "pids": 53
+    },
+    {
+      "t": 1795980675614,
+      "cpuNs": 247715484000,
+      "usage": 422453248,
+      "inactiveFile": 32768,
+      "anon": 418738176,
+      "file": 32768,
+      "pids": 53
+    },
+    {
+      "t": 1795980676615,
+      "cpuNs": 247867845000,
+      "usage": 423231488,
+      "inactiveFile": 32768,
+      "anon": 418738176,
+      "file": 32768,
+      "pids": 53
+    },
+    {
+      "t": 1795980677618,
+      "cpuNs": 248011446000,
+      "usage": 422719488,
+      "inactiveFile": 32768,
+      "anon": 418738176,
+      "file": 32768,
+      "pids": 53
+    },
+    {
+      "t": 1795980678621,
+      "cpuNs": 248150996000,
+      "usage": 423460864,
+      "inactiveFile": 32768,
+      "anon": 418738176,
+      "file": 32768,
+      "pids": 53
+    },
+    {
+      "t": 1795980679624,
+      "cpuNs": 248293705000,
+      "usage": 422977536,
+      "inactiveFile": 32768,
+      "anon": 418738176,
+      "file": 32768,
+      "pids": 53
+    },
+    {
+      "t": 1795980680627,
+      "cpuNs": 248434939000,
+      "usage": 422977536,
+      "inactiveFile": 32768,
+      "anon": 418738176,
+      "file": 32768,
+      "pids": 53
+    },
+    {
+      "t": 1795980681629,
+      "cpuNs": 248579374000,
+      "usage": 423239680,
+      "inactiveFile": 32768,
+      "anon": 418742272,
+      "file": 32768,
+      "pids": 53
+    },
+    {
+      "t": 1795980682633,
+      "cpuNs": 248733435000,
+      "usage": 422207488,
+      "inactiveFile": 32768,
+      "anon": 418746368,
+      "file": 32768,
+      "pids": 53
+    },
+    {
+      "t": 1795980683637,
+      "cpuNs": 248879659000,
+      "usage": 422981632,
+      "inactiveFile": 32768,
+      "anon": 418746368,
+      "file": 32768,
+      "pids": 53
+    },
+    {
+      "t": 1795980684638,
+      "cpuNs": 249024058000,
+      "usage": 423239680,
+      "inactiveFile": 32768,
+      "anon": 418746368,
+      "file": 32768,
+      "pids": 53
+    },
+    {
+      "t": 1795980685641,
+      "cpuNs": 249166813000,
+      "usage": 422731776,
+      "inactiveFile": 32768,
+      "anon": 418746368,
+      "file": 32768,
+      "pids": 53
+    },
+    {
+      "t": 1795980686645,
+      "cpuNs": 249308218000,
+      "usage": 423239680,
+      "inactiveFile": 32768,
+      "anon": 418746368,
+      "file": 32768,
+      "pids": 53
+    },
+    {
+      "t": 1795980687648,
+      "cpuNs": 249563785000,
+      "usage": 422670336,
+      "inactiveFile": 32768,
+      "anon": 418766848,
+      "file": 32768,
+      "pids": 53
+    },
+    {
+      "t": 1795980688652,
+      "cpuNs": 250563595000,
+      "usage": 422666240,
+      "inactiveFile": 32768,
+      "anon": 418770944,
+      "file": 32768,
+      "pids": 53
+    },
+    {
+      "t": 1795980689654,
+      "cpuNs": 251545741000,
+      "usage": 422674432,
+      "inactiveFile": 32768,
+      "anon": 418770944,
+      "file": 32768,
+      "pids": 53
+    },
+    {
+      "t": 1795980690659,
+      "cpuNs": 252546014000,
+      "usage": 422428672,
+      "inactiveFile": 32768,
+      "anon": 418770944,
+      "file": 32768,
+      "pids": 53
+    },
+    {
+      "t": 1795980691661,
+      "cpuNs": 253543121000,
+      "usage": 422445056,
+      "inactiveFile": 32768,
+      "anon": 418770944,
+      "file": 32768,
+      "pids": 53
+    },
+    {
+      "t": 1795980692665,
+      "cpuNs": 254541572000,
+      "usage": 422694912,
+      "inactiveFile": 32768,
+      "anon": 418770944,
+      "file": 32768,
+      "pids": 53
+    },
+    {
+      "t": 1795980693668,
+      "cpuNs": 255541024000,
+      "usage": 422686720,
+      "inactiveFile": 32768,
+      "anon": 418770944,
+      "file": 32768,
+      "pids": 53
+    },
+    {
+      "t": 1795980694672,
+      "cpuNs": 256539920000,
+      "usage": 422719488,
+      "inactiveFile": 32768,
+      "anon": 418770944,
+      "file": 32768,
+      "pids": 53
+    },
+    {
+      "t": 1795980695675,
+      "cpuNs": 257537901000,
+      "usage": 422678528,
+      "inactiveFile": 32768,
+      "anon": 418770944,
+      "file": 32768,
+      "pids": 53
+    },
+    {
+      "t": 1795980696678,
+      "cpuNs": 258533761000,
+      "usage": 422440960,
+      "inactiveFile": 32768,
+      "anon": 418770944,
+      "file": 32768,
+      "pids": 53
+    },
+    {
+      "t": 1795980697682,
+      "cpuNs": 259532928000,
+      "usage": 422461440,
+      "inactiveFile": 32768,
+      "anon": 418770944,
+      "file": 32768,
+      "pids": 53
+    },
+    {
+      "t": 1795980698685,
+      "cpuNs": 260531836000,
+      "usage": 422690816,
+      "inactiveFile": 32768,
+      "anon": 418770944,
+      "file": 32768,
+      "pids": 53
+    },
+    {
+      "t": 1795980699688,
+      "cpuNs": 261529434000,
+      "usage": 422981632,
+      "inactiveFile": 32768,
+      "anon": 418770944,
+      "file": 32768,
+      "pids": 53
+    },
+    {
+      "t": 1795980700691,
+      "cpuNs": 262528085000,
+      "usage": 422465536,
+      "inactiveFile": 32768,
+      "anon": 418770944,
+      "file": 32768,
+      "pids": 53
+    },
+    {
+      "t": 1795980701695,
+      "cpuNs": 263527175000,
+      "usage": 422473728,
+      "inactiveFile": 32768,
+      "anon": 418770944,
+      "file": 32768,
+      "pids": 53
+    },
+    {
+      "t": 1795980702698,
+      "cpuNs": 264262876000,
+      "usage": 422363136,
+      "inactiveFile": 32768,
+      "anon": 418770944,
+      "file": 32768,
+      "pids": 53
+    },
+    {
+      "t": 1795980703702,
+      "cpuNs": 265032234000,
+      "usage": 422875136,
+      "inactiveFile": 32768,
+      "anon": 418770944,
+      "file": 32768,
+      "pids": 53
+    },
+    {
+      "t": 1795980704706,
+      "cpuNs": 266035723000,
+      "usage": 422625280,
+      "inactiveFile": 32768,
+      "anon": 418770944,
+      "file": 32768,
+      "pids": 53
+    },
+    {
+      "t": 1795980705710,
+      "cpuNs": 267039404000,
+      "usage": 422367232,
+      "inactiveFile": 32768,
+      "anon": 418770944,
+      "file": 32768,
+      "pids": 53
+    },
+    {
+      "t": 1795980706714,
+      "cpuNs": 268042451000,
+      "usage": 422633472,
+      "inactiveFile": 32768,
+      "anon": 418770944,
+      "file": 32768,
+      "pids": 53
+    },
+    {
+      "t": 1795980707718,
+      "cpuNs": 269046220000,
+      "usage": 422371328,
+      "inactiveFile": 32768,
+      "anon": 418770944,
+      "file": 32768,
+      "pids": 53
+    },
+    {
+      "t": 1795980708721,
+      "cpuNs": 270049477000,
+      "usage": 422625280,
+      "inactiveFile": 32768,
+      "anon": 418770944,
+      "file": 32768,
+      "pids": 53
+    },
+    {
+      "t": 1795980709724,
+      "cpuNs": 271038893000,
+      "usage": 422371328,
+      "inactiveFile": 32768,
+      "anon": 418775040,
+      "file": 32768,
+      "pids": 53
+    },
+    {
+      "t": 1795980710728,
+      "cpuNs": 272042403000,
+      "usage": 422891520,
+      "inactiveFile": 32768,
+      "anon": 418775040,
+      "file": 32768,
+      "pids": 53
+    },
+    {
+      "t": 1795980711731,
+      "cpuNs": 273044758000,
+      "usage": 422404096,
+      "inactiveFile": 32768,
+      "anon": 418795520,
+      "file": 32768,
+      "pids": 53
+    },
+    {
+      "t": 1795980712735,
+      "cpuNs": 274047039000,
+      "usage": 422395904,
+      "inactiveFile": 32768,
+      "anon": 418795520,
+      "file": 32768,
+      "pids": 53
+    },
+    {
+      "t": 1795980713738,
+      "cpuNs": 275050530000,
+      "usage": 422387712,
+      "inactiveFile": 32768,
+      "anon": 418795520,
+      "file": 32768,
+      "pids": 53
+    },
+    {
+      "t": 1795980714742,
+      "cpuNs": 276053189000,
+      "usage": 422395904,
+      "inactiveFile": 32768,
+      "anon": 418795520,
+      "file": 32768,
+      "pids": 53
+    },
+    {
+      "t": 1795980715745,
+      "cpuNs": 277056920000,
+      "usage": 422383616,
+      "inactiveFile": 32768,
+      "anon": 418795520,
+      "file": 32768,
+      "pids": 53
+    },
+    {
+      "t": 1795980716749,
+      "cpuNs": 278060742000,
+      "usage": 422400000,
+      "inactiveFile": 32768,
+      "anon": 418795520,
+      "file": 32768,
+      "pids": 53
+    },
+    {
+      "t": 1795980717752,
+      "cpuNs": 279063147000,
+      "usage": 422387712,
+      "inactiveFile": 32768,
+      "anon": 418795520,
+      "file": 32768,
+      "pids": 53
+    },
+    {
+      "t": 1795980718755,
+      "cpuNs": 280065696000,
+      "usage": 422391808,
+      "inactiveFile": 32768,
+      "anon": 418795520,
+      "file": 32768,
+      "pids": 53
+    },
+    {
+      "t": 1795980719758,
+      "cpuNs": 281068339000,
+      "usage": 422645760,
+      "inactiveFile": 32768,
+      "anon": 418795520,
+      "file": 32768,
+      "pids": 53
+    },
+    {
+      "t": 1795980720763,
+      "cpuNs": 282073119000,
+      "usage": 422432768,
+      "inactiveFile": 32768,
+      "anon": 418840576,
+      "file": 32768,
+      "pids": 53
+    },
+    {
+      "t": 1795980721765,
+      "cpuNs": 283073360000,
+      "usage": 422432768,
+      "inactiveFile": 32768,
+      "anon": 418840576,
+      "file": 32768,
+      "pids": 53
+    },
+    {
+      "t": 1795980722768,
+      "cpuNs": 284077083000,
+      "usage": 422440960,
+      "inactiveFile": 32768,
+      "anon": 418840576,
+      "file": 32768,
+      "pids": 53
+    },
+    {
+      "t": 1795980723771,
+      "cpuNs": 284244669000,
+      "usage": 422305792,
+      "inactiveFile": 32768,
+      "anon": 418840576,
+      "file": 32768,
+      "pids": 53
+    }
+  ]
+}

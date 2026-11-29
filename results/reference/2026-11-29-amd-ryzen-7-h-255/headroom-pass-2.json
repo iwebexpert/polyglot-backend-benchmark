@@ -1,0 +1,580 @@
+{
+  "config": {
+    "sessions": [
+      {
+        "cpus": 2,
+        "phases": [
+          {
+            "name": "warmup",
+            "model": "closed",
+            "vus": 32,
+            "duration": 30,
+            "set": "mixed"
+          },
+          {
+            "name": "warm_calc_1",
+            "model": "closed",
+            "vus": 32,
+            "duration": 10,
+            "set": "calculate"
+          },
+          {
+            "name": "warm_calc_2",
+            "model": "closed",
+            "vus": 32,
+            "duration": 10,
+            "set": "calculate"
+          },
+          {
+            "name": "warm_calc_3",
+            "model": "closed",
+            "vus": 32,
+            "duration": 10,
+            "set": "calculate"
+          },
+          {
+            "name": "warm_calc_4",
+            "model": "closed",
+            "vus": 32,
+            "duration": 10,
+            "set": "calculate"
+          },
+          {
+            "name": "warm_calc_5",
+            "model": "closed",
+            "vus": 32,
+            "duration": 10,
+            "set": "calculate"
+          },
+          {
+            "name": "warm_calc_6",
+            "model": "closed",
+            "vus": 32,
+            "duration": 10,
+            "set": "calculate"
+          },
+          {
+            "name": "calculate_rate2000",
+            "model": "open",
+            "rate": 2000,
+            "duration": 30,
+            "set": "calculate"
+          },
+          {
+            "name": "programs_c32",
+            "model": "closed",
+            "vus": 32,
+            "duration": 15,
+            "set": "programs"
+          },
+          {
+            "name": "calculate_c32",
+            "model": "closed",
+            "vus": 32,
+            "duration": 20,
+            "set": "calculate"
+          }
+        ]
+      }
+    ],
+    "gap": 0.5,
+    "coldStarts": 1,
+    "baseline": true,
+    "bodies": 16,
+    "seed": 11,
+    "passes": 5,
+    "headroom": {
+      "backends": [
+        "rust"
+      ],
+      "loadgenCpuset": "4-13"
+    }
+  },
+  "layout": {
+    "ncpu": 14,
+    "backend": {
+      "1": "2",
+      "2": "2-3"
+    },
+    "loadgen": "4-13",
+    "compute": {
+      "cpuset": "4-7",
+      "threads": 4
+    },
+    "warnings": []
+  },
+  "memory": "1g",
+  "k6": "grafana/k6:2.4.0",
+  "backends": {
+    "rust": {
+      "sessions": [
+        {
+          "cpus": 2,
+          "cpuset": "2-3",
+          "quiet": {
+            "foreignCpuCores": 0
+          },
+          "readyMs": 238.28357999958098,
+          "firstCalculateMs": 0.773879999294877,
+          "idleMemoryBytes": 802816,
+          "idleAnonBytes": 368640,
+          "idleFileBytes": 0,
+          "idleMemoryStat": {
+            "anon": 368640,
+            "file": 0,
+            "shmem": 0,
+            "active_file": 0,
+            "inactive_file": 0,
+            "slab": 269920,
+            "kernel_stack": 49152,
+            "sock": 8192
+          },
+          "phases": [
+            {
+              "name": "warm_calc_1",
+              "endpoint": "calculate",
+              "model": "closed",
+              "concurrency": 32,
+              "rate": null,
+              "durationSeconds": 10,
+              "requests": 1009112,
+              "rps": 100911.2,
+              "latencyMs": {
+                "avg": 0.28556483099299745,
+                "min": 0.033482,
+                "p50": 0.276983,
+                "p90": 0.420147,
+                "p95": 0.468396,
+                "p99": 0.5832570100000002,
+                "max": 19.9871
+              },
+              "badResponses": 0,
+              "failedRate": 0,
+              "droppedIterations": 0,
+              "backendCpuCores": 1.885884874277169,
+              "backendMemoryMaxBytes": 2641920,
+              "loadgenCpuCores": 7.173093399813705
+            },
+            {
+              "name": "warm_calc_2",
+              "endpoint": "calculate",
+              "model": "closed",
+              "concurrency": 32,
+              "rate": null,
+              "durationSeconds": 10,
+              "requests": 1047160,
+              "rps": 104716,
+              "latencyMs": {
+                "avg": 0.27441634059933395,
+                "min": 0.036207,
+                "p50": 0.2666625,
+                "p90": 0.399961,
+                "p95": 0.44484204999999993,
+                "p99": 0.54962641,
+                "max": 19.303486
+              },
+              "badResponses": 0,
+              "failedRate": 0,
+              "droppedIterations": 0,
+              "backendCpuCores": 1.9505341171181687,
+              "backendMemoryMaxBytes": 2437120,
+              "loadgenCpuCores": 7.525659327565112
+            },
+            {
+              "name": "warm_calc_3",
+              "endpoint": "calculate",
+              "model": "closed",
+              "concurrency": 32,
+              "rate": null,
+              "durationSeconds": 10,
+              "requests": 1012120,
+              "rps": 101212,
+              "latencyMs": {
+                "avg": 0.28471058454630016,
+                "min": 0.032189,
+                "p50": 0.277933,
+                "p90": 0.416008,
+                "p95": 0.46029244999999935,
+                "p99": 0.56217981,
+                "max": 30.155709
+              },
+              "badResponses": 0,
+              "failedRate": 0,
+              "droppedIterations": 0,
+              "backendCpuCores": 1.876849610360733,
+              "backendMemoryMaxBytes": 2699264,
+              "loadgenCpuCores": 7.095786351575012
+            },
+            {
+              "name": "warm_calc_4",
+              "endpoint": "calculate",
+              "model": "closed",
+              "concurrency": 32,
+              "rate": null,
+              "durationSeconds": 10,
+              "requests": 1015841,
+              "rps": 101584.1,
+              "latencyMs": {
+                "avg": 0.2838644266080983,
+                "min": 0.035566,
+                "p50": 0.276841,
+                "p90": 0.414395,
+                "p95": 0.458658,
+                "p99": 0.559394,
+                "max": 39.102509
+              },
+              "badResponses": 0,
+              "failedRate": 0,
+              "droppedIterations": 0,
+              "backendCpuCores": 1.9675438043065276,
+              "backendMemoryMaxBytes": 2789376,
+              "loadgenCpuCores": 7.432139968571972
+            },
+            {
+              "name": "warm_calc_5",
+              "endpoint": "calculate",
+              "model": "closed",
+              "concurrency": 32,
+              "rate": null,
+              "durationSeconds": 10,
+              "requests": 970681,
+              "rps": 97068.1,
+              "latencyMs": {
+                "avg": 0.2983665441416824,
+                "min": 0.034153,
+                "p50": 0.292571,
+                "p90": 0.436536,
+                "p95": 0.482281,
+                "p99": 0.574642,
+                "max": 35.046761
+              },
+              "badResponses": 0,
+              "failedRate": 0,
+              "droppedIterations": 0,
+              "backendCpuCores": 1.8849756909133941,
+              "backendMemoryMaxBytes": 2842624,
+              "loadgenCpuCores": 6.912914956175183
+            },
+            {
+              "name": "warm_calc_6",
+              "endpoint": "calculate",
+              "model": "closed",
+              "concurrency": 32,
+              "rate": null,
+              "durationSeconds": 10,
+              "requests": 1039002,
+              "rps": 103900.2,
+              "latencyMs": {
+                "avg": 0.27724068578117544,
+                "min": 0.035195,
+                "p50": 0.271081,
+                "p90": 0.405409,
+                "p95": 0.44979,
+                "p99": 0.5431839099999999,
+                "max": 7.654863
+              },
+              "badResponses": 0,
+              "failedRate": 0,
+              "droppedIterations": 0,
+              "backendCpuCores": 1.9595244913506469,
+              "backendMemoryMaxBytes": 2842624,
+              "loadgenCpuCores": 7.445353894492371
+            },
+            {
+              "name": "calculate_rate2000",
+              "endpoint": "calculate",
+              "model": "open",
+              "concurrency": null,
+              "rate": 2000,
+              "durationSeconds": 30,
+              "requests": 60000,
+              "rps": 2000,
+              "latencyMs": {
+                "avg": 0.1080506894000013,
+                "min": 0.039151,
+                "p50": 0.104393,
+                "p90": 0.1350801,
+                "p95": 0.14643,
+                "p99": 0.17380101,
+                "max": 10.203774
+              },
+              "badResponses": 0,
+              "failedRate": 0,
+              "droppedIterations": 0,
+              "backendCpuCores": 0.0957897791625122,
+              "backendMemoryMaxBytes": 3276800,
+              "loadgenCpuCores": 0.28299036768636476
+            },
+            {
+              "name": "programs_c32",
+              "endpoint": "programs",
+              "model": "closed",
+              "concurrency": 32,
+              "rate": null,
+              "durationSeconds": 15,
+              "requests": 2015115,
+              "rps": 134341,
+              "latencyMs": {
+                "avg": 0.20811016148558276,
+                "min": 0.027721,
+                "p50": 0.198377,
+                "p90": 0.315584,
+                "p95": 0.355257,
+                "p99": 0.5062958599999998,
+                "max": 47.891608
+              },
+              "badResponses": 0,
+              "failedRate": 0,
+              "droppedIterations": 0,
+              "backendCpuCores": 1.8722038874951925,
+              "backendMemoryMaxBytes": 3276800,
+              "loadgenCpuCores": 8.370980246573518
+            },
+            {
+              "name": "calculate_c32",
+              "endpoint": "calculate",
+              "model": "closed",
+              "concurrency": 32,
+              "rate": null,
+              "durationSeconds": 20,
+              "requests": 1912244,
+              "rps": 95612.2,
+              "latencyMs": {
+                "avg": 0.30365015035318,
+                "min": 0.034123,
+                "p50": 0.29762,
+                "p90": 0.448549,
+                "p95": 0.494685,
+                "p99": 0.5786,
+                "max": 61.60973
+              },
+              "badResponses": 0,
+              "failedRate": 0,
+              "droppedIterations": 0,
+              "backendCpuCores": 1.9427337454932403,
+              "backendMemoryMaxBytes": 3194880,
+              "loadgenCpuCores": 6.972798365766883
+            }
+          ],
+          "sessionMs": 165316
+        }
+      ],
+      "coldStarts": [
+        {
+          "cpus": 2,
+          "readyMs": 238.28357999958098,
+          "firstCalculateMs": 0.773879999294877
+        }
+      ]
+    }
+  },
+  "baseline": {
+    "cpus": 2,
+    "image": "nginx:1.30.8-alpine",
+    "quiet": {
+      "foreignCpuCores": 0
+    },
+    "phases": [
+      {
+        "name": "warm_calc_1",
+        "endpoint": "calculate",
+        "model": "closed",
+        "concurrency": 32,
+        "rate": null,
+        "durationSeconds": 10,
+        "requests": 1480021,
+        "rps": 148002.1,
+        "latencyMs": {
+          "avg": 0.1857113222542104,
+          "min": 0.027281,
+          "p50": 0.166378,
+          "p90": 0.309242,
+          "p95": 0.379511,
+          "p99": 0.5842582000000004,
+          "max": 20.51102
+        },
+        "badResponses": 0,
+        "failedRate": 0,
+        "droppedIterations": 0,
+        "backendCpuCores": null,
+        "backendMemoryMaxBytes": null,
+        "loadgenCpuCores": 9.19282358802395
+      },
+      {
+        "name": "warm_calc_2",
+        "endpoint": "calculate",
+        "model": "closed",
+        "concurrency": 32,
+        "rate": null,
+        "durationSeconds": 10,
+        "requests": 1480071,
+        "rps": 148007.1,
+        "latencyMs": {
+          "avg": 0.18520998423724505,
+          "min": 0.026249,
+          "p50": 0.16778,
+          "p90": 0.305996,
+          "p95": 0.375725,
+          "p99": 0.570254,
+          "max": 34.571254
+        },
+        "badResponses": 0,
+        "failedRate": 0,
+        "droppedIterations": 0,
+        "backendCpuCores": null,
+        "backendMemoryMaxBytes": null,
+        "loadgenCpuCores": 9.407207589620757
+      },
+      {
+        "name": "warm_calc_3",
+        "endpoint": "calculate",
+        "model": "closed",
+        "concurrency": 32,
+        "rate": null,
+        "durationSeconds": 10,
+        "requests": 1469217,
+        "rps": 146921.7,
+        "latencyMs": {
+          "avg": 0.18644539483003333,
+          "min": 0.02734,
+          "p50": 0.168661,
+          "p90": 0.307378,
+          "p95": 0.3774097999999996,
+          "p99": 0.57306,
+          "max": 41.057995
+        },
+        "badResponses": 0,
+        "failedRate": 0,
+        "droppedIterations": 0,
+        "backendCpuCores": null,
+        "backendMemoryMaxBytes": null,
+        "loadgenCpuCores": 9.079666198502997
+      },
+      {
+        "name": "warm_calc_4",
+        "endpoint": "calculate",
+        "model": "closed",
+        "concurrency": 32,
+        "rate": null,
+        "durationSeconds": 10,
+        "requests": 1494503,
+        "rps": 149450.3,
+        "latencyMs": {
+          "avg": 0.1836521645690943,
+          "min": 0.02716,
+          "p50": 0.166707,
+          "p90": 0.303712,
+          "p95": 0.372088,
+          "p99": 0.5533637799999997,
+          "max": 55.55649
+        },
+        "badResponses": 0,
+        "failedRate": 0,
+        "droppedIterations": 0,
+        "backendCpuCores": null,
+        "backendMemoryMaxBytes": null,
+        "loadgenCpuCores": 9.354776610932372
+      },
+      {
+        "name": "warm_calc_5",
+        "endpoint": "calculate",
+        "model": "closed",
+        "concurrency": 32,
+        "rate": null,
+        "durationSeconds": 10,
+        "requests": 1519064,
+        "rps": 151906.4,
+        "latencyMs": {
+          "avg": 0.18072733292804305,
+          "min": 0.026969,
+          "p50": 0.162369,
+          "p90": 0.311045,
+          "p95": 0.3777257999999989,
+          "p99": 0.5520746999999988,
+          "max": 15.17242
+        },
+        "badResponses": 0,
+        "failedRate": 0,
+        "droppedIterations": 0,
+        "backendCpuCores": null,
+        "backendMemoryMaxBytes": null,
+        "loadgenCpuCores": 9.394217940019958
+      },
+      {
+        "name": "warm_calc_6",
+        "endpoint": "calculate",
+        "model": "closed",
+        "concurrency": 32,
+        "rate": null,
+        "durationSeconds": 10,
+        "requests": 1476064,
+        "rps": 147606.4,
+        "latencyMs": {
+          "avg": 0.18545192208061442,
+          "min": 0.027121,
+          "p50": 0.165766,
+          "p90": 0.313239,
+          "p95": 0.38067164999999875,
+          "p99": 0.560507,
+          "max": 64.850873
+        },
+        "badResponses": 0,
+        "failedRate": 0,
+        "droppedIterations": 0,
+        "backendCpuCores": null,
+        "backendMemoryMaxBytes": null,
+        "loadgenCpuCores": 9.415753649501001
+      },
+      {
+        "name": "programs_c32",
+        "endpoint": "programs",
+        "model": "closed",
+        "concurrency": 32,
+        "rate": null,
+        "durationSeconds": 15,
+        "requests": 2342836,
+        "rps": 156189.06666666668,
+        "latencyMs": {
+          "avg": 0.17648067349870825,
+          "min": 0.026178,
+          "p50": 0.16194,
+          "p90": 0.277794,
+          "p95": 0.339067,
+          "p99": 0.503311,
+          "max": 10.353461
+        },
+        "badResponses": 0,
+        "failedRate": 0,
+        "droppedIterations": 0,
+        "backendCpuCores": null,
+        "backendMemoryMaxBytes": null,
+        "loadgenCpuCores": 9.12008279798011
+      },
+      {
+        "name": "calculate_c32",
+        "endpoint": "calculate",
+        "model": "closed",
+        "concurrency": 32,
+        "rate": null,
+        "durationSeconds": 20,
+        "requests": 3022275,
+        "rps": 151113.75,
+        "latencyMs": {
+          "avg": 0.18158833136791488,
+          "min": 0.0273,
+          "p50": 0.165496,
+          "p90": 0.303642,
+          "p95": 0.368912,
+          "p99": 0.538446,
+          "max": 30.308964
+        },
+        "badResponses": 0,
+        "failedRate": 0,
+        "droppedIterations": 0,
+        "backendCpuCores": null,
+        "backendMemoryMaxBytes": null,
+        "loadgenCpuCores": 9.465438714999012
+      }
+    ]
+  }
+}

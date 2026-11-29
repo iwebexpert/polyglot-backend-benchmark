@@ -1,0 +1,48 @@
+# The Rust backend runs only in Docker: no Rust toolchain on the host.
+# Source code stays in this directory on the host (bind mount); the Cargo registry and
+# the build output live in Docker volumes.
+#
+#   docker compose up dev                       API on http://localhost:8084 (cargo run)
+#   docker compose run --rm tools cargo test    tests (own build output, can run next to `dev`)
+#   docker compose --profile prod up --build prod   production image on the same port
+
+name: mortgage-lab-rust
+
+x-cargo: &cargo
+  build: { context: ., target: dev }
+  image: mortgage-lab/rust-dev:local
+  working_dir: /src
+  environment:
+    CARGO_TERM_COLOR: never
+
+services:
+  dev:
+    <<: *cargo
+    command: cargo run --quiet
+    environment:
+      ADDR: 0.0.0.0:8080
+    ports:
+      - "8084:8080"
+    volumes:
+      - .:/src
+      - cargo-registry:/usr/local/cargo/registry
+      - target-dev:/src/target
+
+  tools:
+    <<: *cargo
+    profiles: [tools]
+    volumes:
+      - .:/src
+      - cargo-registry:/usr/local/cargo/registry
+      - target-tools:/src/target
+
+  prod:
+    profiles: [prod]
+    build: { context: ., target: prod }
+    ports:
+      - "8084:8080"
+
+volumes:
+  cargo-registry:
+  target-dev:
+  target-tools:

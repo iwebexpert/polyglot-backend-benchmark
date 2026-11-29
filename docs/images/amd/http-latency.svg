@@ -1,0 +1,107 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="696" viewBox="0 0 900 696" role="img" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif">
+<title>Latency at a fixed request rate</title>
+<desc>Open model, POST /api/calculate, median of the passes. Lower is better.</desc>
+<rect width="900" height="696" fill="#fcfcfb"/>
+<text x="24" y="32" font-size="17" font-weight="600" fill="#0b0b0b">Latency at a fixed request rate</text>
+<text x="24" y="54" font-size="13" fill="#52514e">Open model, POST /api/calculate, median of the passes. Lower is better.</text>
+<rect x="24" y="61" width="10" height="10" rx="2" fill="#2a78d6"/>
+<text x="39" y="70" font-size="12" fill="#52514e">Go</text>
+<rect x="70.44" y="61" width="10" height="10" rx="2" fill="#eb6834"/>
+<text x="85.44" y="70" font-size="12" fill="#52514e">NestJS</text>
+<rect x="143.76" y="61" width="10" height="10" rx="2" fill="#1baf7a"/>
+<text x="158.76" y="70" font-size="12" fill="#52514e">.NET</text>
+<rect x="203.64" y="61" width="10" height="10" rx="2" fill="#eda100"/>
+<text x="218.64" y="70" font-size="12" fill="#52514e">Kotlin</text>
+<rect x="276.96" y="61" width="10" height="10" rx="2" fill="#e87ba4"/>
+<text x="291.96" y="70" font-size="12" fill="#52514e">Rust</text>
+<rect x="336.84" y="61" width="10" height="10" rx="2" fill="#008300"/>
+<text x="351.84" y="70" font-size="12" fill="#52514e">Java</text>
+<rect x="396.71999999999997" y="61" width="10" height="10" rx="2" fill="#6250d6"/>
+<text x="411.71999999999997" y="70" font-size="12" fill="#52514e">PHP</text>
+<rect x="449.88" y="61" width="10" height="10" rx="2" fill="#e34948"/>
+<text x="464.88" y="70" font-size="12" fill="#52514e">Python</text>
+<line x1="190.0" y1="86" x2="190.0" y2="654" stroke="#e4e3df" stroke-width="1"/>
+<text x="190.0" y="670" font-size="11" fill="#6f6e69" text-anchor="middle">0 ms</text>
+<line x1="314.0" y1="86" x2="314.0" y2="654" stroke="#e4e3df" stroke-width="1"/>
+<text x="314.0" y="670" font-size="11" fill="#6f6e69" text-anchor="middle">0.5 ms</text>
+<line x1="438.0" y1="86" x2="438.0" y2="654" stroke="#e4e3df" stroke-width="1"/>
+<text x="438.0" y="670" font-size="11" fill="#6f6e69" text-anchor="middle">1 ms</text>
+<line x1="562.0" y1="86" x2="562.0" y2="654" stroke="#e4e3df" stroke-width="1"/>
+<text x="562.0" y="670" font-size="11" fill="#6f6e69" text-anchor="middle">1.5 ms</text>
+<line x1="686.0" y1="86" x2="686.0" y2="654" stroke="#e4e3df" stroke-width="1"/>
+<text x="686.0" y="670" font-size="11" fill="#6f6e69" text-anchor="middle">2 ms</text>
+<line x1="810.0" y1="86" x2="810.0" y2="654" stroke="#e4e3df" stroke-width="1"/>
+<text x="810.0" y="670" font-size="11" fill="#6f6e69" text-anchor="middle">2.5 ms</text>
+<text x="178" y="153" font-size="12.5" fill="#0b0b0b" text-anchor="end">p50</text>
+<text x="178" y="168" font-size="11" fill="#6f6e69" text-anchor="end">2,000 req/s, 2 vCPUs</text>
+<path d="M190,92 H228.129 Q232.129,92 232.129,96 V102 Q232.129,106 228.129,106 H190 Z" fill="#2a78d6"><title>p50 · Go: 0.17 ms</title></path>
+<text x="238.1" y="103" font-size="11" fill="#0b0b0b">0.17 ms</text>
+<path d="M190,108 H249.794528 Q253.794528,108 253.794528,112 V118 Q253.794528,122 249.794528,122 H190 Z" fill="#eb6834"><title>p50 · NestJS: 0.26 ms</title></path>
+<text x="259.8" y="119" font-size="11" fill="#0b0b0b">0.26 ms</text>
+<path d="M190,124 H226.4116 Q230.4116,124 230.4116,128 V134 Q230.4116,138 226.4116,138 H190 Z" fill="#1baf7a"><title>p50 · .NET: 0.16 ms</title></path>
+<text x="236.4" y="135" font-size="11" fill="#0b0b0b">0.16 ms</text>
+<path d="M190,140 H232.109152 Q236.109152,140 236.109152,144 V150 Q236.109152,154 232.109152,154 H190 Z" fill="#eda100"><title>p50 · Kotlin: 0.19 ms</title></path>
+<text x="242.1" y="151" font-size="11" fill="#0b0b0b">0.19 ms</text>
+<path d="M190,156 H211.90918 Q215.90918,156 215.90918,160 V166 Q215.90918,170 211.90918,170 H190 Z" fill="#e87ba4"><title>p50 · Rust: 0.10 ms</title></path>
+<text x="221.9" y="167" font-size="11" fill="#0b0b0b">0.10 ms</text>
+<path d="M190,172 H233.512832 Q237.512832,172 237.512832,176 V182 Q237.512832,186 233.512832,186 H190 Z" fill="#008300"><title>p50 · Java: 0.19 ms</title></path>
+<text x="243.5" y="183" font-size="11" fill="#0b0b0b">0.19 ms</text>
+<path d="M190,188 H357.090364 Q361.090364,188 361.090364,192 V198 Q361.090364,202 357.090364,202 H190 Z" fill="#6250d6"><title>p50 · PHP: 0.69 ms</title></path>
+<text x="367.1" y="199" font-size="11" fill="#0b0b0b">0.69 ms</text>
+<path d="M190,204 H291.44712 Q295.44712,204 295.44712,208 V214 Q295.44712,218 291.44712,218 H190 Z" fill="#e34948"><title>p50 · Python: 0.43 ms</title></path>
+<text x="301.4" y="215" font-size="11" fill="#0b0b0b">0.43 ms</text>
+<text x="178" y="297" font-size="12.5" fill="#0b0b0b" text-anchor="end">p99</text>
+<text x="178" y="312" font-size="11" fill="#6f6e69" text-anchor="end">2,000 req/s, 2 vCPUs</text>
+<path d="M190,236 H272.18595200000004 Q276.18595200000004,236 276.18595200000004,240 V246 Q276.18595200000004,250 272.18595200000004,250 H190 Z" fill="#2a78d6"><title>p99 · Go: 0.35 ms</title></path>
+<text x="282.2" y="247" font-size="11" fill="#0b0b0b">0.35 ms</text>
+<path d="M190,252 H320.50141864 Q324.50141864,252 324.50141864,256 V262 Q324.50141864,266 320.50141864,266 H190 Z" fill="#eb6834"><title>p99 · NestJS: 0.54 ms</title></path>
+<text x="330.5" y="263" font-size="11" fill="#0b0b0b">0.54 ms</text>
+<path d="M190,268 H266.2798320000001 Q270.2798320000001,268 270.2798320000001,272 V278 Q270.2798320000001,282 266.2798320000001,282 H190 Z" fill="#1baf7a"><title>p99 · .NET: 0.32 ms</title></path>
+<text x="276.3" y="279" font-size="11" fill="#0b0b0b">0.32 ms</text>
+<path d="M190,284 H279.9970344 Q283.9970344,284 283.9970344,288 V294 Q283.9970344,298 279.9970344,298 H190 Z" fill="#eda100"><title>p99 · Kotlin: 0.38 ms</title></path>
+<text x="290.0" y="295" font-size="11" fill="#0b0b0b">0.38 ms</text>
+<path d="M190,300 H229.54245616 Q233.54245616,300 233.54245616,304 V310 Q233.54245616,314 229.54245616,314 H190 Z" fill="#e87ba4"><title>p99 · Rust: 0.18 ms</title></path>
+<text x="239.5" y="311" font-size="11" fill="#0b0b0b">0.18 ms</text>
+<path d="M190,316 H283.92058784 Q287.92058784,316 287.92058784,320 V326 Q287.92058784,330 283.92058784,330 H190 Z" fill="#008300"><title>p99 · Java: 0.39 ms</title></path>
+<text x="293.9" y="327" font-size="11" fill="#0b0b0b">0.39 ms</text>
+<path d="M190,332 H722.2164736000002 Q726.2164736000002,332 726.2164736000002,336 V342 Q726.2164736000002,346 722.2164736000002,346 H190 Z" fill="#6250d6"><title>p99 · PHP: 2.16 ms</title></path>
+<text x="732.2" y="343" font-size="11" fill="#0b0b0b">2.16 ms</text>
+<path d="M190,348 H406.8039976 Q410.8039976,348 410.8039976,352 V358 Q410.8039976,362 406.8039976,362 H190 Z" fill="#e34948"><title>p99 · Python: 0.89 ms</title></path>
+<text x="416.8" y="359" font-size="11" fill="#0b0b0b">0.89 ms</text>
+<text x="178" y="441" font-size="12.5" fill="#0b0b0b" text-anchor="end">p50</text>
+<text x="178" y="456" font-size="11" fill="#6f6e69" text-anchor="end">1,000 req/s, 1 vCPU</text>
+<path d="M190,380 H227.716328 Q231.716328,380 231.716328,384 V390 Q231.716328,394 227.716328,394 H190 Z" fill="#2a78d6"><title>p50 · Go: 0.17 ms</title></path>
+<text x="237.7" y="391" font-size="11" fill="#0b0b0b">0.17 ms</text>
+<path d="M190,396 H242.784188 Q246.784188,396 246.784188,400 V406 Q246.784188,410 242.784188,410 H190 Z" fill="#eb6834"><title>p50 · NestJS: 0.23 ms</title></path>
+<text x="252.8" y="407" font-size="11" fill="#0b0b0b">0.23 ms</text>
+<path d="M190,412 H223.206696 Q227.206696,412 227.206696,416 V422 Q227.206696,426 223.206696,426 H190 Z" fill="#1baf7a"><title>p50 · .NET: 0.15 ms</title></path>
+<text x="233.2" y="423" font-size="11" fill="#0b0b0b">0.15 ms</text>
+<path d="M190,428 H234.02954 Q238.02954,428 238.02954,432 V438 Q238.02954,442 234.02954,442 H190 Z" fill="#eda100"><title>p50 · Kotlin: 0.19 ms</title></path>
+<text x="244.0" y="439" font-size="11" fill="#0b0b0b">0.19 ms</text>
+<path d="M190,444 H211.54896 Q215.54896,444 215.54896,448 V454 Q215.54896,458 211.54896,458 H190 Z" fill="#e87ba4"><title>p50 · Rust: 0.10 ms</title></path>
+<text x="221.5" y="455" font-size="11" fill="#0b0b0b">0.10 ms</text>
+<path d="M190,460 H235.855688 Q239.855688,460 239.855688,464 V470 Q239.855688,474 235.855688,474 H190 Z" fill="#008300"><title>p50 · Java: 0.20 ms</title></path>
+<text x="245.9" y="471" font-size="11" fill="#0b0b0b">0.20 ms</text>
+<path d="M190,476 H359.698208 Q363.698208,476 363.698208,480 V486 Q363.698208,490 359.698208,490 H190 Z" fill="#6250d6"><title>p50 · PHP: 0.70 ms</title></path>
+<text x="369.7" y="487" font-size="11" fill="#0b0b0b">0.70 ms</text>
+<path d="M190,492 H261.645952 Q265.645952,492 265.645952,496 V502 Q265.645952,506 261.645952,506 H190 Z" fill="#e34948"><title>p50 · Python: 0.31 ms</title></path>
+<text x="271.6" y="503" font-size="11" fill="#0b0b0b">0.31 ms</text>
+<text x="178" y="585" font-size="12.5" fill="#0b0b0b" text-anchor="end">p99</text>
+<text x="178" y="600" font-size="11" fill="#6f6e69" text-anchor="end">1,000 req/s, 1 vCPU</text>
+<path d="M190,524 H262.79892631999996 Q266.79892631999996,524 266.79892631999996,528 V534 Q266.79892631999996,538 262.79892631999996,538 H190 Z" fill="#2a78d6"><title>p99 · Go: 0.31 ms</title></path>
+<text x="272.8" y="535" font-size="11" fill="#0b0b0b">0.31 ms</text>
+<path d="M190,540 H299.69176095999967 Q303.69176095999967,540 303.69176095999967,544 V550 Q303.69176095999967,554 299.69176095999967,554 H190 Z" fill="#eb6834"><title>p99 · NestJS: 0.46 ms</title></path>
+<text x="309.7" y="551" font-size="11" fill="#0b0b0b">0.46 ms</text>
+<path d="M190,556 H248.09972328 Q252.09972328,556 252.09972328,560 V566 Q252.09972328,570 248.09972328,570 H190 Z" fill="#1baf7a"><title>p99 · .NET: 0.25 ms</title></path>
+<text x="258.1" y="567" font-size="11" fill="#0b0b0b">0.25 ms</text>
+<path d="M190,572 H416.74183872000015 Q420.74183872000015,572 420.74183872000015,576 V582 Q420.74183872000015,586 416.74183872000015,586 H190 Z" fill="#eda100"><title>p99 · Kotlin: 0.93 ms</title></path>
+<text x="426.7" y="583" font-size="11" fill="#0b0b0b">0.93 ms</text>
+<path d="M190,588 H231.82382799999993 Q235.82382799999993,588 235.82382799999993,592 V598 Q235.82382799999993,602 231.82382799999993,602 H190 Z" fill="#e87ba4"><title>p99 · Rust: 0.18 ms</title></path>
+<text x="241.8" y="599" font-size="11" fill="#0b0b0b">0.18 ms</text>
+<path d="M190,604 H403.91782815999943 Q407.91782815999943,604 407.91782815999943,608 V614 Q407.91782815999943,618 403.91782815999943,618 H190 Z" fill="#008300"><title>p99 · Java: 0.88 ms</title></path>
+<text x="413.9" y="615" font-size="11" fill="#0b0b0b">0.88 ms</text>
+<path d="M190,620 H738.2445201599994 Q742.2445201599994,620 742.2445201599994,624 V630 Q742.2445201599994,634 738.2445201599994,634 H190 Z" fill="#6250d6"><title>p99 · PHP: 2.23 ms</title></path>
+<text x="748.2" y="631" font-size="11" fill="#0b0b0b">2.23 ms</text>
+<path d="M190,636 H340.05253831999994 Q344.05253831999994,636 344.05253831999994,640 V646 Q344.05253831999994,650 340.05253831999994,650 H190 Z" fill="#e34948"><title>p99 · Python: 0.62 ms</title></path>
+<text x="350.1" y="647" font-size="11" fill="#0b0b0b">0.62 ms</text>
+</svg>

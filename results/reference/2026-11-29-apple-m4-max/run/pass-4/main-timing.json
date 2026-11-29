@@ -1,0 +1,14 @@
+{
+  "mode": "extended",
+  "suites": {
+    "http": {
+      "seconds": 2743.26,
+      "waitingForQuietSeconds": 9.73
+    },
+    "compute": {
+      "seconds": 112.523,
+      "waitingForQuietSeconds": 4.646
+    }
+  },
+  "measurementSeconds": 2841.407
+}

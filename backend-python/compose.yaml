@@ -1,0 +1,52 @@
+# The Python backend runs only in Docker: no Python, uv or packages on the host.
+# Source code stays in this directory on the host (bind mount); the virtual environments, the uv cache and
+# the tool caches live in Docker volumes.
+#
+#   docker compose up dev                           API on http://localhost:8087 (fastapi dev, auto-reload)
+#   docker compose run --rm tools                   Ruff (format and lint), mypy --strict, pytest
+#   docker compose run --rm tools python -m mortgage_lab openapi openapi.json    export the spec
+#   docker compose run --rm --entrypoint uv tools lock                           update uv.lock
+#   docker compose --profile prod up --build prod   production image on the same port
+
+name: mortgage-lab-python
+
+x-python: &python
+  build: { context: ., target: dev }
+  image: mortgage-lab/python-dev:local
+  working_dir: /src
+
+services:
+  dev:
+    <<: *python
+    command: uv run --locked fastapi dev --host 0.0.0.0 --port 8080
+    ports:
+      - "8087:8080"
+    volumes:
+      - .:/src
+      - uv-cache:/cache/uv
+      - venv-dev:/venv
+
+  tools:
+    <<: *python
+    profiles: [tools]
+    entrypoint: [uv, run, --locked] # every command runs in the locked environment, synced first
+    command: [sh, -c, "ruff format --check && ruff check && mypy && pytest"]
+    volumes:
+      - .:/src
+      - uv-cache:/cache/uv
+      - venv-tools:/venv
+      - tools-cache:/cache
+
+  prod:
+    profiles: [prod]
+    build: { context: ., target: prod }
+    image: mortgage-lab/python:local
+    init: true
+    ports:
+      - "8087:8080"
+
+volumes:
+  uv-cache:
+  venv-dev:
+  venv-tools:
+  tools-cache:

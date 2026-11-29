@@ -1,0 +1,14 @@
+framework:
+    serializer:
+        default_context:
+            skip_null_values: true # an unavailable offer has no "payment", an error without details no "errors"
+    # Errors the API answers on purpose (400, 404, 405, 422) are not worth a log line.
+    exceptions:
+        App\Api\Problem: { log_level: debug }
+        App\Domain\InvalidInput: { log_level: debug }
+        Symfony\Component\HttpKernel\Exception\NotFoundHttpException: { log_level: debug }
+        Symfony\Component\HttpKernel\Exception\MethodNotAllowedHttpException: { log_level: debug }
+
+when@test:
+    framework:
+        test: true

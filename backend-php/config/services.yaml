@@ -1,0 +1,21 @@
+parameters:
+    # Symfony's production checklist (https://symfony.com/doc/current/performance.html):
+    # compile the container into a single file, which helps OPcache preloading.
+    .container.dumper.inline_factories: true
+
+services:
+    _defaults:
+        autowire: true
+        autoconfigure: true
+
+    App\:
+        resource: ../src/
+        exclude:
+            - ../src/Domain/
+            - ../src/Api/Contract/
+            - ../src/Api/Problem.php
+            - ../src/Kernel.php
+
+    App\Store\ProgramStore:
+        arguments:
+            $lockFile: '%kernel.share_dir%/programs.lock'

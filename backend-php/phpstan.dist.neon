@@ -1,0 +1,10 @@
+parameters:
+    level: max
+    paths:
+        - bench
+        - config/bundles.php
+        - config/preload.php
+        - public
+        - src
+        - tests
+    tmpDir: var/phpstan

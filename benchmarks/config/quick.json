@@ -1,0 +1,65 @@
+{
+  "description": "Default mode, a fast check: about 65 s of measurements (about 8 s per backend). Shows the large differences; JIT runtimes (JVM, .NET, V8) are measured before they reach full speed, so compare performance in full mode.",
+  "backends": [
+    "go",
+    "nest",
+    "dotnet",
+    "kotlin",
+    "rust",
+    "java",
+    "php",
+    "python"
+  ],
+  "memory": "1g",
+  "quiet": {
+    "maxCores": 0.5,
+    "maxWaitSeconds": 60
+  },
+  "http": {
+    "sessions": [
+      {
+        "cpus": 2,
+        "phases": [
+          {
+            "name": "warmup",
+            "model": "closed",
+            "vus": 32,
+            "duration": 1.5,
+            "set": "mixed"
+          },
+          {
+            "name": "programs_c32",
+            "model": "closed",
+            "vus": 32,
+            "duration": 1.5,
+            "set": "programs"
+          },
+          {
+            "name": "calculate_c32",
+            "model": "closed",
+            "vus": 32,
+            "duration": 1.5,
+            "set": "calculate"
+          }
+        ]
+      }
+    ],
+    "gap": 0.2,
+    "coldStarts": 1,
+    "baseline": false,
+    "bodies": 16,
+    "seed": 11
+  },
+  "compute": {
+    "runs": 1,
+    "warmupSeconds": 0.15,
+    "samples": 3,
+    "minSampleMs": 20,
+    "annuities": 200,
+    "applications": 200,
+    "seed": 7
+  },
+  "build": {
+    "repetitions": 1
+  }
+}

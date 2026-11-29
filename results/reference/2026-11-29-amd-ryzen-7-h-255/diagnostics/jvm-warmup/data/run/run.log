@@ -1,0 +1,4 @@
+[2026-11-29 18:32:34 UTC] timers stopped: apt-daily.timer apt-daily-upgrade.timer fwupd-refresh.timer man-db.timer motd-news.timer update-notifier-download.timer update-notifier-motd.timer dpkg-db-backup.timer logrotate.timer fstrim.timer e2scrub_all.timer sysstat-summary.timer; fallback restore: active
+[2026-11-29 18:32:34 UTC] start: results/reference/2026-11-29-amd-ryzen-7-h-255/diagnostics/jvm-warmup/jvm-warmup.mjs --out results/local/jvm-warmup-2026-11-29
+[2026-11-29 20:42:28 UTC] diagnostic exit 0
+[2026-11-29 20:42:28 UTC] timers started again: apt-daily.timer=active apt-daily-upgrade.timer=active fwupd-refresh.timer=active man-db.timer=active motd-news.timer=active update-notifier-download.timer=active update-notifier-motd.timer=active dpkg-db-backup.timer=active logrotate.timer=active fstrim.timer=active e2scrub_all.timer=active sysstat-summary.timer=active 

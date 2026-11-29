@@ -1,0 +1,12 @@
+<!-- In-process benchmark of the domain calculations (benchmarks/README.md). -->
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\..\src\MortgageLab.Domain\MortgageLab.Domain.csproj" />
+  </ItemGroup>
+
+</Project>

@@ -1,0 +1,47 @@
+{
+  "requests": 20000,
+  "seed": 7,
+  "reference": "go",
+  "casesByReferenceAnswer": {
+    "success": 12135,
+    "structural error": 3759,
+    "error 422": 4828,
+    "error 404": 78
+  },
+  "backends": {
+    "nest": {
+      "identical": 20800,
+      "different": 0
+    },
+    "dotnet": {
+      "identical": 20800,
+      "different": 0
+    },
+    "kotlin": {
+      "identical": 20800,
+      "different": 0
+    },
+    "rust": {
+      "identical": 20800,
+      "different": 0
+    },
+    "java": {
+      "identical": 20800,
+      "different": 0
+    },
+    "php": {
+      "identical": 20800,
+      "different": 0
+    },
+    "python": {
+      "identical": 20800,
+      "different": 0
+    }
+  },
+  "oracle": {
+    "offersChecked": 34539,
+    "mismatches": 0,
+    "exactArithmeticDiffers": 0,
+    "exactExamples": []
+  }
+}

@@ -1,0 +1,283 @@
+ Volume mortgage-lab-php_vendor-tools Creating 
+ Volume mortgage-lab-php_composer-cache Creating 
+ Volume mortgage-lab-php_var-tools Creating 
+ Network mortgage-lab-php_default Creating 
+ Volume mortgage-lab-php_vendor-tools Created 
+ Volume mortgage-lab-php_composer-cache Created 
+ Volume mortgage-lab-php_var-tools Created 
+ Network mortgage-lab-php_default Created 
+ Image mortgage-lab/php-dev:local Pulling 
+ Image mortgage-lab/php-dev:local pull access denied for mortgage-lab/php-dev, repository does not exist or may require 'docker login' 
+ Image mortgage-lab/php-dev:local Building 
+#1 [internal] load local bake definitions
+#1 reading from stdin 581B done
+#1 DONE 0.0s
+
+#2 [internal] load build definition from Dockerfile
+#2 transferring dockerfile: 5.98kB done
+#2 DONE 0.0s
+
+#3 [internal] load metadata for docker.io/dunglas/frankenphp:1.13.5-php8.5.12-trixie@sha256:667c5fffd348d9c3c260803d75956f1d9aace7e4b7331d8893de6f101d7e0e57
+#3 DONE 0.0s
+
+#4 [internal] load metadata for docker.io/library/composer:2.11.2
+#4 DONE 0.5s
+
+#5 [internal] load .dockerignore
+#5 transferring context: 187B done
+#5 DONE 0.0s
+
+#6 [internal] load build context
+#6 transferring context: 157B done
+#6 DONE 0.0s
+
+#7 [composer_upstream 1/1] FROM docker.io/library/composer:2.11.2@sha256:cd3a90dc5624c59a2f9ddf80dad08569f06416db31de519024f249d63bca554b
+#7 resolve docker.io/library/composer:2.11.2@sha256:cd3a90dc5624c59a2f9ddf80dad08569f06416db31de519024f249d63bca554b 0.0s done
+#7 DONE 0.0s
+
+#8 [frankenphp_upstream 1/1] FROM docker.io/dunglas/frankenphp:1.13.5-php8.5.12-trixie@sha256:667c5fffd348d9c3c260803d75956f1d9aace7e4b7331d8893de6f101d7e0e57
+#8 resolve docker.io/dunglas/frankenphp:1.13.5-php8.5.12-trixie@sha256:667c5fffd348d9c3c260803d75956f1d9aace7e4b7331d8893de6f101d7e0e57 0.0s done
+#8 DONE 0.0s
+
+#9 [frankenphp_base 1/5] WORKDIR /app
+#9 CACHED
+
+#10 [frankenphp_base 2/5] RUN <<-EOF (apt-get update...)
+#10 CACHED
+
+#11 [frankenphp_base 3/5] COPY --from=composer_upstream --link /usr/bin/composer /usr/bin/composer
+#11 CACHED
+
+#12 [frankenphp_base 5/5] COPY --link frankenphp/Caddyfile /etc/frankenphp/Caddyfile
+#12 CACHED
+
+#13 [frankenphp_base 4/5] COPY --link frankenphp/conf.d/10-app.ini /usr/local/etc/php/app.conf.d/
+#13 CACHED
+
+#14 [dev 1/1] RUN <<-EOF (mv "/usr/local/etc/php/php.ini-development" "/usr/local/etc/php/php.ini"...)
+#14 0.136 + mv /usr/local/etc/php/php.ini-development /usr/local/etc/php/php.ini
+#14 0.139 + install-php-extensions pcntl
+#14 0.142 install-php-extensions v.2.13.2
+#14 0.142 #StandWithUkraine
+#14 1.680 Get:1 http://deb.debian.org/debian trixie InRelease [140 kB]
+#14 1.831 Get:2 http://deb.debian.org/debian trixie-updates InRelease [47.3 kB]
+#14 1.885 Get:3 http://deb.debian.org/debian-security trixie-security InRelease [43.4 kB]
+#14 1.938 Get:4 http://deb.debian.org/debian trixie/main amd64 Packages [9679 kB]
+#14 2.309 Get:5 http://deb.debian.org/debian trixie-updates/main amd64 Packages [1108 B]
+#14 2.355 Get:6 http://deb.debian.org/debian-security trixie-security/main amd64 Packages [311 kB]
+#14 2.767 Fetched 10.2 MB in 1s (8666 kB/s)
+#14 2.767 Reading package lists...
+#14 3.146 ### INSTALLING BUNDLED MODULE pcntl ###
+#14 3.187 Configuring for:
+#14 3.187 PHP Version:             8.5
+#14 3.187 PHP Api Version:         20250925
+#14 3.187 Zend Module Api No:      20250925
+#14 3.187 Zend Extension Api No:   420250925
+#14 3.643 checking for grep that handles long lines and -e... /usr/bin/grep
+#14 3.645 checking for egrep... /usr/bin/grep -E
+#14 3.646 checking for a sed that does not truncate output... /usr/bin/sed
+#14 3.673 checking build system type... x86_64-pc-linux-gnu
+#14 3.677 checking host system type... x86_64-pc-linux-gnu
+#14 3.677 checking target system type... x86_64-pc-linux-gnu
+#14 3.700 shtool:echo:Warning: unable to determine terminal sequence for bold mode
+#14 3.733 shtool:echo:Warning: unable to determine terminal sequence for bold mode
+#14 3.743 checking for gawk... no
+#14 3.743 checking for nawk... nawk
+#14 3.743 checking if nawk is broken... no
+#14 3.745 checking for pkg-config... /usr/bin/pkg-config
+#14 3.746 checking pkg-config is at least version 0.9.0... yes
+#14 3.747 checking for cc... cc
+#14 3.770 checking whether the C compiler works... yes
+#14 3.800 checking for C compiler default output file name... a.out
+#14 3.801 checking for suffix of executables... 
+#14 3.829 checking whether we are cross compiling... no
+#14 3.862 checking for suffix of object files... o
+#14 3.878 checking whether the compiler supports GNU C... yes
+#14 3.894 checking whether cc accepts -g... yes
+#14 3.909 checking for cc option to enable C11 features... none needed
+#14 3.942 checking how to run the C preprocessor... cc -E
+#14 3.984 checking for egrep -e... (cached) /usr/bin/grep -E
+#14 3.985 checking for icc... no
+#14 3.993 checking for suncc... no
+#14 4.001 checking for system library directory... lib
+#14 4.001 checking if compiler supports -Wl,-rpath,... yes
+#14 4.045 checking for PHP prefix... /usr/local
+#14 4.045 checking for PHP includes... -I/usr/local/include/php -I/usr/local/include/php/main -I/usr/local/include/php/TSRM -I/usr/local/include/php/Zend -I/usr/local/include/php/ext -I/usr/local/include/php/ext/date/lib
+#14 4.045 checking for PHP extension directory... /usr/local/lib/php/extensions/no-debug-zts-20250925
+#14 4.045 checking for PHP installed headers prefix... /usr/local/include/php
+#14 4.045 checking if debugging is enabled... no
+#14 4.058 checking if PHP is built with thread safety (ZTS)... yes
+#14 4.071 
+#14 4.071 Configuring extension
+#14 4.071 checking whether to enable pcntl support... yes, shared
+#14 4.073 checking for fork... yes
+#14 4.109 checking for sigaction... yes
+#14 4.142 checking for waitpid... yes
+#14 4.174 checking for forkx... no
+#14 4.210 checking for getcpuid... no
+#14 4.244 checking for getpriority... yes
+#14 4.274 checking for pset_bind... no
+#14 4.309 checking for pthread_set_qos_class_self_np... no
+#14 4.349 checking for rfork... no
+#14 4.385 checking for sched_setaffinity... yes
+#14 4.415 checking for setpriority... yes
+#14 4.447 checking for sigwaitinfo... yes
+#14 4.478 checking for sigtimedwait... yes
+#14 4.510 checking for unshare... yes
+#14 4.541 checking for wait3... yes
+#14 4.572 checking for wait4... yes
+#14 4.604 checking for waitid... yes
+#14 4.634 checking for wait6... no
+#14 4.669 checking for syscall... yes
+#14 4.700 checking for cc options needed to detect all undeclared functions... none needed
+#14 4.729 checking for WIFCONTINUED... no
+#14 4.766 checking whether WIFCONTINUED is declared... yes
+#14 4.788 checking whether WCONTINUED is declared... yes
+#14 4.811 checking whether WEXITED is declared... yes
+#14 4.833 checking whether WSTOPPED is declared... yes
+#14 4.855 checking whether WNOWAIT is declared... yes
+#14 4.878 checking whether P_ALL is declared... yes
+#14 4.901 checking whether P_PIDFD is declared... yes
+#14 4.923 checking whether P_UID is declared... no
+#14 4.945 checking whether P_JAILID is declared... no
+#14 4.965 checking whether SYS_waitid is declared... yes
+#14 4.985 checking whether SYS_pidfd_open is declared... yes
+#14 5.004 checking if sched_getcpu is supported... no
+#14 5.016 checking for siginfo_t... yes
+#14 5.057 
+#14 5.057 Configuring libtool
+#14 5.057 checking for a sed that does not truncate output... /usr/bin/sed
+#14 5.059 checking for ld used by cc... /usr/bin/ld
+#14 5.063 checking if the linker (/usr/bin/ld) is GNU ld... yes
+#14 5.066 checking for /usr/bin/ld option to reload object files... -r
+#14 5.066 checking for BSD-compatible nm... /usr/bin/nm -B
+#14 5.068 checking whether ln -s works... yes
+#14 5.068 checking how to recognize dependent libraries... pass_all
+#14 5.080 checking for stdio.h... yes
+#14 5.095 checking for stdlib.h... yes
+#14 5.112 checking for string.h... yes
+#14 5.130 checking for inttypes.h... yes
+#14 5.149 checking for stdint.h... yes
+#14 5.172 checking for strings.h... yes
+#14 5.191 checking for sys/stat.h... yes
+#14 5.211 checking for sys/types.h... yes
+#14 5.230 checking for unistd.h... yes
+#14 5.250 checking for dlfcn.h... yes
+#14 5.270 checking the maximum length of command line arguments... 1572864
+#14 5.275 checking command to parse /usr/bin/nm -B output from cc object... ok
+#14 5.328 checking for objdir... .libs
+#14 5.331 checking for ar... ar
+#14 5.332 checking for ranlib... ranlib
+#14 5.332 checking for strip... strip
+#14 5.374 checking if cc supports -fno-rtti -fno-exceptions... no
+#14 5.392 checking for cc option to produce PIC... -fPIC
+#14 5.393 checking if cc PIC flag -fPIC works... yes
+#14 5.409 checking if cc static flag -static works... yes
+#14 5.468 checking if cc supports -c -o file.o... yes
+#14 5.492 checking whether the cc linker (/usr/bin/ld -m elf_x86_64) supports shared libraries... yes
+#14 5.503 checking whether -lc should be explicitly linked in... no
+#14 5.525 checking dynamic linker characteristics... GNU/Linux ld.so
+#14 5.537 checking how to hardcode library paths into programs... immediate
+#14 5.537 checking whether stripping libraries is possible... yes
+#14 5.539 checking if libtool supports shared libraries... yes
+#14 5.539 checking whether to build shared libraries... yes
+#14 5.539 checking whether to build static libraries... no
+#14 5.659 
+#14 5.659 creating libtool
+#14 5.674 appending configuration tag "CXX" to libtool
+#14 5.679 
+#14 5.679 Generating files
+#14 5.695 configure: creating build directories
+#14 5.711 configure: creating Makefile
+#14 5.714 configure: patching config.h.in
+#14 5.716 configure: creating ./config.status
+#14 5.761 config.status: creating config.h
+#14 5.788 /bin/bash /usr/src/php/ext/pcntl/libtool --tag=CC --mode=compile cc -I. -I/usr/src/php/ext/pcntl -I/usr/local/include/php -I/usr/local/include/php/main -I/usr/local/include/php/TSRM -I/usr/local/include/php/Zend -I/usr/local/include/php/ext -I/usr/local/include/php/ext/date/lib  -fstack-protector-strong -fpic -fpie -O2 -D_LARGEFILE_SOURCE -D_FILE_OFFSET_BITS=64 -DHAVE_CONFIG_H  -fstack-protector-strong -fpic -fpie -O2 -D_LARGEFILE_SOURCE -D_FILE_OFFSET_BITS=64 -D_GNU_SOURCE   -DHAVE_STRUCT_SIGINFO_T -DZEND_ENABLE_STATIC_TSRMLS_CACHE=1 -DZEND_COMPILE_DL_EXT=1 -c /usr/src/php/ext/pcntl/pcntl.c -o pcntl.lo  -MMD -MF pcntl.dep -MT pcntl.lo
+#14 5.788 /bin/bash /usr/src/php/ext/pcntl/libtool --tag=CC --mode=compile cc -I. -I/usr/src/php/ext/pcntl -I/usr/local/include/php -I/usr/local/include/php/main -I/usr/local/include/php/TSRM -I/usr/local/include/php/Zend -I/usr/local/include/php/ext -I/usr/local/include/php/ext/date/lib  -fstack-protector-strong -fpic -fpie -O2 -D_LARGEFILE_SOURCE -D_FILE_OFFSET_BITS=64 -DHAVE_CONFIG_H  -fstack-protector-strong -fpic -fpie -O2 -D_LARGEFILE_SOURCE -D_FILE_OFFSET_BITS=64 -D_GNU_SOURCE   -DHAVE_STRUCT_SIGINFO_T -DZEND_ENABLE_STATIC_TSRMLS_CACHE=1 -DZEND_COMPILE_DL_EXT=1 -c /usr/src/php/ext/pcntl/php_signal.c -o php_signal.lo  -MMD -MF php_signal.dep -MT php_signal.lo
+#14 5.863 mkdir .libs
+#14 5.863 mkdir .libs
+#14 5.864 mkdir: cannot create directory '.libs': File exists
+#14 5.865  cc -I. -I/usr/src/php/ext/pcntl -I/usr/local/include/php -I/usr/local/include/php/main -I/usr/local/include/php/TSRM -I/usr/local/include/php/Zend -I/usr/local/include/php/ext -I/usr/local/include/php/ext/date/lib -fstack-protector-strong -fpic -fpie -O2 -D_LARGEFILE_SOURCE -D_FILE_OFFSET_BITS=64 -DHAVE_CONFIG_H -fstack-protector-strong -fpic -fpie -O2 -D_LARGEFILE_SOURCE -D_FILE_OFFSET_BITS=64 -D_GNU_SOURCE -DHAVE_STRUCT_SIGINFO_T -DZEND_ENABLE_STATIC_TSRMLS_CACHE=1 -DZEND_COMPILE_DL_EXT=1 -c /usr/src/php/ext/pcntl/pcntl.c -MMD -MF pcntl.dep -MT pcntl.lo  -fPIC -DPIC -o .libs/pcntl.o
+#14 5.865  cc -I. -I/usr/src/php/ext/pcntl -I/usr/local/include/php -I/usr/local/include/php/main -I/usr/local/include/php/TSRM -I/usr/local/include/php/Zend -I/usr/local/include/php/ext -I/usr/local/include/php/ext/date/lib -fstack-protector-strong -fpic -fpie -O2 -D_LARGEFILE_SOURCE -D_FILE_OFFSET_BITS=64 -DHAVE_CONFIG_H -fstack-protector-strong -fpic -fpie -O2 -D_LARGEFILE_SOURCE -D_FILE_OFFSET_BITS=64 -D_GNU_SOURCE -DHAVE_STRUCT_SIGINFO_T -DZEND_ENABLE_STATIC_TSRMLS_CACHE=1 -DZEND_COMPILE_DL_EXT=1 -c /usr/src/php/ext/pcntl/php_signal.c -MMD -MF php_signal.dep -MT php_signal.lo  -fPIC -DPIC -o .libs/php_signal.o
+#14 6.278 /bin/bash /usr/src/php/ext/pcntl/libtool --tag=CC --mode=link cc -shared -I/usr/local/include/php -I/usr/local/include/php/main -I/usr/local/include/php/TSRM -I/usr/local/include/php/Zend -I/usr/local/include/php/ext -I/usr/local/include/php/ext/date/lib  -fstack-protector-strong -fpic -fpie -O2 -D_LARGEFILE_SOURCE -D_FILE_OFFSET_BITS=64 -DHAVE_CONFIG_H  -fstack-protector-strong -fpic -fpie -O2 -D_LARGEFILE_SOURCE -D_FILE_OFFSET_BITS=64 -D_GNU_SOURCE  -Wl,-O1 -pie  -o pcntl.la -export-dynamic -avoid-version -prefer-pic -module -rpath /usr/src/php/ext/pcntl/modules  pcntl.lo php_signal.lo 
+#14 6.349 cc -shared  .libs/pcntl.o .libs/php_signal.o   -Wl,-O1 -Wl,-soname -Wl,pcntl.so -o .libs/pcntl.so
+#14 6.363 creating pcntl.la
+#14 6.369 (cd .libs && rm -f pcntl.la && ln -s ../pcntl.la pcntl.la)
+#14 6.371 /bin/bash /usr/src/php/ext/pcntl/libtool --tag=CC --mode=install cp ./pcntl.la /usr/src/php/ext/pcntl/modules
+#14 6.393 cp ./.libs/pcntl.so /usr/src/php/ext/pcntl/modules/pcntl.so
+#14 6.396 cp ./.libs/pcntl.lai /usr/src/php/ext/pcntl/modules/pcntl.la
+#14 6.409 PATH="$PATH:/sbin" ldconfig -n /usr/src/php/ext/pcntl/modules
+#14 6.411 ----------------------------------------------------------------------
+#14 6.411 Libraries have been installed in:
+#14 6.411    /usr/src/php/ext/pcntl/modules
+#14 6.411 
+#14 6.411 If you ever happen to want to link against installed libraries
+#14 6.411 in a given directory, LIBDIR, you must either use libtool, and
+#14 6.411 specify the full pathname of the library, or use the `-LLIBDIR'
+#14 6.411 flag during linking and do at least one of the following:
+#14 6.411    - add LIBDIR to the `LD_LIBRARY_PATH' environment variable
+#14 6.411      during execution
+#14 6.411    - add LIBDIR to the `LD_RUN_PATH' environment variable
+#14 6.411      during linking
+#14 6.411    - use the `-Wl,--rpath -Wl,LIBDIR' linker flag
+#14 6.411    - have your system administrator add LIBDIR to `/etc/ld.so.conf'
+#14 6.411 
+#14 6.411 See any operating system documentation about shared libraries for
+#14 6.411 more information, such as the ld(1) and ld.so(8) manual pages.
+#14 6.412 ----------------------------------------------------------------------
+#14 6.414 
+#14 6.414 Build complete.
+#14 6.416 Don't forget to run 'make test'.
+#14 6.417 
+#14 6.431 + strip --strip-all modules/pcntl.so
+#14 6.450 Installing shared extensions:     /usr/local/lib/php/extensions/no-debug-zts-20250925/
+#14 6.509 find . -name \*.gcno -o -name \*.gcda | xargs rm -f
+#14 6.512 find . -name \*.lo -o -name \*.o -o -name \*.dep | xargs rm -f
+#14 6.515 find . -name \*.la -o -name \*.a | xargs rm -f
+#14 6.518 find . -name \*.so | xargs rm -f
+#14 6.522 find . -name .libs -a -type d|xargs rm -rf
+#14 6.525 rm -f libphp.la        modules/* libs/*
+#14 6.526 rm -f ext/opcache/jit/ir/gen_ir_fold_hash
+#14 6.528 rm -f ext/opcache/jit/ir/minilua
+#14 6.529 rm -f ext/opcache/jit/ir/ir_fold_hash.h
+#14 6.531 rm -f ext/opcache/jit/ir/ir_emit_x86.h
+#14 6.533 rm -f ext/opcache/jit/ir/ir_emit_aarch64.h
+#14 DONE 7.1s
+
+#15 exporting to image
+#15 exporting layers
+#15 exporting layers 0.2s done
+#15 exporting manifest sha256:dfa2e3e9e5fe07332bc197d021bfe5ba19e22fc485c4fa825bf3f056e858c7b0 done
+#15 exporting config sha256:0f48e0c08fb4d68d75cfef5cf04441a30d59171dce5a872d75093e775e4ea384 done
+#15 exporting attestation manifest sha256:1f1f4c32c1aa30169c663df2ae20a622e3dbe47c527dfe0f30b034fb25cf7199 0.0s done
+#15 exporting manifest list sha256:f67facb47f971e6231eb4a412fc34872bee5624f248ede1bd46f8b04b4316f1d done
+#15 naming to docker.io/mortgage-lab/php-dev:local done
+#15 unpacking to docker.io/mortgage-lab/php-dev:local 0.1s done
+#15 DONE 0.3s
+
+#16 resolving provenance for metadata file
+#16 DONE 0.0s
+ Image mortgage-lab/php-dev:local Built 
+ Container mortgage-lab-php-tools-run-88842b7b6365 Creating 
+ Container mortgage-lab-php-tools-run-88842b7b6365 Created 
+PHP CS Fixer 3.95.30 Adalbertus by Fabien Potencier, Dariusz Ruminski and contributors.
+PHP runtime: 8.5.12
+Loaded config default from "/app/.php-cs-fixer.dist.php".
+Running analysis on 13 cores with 10 files per process.
+
+Found 0 of 51 files that can be fixed in 0.386 seconds, 134.00 MB memory used
+Note: Using configuration file /app/phpstan.dist.neon.
+
+ [OK] No errors                                                                 
+
+PHPUnit 13.4.7 by Sebastian Bergmann and contributors.
+
+Runtime:       PHP 8.5.12
+Configuration: /app/phpunit.dist.xml
+
+................................................................. 65 / 72 ( 90%)
+.......                                                           72 / 72 (100%)
+
+Time: 00:00.380, Memory: 48.50 MB
+
+OK (72 tests, 200 assertions)

@@ -1,0 +1,7 @@
+api:
+    resource: ../src/Api/Http/
+    type: attribute
+
+docs:
+    resource: ../src/Api/Docs/
+    type: attribute

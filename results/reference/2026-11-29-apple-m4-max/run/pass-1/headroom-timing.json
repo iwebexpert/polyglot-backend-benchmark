@@ -1,0 +1,10 @@
+{
+  "mode": "extended-headroom",
+  "suites": {
+    "http": {
+      "seconds": 304.563,
+      "waitingForQuietSeconds": 1.14
+    }
+  },
+  "measurementSeconds": 303.423
+}

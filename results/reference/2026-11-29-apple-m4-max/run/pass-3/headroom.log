@@ -1,0 +1,7 @@
+ Container mortgage-lab-bench-run-6c97979a3697 Creating 
+ Container mortgage-lab-bench-run-6c97979a3697 Created 
+[01:52:20] extended-headroom mode: http; Docker VM 14 vCPUs, 7.7 GiB; results: results/local/extended-2026-11-29/pass-3/headroom
+[01:52:20] vCPUs: backend 2-3 (1-vCPU runs 2), k6 4-13, compute 4-7
+[01:55:07] rust 2 vCPU: start 97 ms, idle 5.2 MiB; warm_calc_1 175538 req/s p99 0.4 ms; warm_calc_2 178791 req/s p99 0.3 ms; warm_calc_3 176003 req/s p99 0.4 ms; warm_calc_4 175159 req/s p99 0.4 ms; warm_calc_5 176323 req/s p99 0.4 ms; warm_calc_6 172635 req/s p99 0.4 ms; calculate_rate2000 2000 req/s p99 0.5 ms; programs_c32 230475 req/s p99 0.3 ms; calculate_c32 168522 req/s p99 0.4 ms
+[01:57:25] baseline (nginx): warm_calc_1 253260 req/s, k6 8.47 cores; warm_calc_2 248850 req/s, k6 8.57 cores; warm_calc_3 253768 req/s, k6 8.50 cores; warm_calc_4 253888 req/s, k6 8.60 cores; warm_calc_5 250492 req/s, k6 8.46 cores; warm_calc_6 252974 req/s, k6 8.53 cores; programs_c32 252078 req/s, k6 8.44 cores; calculate_c32 216730 req/s, k6 7.80 cores
+[01:57:26] done in 305 s (304 s of measurements)

@@ -1,0 +1,506 @@
+{
+  "purpose": "JVM warm-up diagnostic; not part of the main sample",
+  "started": "2026-11-29T18:32:35.044Z",
+  "windows": 21,
+  "passes": 3,
+  "plan": [
+    [
+      [
+        "kotlin",
+        2,
+        "logged"
+      ],
+      [
+        "kotlin",
+        2,
+        "control"
+      ],
+      [
+        "kotlin",
+        1,
+        "logged"
+      ],
+      [
+        "kotlin",
+        1,
+        "control"
+      ],
+      [
+        "java",
+        2,
+        "logged"
+      ],
+      [
+        "java",
+        2,
+        "control"
+      ],
+      [
+        "java",
+        1,
+        "logged"
+      ],
+      [
+        "java",
+        1,
+        "control"
+      ]
+    ],
+    [
+      [
+        "java",
+        2,
+        "control"
+      ],
+      [
+        "java",
+        2,
+        "logged"
+      ],
+      [
+        "java",
+        1,
+        "control"
+      ],
+      [
+        "java",
+        1,
+        "logged"
+      ],
+      [
+        "kotlin",
+        2,
+        "control"
+      ],
+      [
+        "kotlin",
+        2,
+        "logged"
+      ],
+      [
+        "kotlin",
+        1,
+        "control"
+      ],
+      [
+        "kotlin",
+        1,
+        "logged"
+      ]
+    ],
+    [
+      [
+        "kotlin",
+        2,
+        "control"
+      ],
+      [
+        "kotlin",
+        2,
+        "logged"
+      ],
+      [
+        "kotlin",
+        1,
+        "logged"
+      ],
+      [
+        "kotlin",
+        1,
+        "control"
+      ],
+      [
+        "java",
+        2,
+        "logged"
+      ],
+      [
+        "java",
+        2,
+        "control"
+      ],
+      [
+        "java",
+        1,
+        "control"
+      ],
+      [
+        "java",
+        1,
+        "logged"
+      ]
+    ]
+  ],
+  "javaToolOptions": "-Xlog:gc*=info:file=/jvmlogs/gc.log:utctime,uptimemillis,level,tags:filecount=0 -Xlog:safepoint=info,os+thread=info:file=/jvmlogs/runtime.log:utctime,uptimemillis,level,tags:filecount=0 -Xlog:jit+compilation=debug,deoptimization=debug:file=/jvmlogs/jit.log:utctime,uptimemillis,level,tags:filecount=0",
+  "layout": {
+    "ncpu": 14,
+    "backend": {
+      "1": "2",
+      "2": "2-3"
+    },
+    "loadgen": "4-11"
+  },
+  "memory": "1g",
+  "gap": 0.5,
+  "k6": "grafana/k6:2.4.0",
+  "phases": {
+    "1": [
+      {
+        "name": "warmup",
+        "model": "closed",
+        "vus": 32,
+        "duration": 30,
+        "set": "mixed"
+      },
+      {
+        "name": "warm_calc_1",
+        "model": "closed",
+        "vus": 32,
+        "duration": 10,
+        "set": "calculate"
+      },
+      {
+        "name": "warm_calc_2",
+        "model": "closed",
+        "vus": 32,
+        "duration": 10,
+        "set": "calculate"
+      },
+      {
+        "name": "warm_calc_3",
+        "model": "closed",
+        "vus": 32,
+        "duration": 10,
+        "set": "calculate"
+      },
+      {
+        "name": "warm_calc_4",
+        "model": "closed",
+        "vus": 32,
+        "duration": 10,
+        "set": "calculate"
+      },
+      {
+        "name": "warm_calc_5",
+        "model": "closed",
+        "vus": 32,
+        "duration": 10,
+        "set": "calculate"
+      },
+      {
+        "name": "warm_calc_6",
+        "model": "closed",
+        "vus": 32,
+        "duration": 10,
+        "set": "calculate"
+      },
+      {
+        "name": "warm_calc_7",
+        "model": "closed",
+        "vus": 32,
+        "duration": 10,
+        "set": "calculate"
+      },
+      {
+        "name": "warm_calc_8",
+        "model": "closed",
+        "vus": 32,
+        "duration": 10,
+        "set": "calculate"
+      },
+      {
+        "name": "warm_calc_9",
+        "model": "closed",
+        "vus": 32,
+        "duration": 10,
+        "set": "calculate"
+      },
+      {
+        "name": "warm_calc_10",
+        "model": "closed",
+        "vus": 32,
+        "duration": 10,
+        "set": "calculate"
+      },
+      {
+        "name": "warm_calc_11",
+        "model": "closed",
+        "vus": 32,
+        "duration": 10,
+        "set": "calculate"
+      },
+      {
+        "name": "warm_calc_12",
+        "model": "closed",
+        "vus": 32,
+        "duration": 10,
+        "set": "calculate"
+      },
+      {
+        "name": "warm_calc_13",
+        "model": "closed",
+        "vus": 32,
+        "duration": 10,
+        "set": "calculate"
+      },
+      {
+        "name": "warm_calc_14",
+        "model": "closed",
+        "vus": 32,
+        "duration": 10,
+        "set": "calculate"
+      },
+      {
+        "name": "warm_calc_15",
+        "model": "closed",
+        "vus": 32,
+        "duration": 10,
+        "set": "calculate"
+      },
+      {
+        "name": "warm_calc_16",
+        "model": "closed",
+        "vus": 32,
+        "duration": 10,
+        "set": "calculate"
+      },
+      {
+        "name": "warm_calc_17",
+        "model": "closed",
+        "vus": 32,
+        "duration": 10,
+        "set": "calculate"
+      },
+      {
+        "name": "warm_calc_18",
+        "model": "closed",
+        "vus": 32,
+        "duration": 10,
+        "set": "calculate"
+      },
+      {
+        "name": "warm_calc_19",
+        "model": "closed",
+        "vus": 32,
+        "duration": 10,
+        "set": "calculate"
+      },
+      {
+        "name": "warm_calc_20",
+        "model": "closed",
+        "vus": 32,
+        "duration": 10,
+        "set": "calculate"
+      },
+      {
+        "name": "warm_calc_21",
+        "model": "closed",
+        "vus": 32,
+        "duration": 10,
+        "set": "calculate"
+      },
+      {
+        "name": "calculate_rate1000",
+        "model": "open",
+        "rate": 1000,
+        "duration": 30,
+        "set": "calculate"
+      },
+      {
+        "name": "programs_c32",
+        "model": "closed",
+        "vus": 32,
+        "duration": 15,
+        "set": "programs"
+      },
+      {
+        "name": "calculate_c32",
+        "model": "closed",
+        "vus": 32,
+        "duration": 20,
+        "set": "calculate"
+      }
+    ],
+    "2": [
+      {
+        "name": "warmup",
+        "model": "closed",
+        "vus": 32,
+        "duration": 30,
+        "set": "mixed"
+      },
+      {
+        "name": "warm_calc_1",
+        "model": "closed",
+        "vus": 32,
+        "duration": 10,
+        "set": "calculate"
+      },
+      {
+        "name": "warm_calc_2",
+        "model": "closed",
+        "vus": 32,
+        "duration": 10,
+        "set": "calculate"
+      },
+      {
+        "name": "warm_calc_3",
+        "model": "closed",
+        "vus": 32,
+        "duration": 10,
+        "set": "calculate"
+      },
+      {
+        "name": "warm_calc_4",
+        "model": "closed",
+        "vus": 32,
+        "duration": 10,
+        "set": "calculate"
+      },
+      {
+        "name": "warm_calc_5",
+        "model": "closed",
+        "vus": 32,
+        "duration": 10,
+        "set": "calculate"
+      },
+      {
+        "name": "warm_calc_6",
+        "model": "closed",
+        "vus": 32,
+        "duration": 10,
+        "set": "calculate"
+      },
+      {
+        "name": "warm_calc_7",
+        "model": "closed",
+        "vus": 32,
+        "duration": 10,
+        "set": "calculate"
+      },
+      {
+        "name": "warm_calc_8",
+        "model": "closed",
+        "vus": 32,
+        "duration": 10,
+        "set": "calculate"
+      },
+      {
+        "name": "warm_calc_9",
+        "model": "closed",
+        "vus": 32,
+        "duration": 10,
+        "set": "calculate"
+      },
+      {
+        "name": "warm_calc_10",
+        "model": "closed",
+        "vus": 32,
+        "duration": 10,
+        "set": "calculate"
+      },
+      {
+        "name": "warm_calc_11",
+        "model": "closed",
+        "vus": 32,
+        "duration": 10,
+        "set": "calculate"
+      },
+      {
+        "name": "warm_calc_12",
+        "model": "closed",
+        "vus": 32,
+        "duration": 10,
+        "set": "calculate"
+      },
+      {
+        "name": "warm_calc_13",
+        "model": "closed",
+        "vus": 32,
+        "duration": 10,
+        "set": "calculate"
+      },
+      {
+        "name": "warm_calc_14",
+        "model": "closed",
+        "vus": 32,
+        "duration": 10,
+        "set": "calculate"
+      },
+      {
+        "name": "warm_calc_15",
+        "model": "closed",
+        "vus": 32,
+        "duration": 10,
+        "set": "calculate"
+      },
+      {
+        "name": "warm_calc_16",
+        "model": "closed",
+        "vus": 32,
+        "duration": 10,
+        "set": "calculate"
+      },
+      {
+        "name": "warm_calc_17",
+        "model": "closed",
+        "vus": 32,
+        "duration": 10,
+        "set": "calculate"
+      },
+      {
+        "name": "warm_calc_18",
+        "model": "closed",
+        "vus": 32,
+        "duration": 10,
+        "set": "calculate"
+      },
+      {
+        "name": "warm_calc_19",
+        "model": "closed",
+        "vus": 32,
+        "duration": 10,
+        "set": "calculate"
+      },
+      {
+        "name": "warm_calc_20",
+        "model": "closed",
+        "vus": 32,
+        "duration": 10,
+        "set": "calculate"
+      },
+      {
+        "name": "warm_calc_21",
+        "model": "closed",
+        "vus": 32,
+        "duration": 10,
+        "set": "calculate"
+      },
+      {
+        "name": "calculate_rate2000",
+        "model": "open",
+        "rate": 2000,
+        "duration": 30,
+        "set": "calculate"
+      },
+      {
+        "name": "programs_c32",
+        "model": "closed",
+        "vus": 32,
+        "duration": 15,
+        "set": "programs"
+      },
+      {
+        "name": "calculate_c32",
+        "model": "closed",
+        "vus": 32,
+        "duration": 20,
+        "set": "calculate"
+      }
+    ]
+  },
+  "images": {
+    "kotlin": "sha256:fd6eaf455588e031bef044e09eea29be3a369241433d1b78b60c0870a2139400",
+    "java": "sha256:a5b6bacc4697d3d1578d49e263c0b2966b068624414bd74aca8fe5c723d435a4"
+  }
+}

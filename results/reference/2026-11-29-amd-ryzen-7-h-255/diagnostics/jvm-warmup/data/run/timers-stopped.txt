@@ -1,0 +1,12 @@
+apt-daily.timer
+apt-daily-upgrade.timer
+fwupd-refresh.timer
+man-db.timer
+motd-news.timer
+update-notifier-download.timer
+update-notifier-motd.timer
+dpkg-db-backup.timer
+logrotate.timer
+fstrim.timer
+e2scrub_all.timer
+sysstat-summary.timer

@@ -1,0 +1,18 @@
+ Container mortgage-lab-toolbox-run-99826c859bb0 Creating 
+ Container mortgage-lab-toolbox-run-99826c859bb0 Created 
+
+> contracts
+> node contracts-check.mjs --json /repo/results/reference/2026-11-28-apple-m4-max/functional/contracts.json
+
+TypeScript types generated from each spec, compared with go:
+  nest: 13/13 API types identical
+  dotnet: 13/13 API types identical; error model differs (informational): ErrorModel, ErrorDetail
+  kotlin: 13/13 API types identical; error model differs (informational): ErrorModel, ErrorDetail
+  rust: 13/13 API types identical; error model differs (informational): ErrorModel, ErrorDetail
+  java: 13/13 API types identical; error model differs (informational): ErrorModel, ErrorDetail
+  php: 13/13 API types identical; error model differs (informational): ErrorModel, ErrorDetail
+  python: 13/13 API types identical; error model differs (informational): ErrorModel, ErrorDetail
+Zod schemas generated from each spec, same payloads:
+  zCalculateRequest: 14 payloads, same verdicts in all backends
+  zUpdateProgramRequest: 5 payloads, same verdicts in all backends
+  zCalculateResponse: 4 payloads, same verdicts in all backends

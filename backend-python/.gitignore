@@ -1,0 +1,6 @@
+# Created only if Python tools run outside the containers (which keep them in volumes).
+.venv/
+__pycache__/
+.mypy_cache/
+.pytest_cache/
+.ruff_cache/

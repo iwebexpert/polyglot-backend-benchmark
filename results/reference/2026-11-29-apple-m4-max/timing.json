@@ -1,0 +1,9 @@
+{
+  "mode": "full",
+  "passes": 5,
+  "start": "2026-11-28T23:19:18Z",
+  "end": "2026-11-29T03:42:49Z",
+  "wallSeconds": 15811,
+  "measurementSeconds": 15726.4,
+  "note": "Sum of the runner timings in run/pass-*/ (HTTP, headroom check and compute, without waiting for a quiet machine); wall time from run/orchestrator.log."
+}

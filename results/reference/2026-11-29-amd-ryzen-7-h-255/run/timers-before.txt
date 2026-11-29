@@ -1,0 +1,21 @@
+NEXT                           LEFT LAST                              PASSED UNIT                           ACTIVATES
+Sun 2026-11-29 13:10:00 UTC 3min 3s Sun 2026-11-29 13:00:36 UTC     6min ago sysstat-collect.timer          sysstat-collect.service
+Sun 2026-11-29 23:06:56 UTC      9h -                                      - mlb-restore-timers.timer       mlb-restore-timers.service
+Mon 2026-11-30 11:44:52 UTC     22h Sun 2026-11-29 11:44:52 UTC 1h 22min ago systemd-tmpfiles-clean.timer   systemd-tmpfiles-clean.service
+-                                 - -                                      - apport-autoreport.timer        apport-autoreport.service
+-                                 - Sun 2026-11-29 11:18:27 UTC            - apt-daily-upgrade.timer        apt-daily-upgrade.service
+-                                 - Sun 2026-11-29 10:49:53 UTC            - apt-daily.timer                apt-daily.service
+-                                 - Sun 2026-11-29 10:29:12 UTC            - dpkg-db-backup.timer           dpkg-db-backup.service
+-                                 - Sun 2026-11-29 10:29:42 UTC            - e2scrub_all.timer              e2scrub_all.service
+-                                 - Sun 2026-11-29 10:48:00 UTC            - fstrim.timer                   fstrim.service
+-                                 - Sun 2026-11-29 12:49:45 UTC    17min ago fwupd-refresh.timer            fwupd-refresh.service
+-                                 - Sun 2026-11-29 10:29:12 UTC            - logrotate.timer                logrotate.service
+-                                 - Sun 2026-11-29 11:19:13 UTC            - man-db.timer                   man-db.service
+-                                 - Sun 2026-11-29 11:19:13 UTC            - motd-news.timer                motd-news.service
+-                                 - -                                      - snapd.snap-repair.timer        snapd.snap-repair.service
+-                                 - -                                      - sysstat-summary.timer          sysstat-summary.service
+-                                 - -                                      - ua-timer.timer                 ua-timer.service
+-                                 - Sun 2026-11-29 11:35:16 UTC 1h 31min ago update-notifier-download.timer update-notifier-download.service
+-                                 - Wed 2026-01-14 13:06:34 UTC            - update-notifier-motd.timer     update-notifier-motd.service
+
+18 timers listed.

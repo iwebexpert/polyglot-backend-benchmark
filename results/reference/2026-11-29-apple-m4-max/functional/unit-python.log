@@ -1,0 +1,19 @@
+ Container mortgage-lab-python-tools-run-fc2d67867a79 Creating 
+ Container mortgage-lab-python-tools-run-fc2d67867a79 Created 
+19 files already formatted
+All checks passed!
+Success: no issues found in 18 source files
+============================= test session starts ==============================
+platform linux -- Python 3.14.10, pytest-9.2.0, pluggy-1.7.0
+rootdir: /src
+configfile: pyproject.toml
+testpaths: tests
+plugins: anyio-4.16.0
+collected 103 items
+
+tests/test_api.py ...................................................... [ 52%]
+...                                                                      [ 55%]
+tests/test_domain.py ...........................................         [ 97%]
+tests/test_store.py ...                                                  [100%]
+
+============================= 103 passed in 0.49s ==============================

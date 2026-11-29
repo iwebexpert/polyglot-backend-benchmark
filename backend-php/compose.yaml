@@ -1,0 +1,62 @@
+# The PHP backend runs only in Docker: no PHP or Composer on the host.
+# Source code stays in this directory on the host (bind mount); vendor/, var/ and Composer's
+# cache live in Docker volumes.
+#
+#   docker compose up dev                         API on http://localhost:8086, workers restart on file changes
+#   docker compose run --rm tools composer test   coding standard, PHPStan, PHPUnit (own vendor/ and var/)
+#   docker compose --profile prod up --build prod   production image on the same port
+
+name: mortgage-lab-php
+
+x-php: &php
+  build: { context: ., target: dev }
+  image: mortgage-lab/php-dev:local
+  working_dir: /app
+
+services:
+  dev:
+    <<: *php
+    # The template's development mode: FrankenPHP's worker restarts when a PHP or YAML file
+    # changes (FRANKENPHP_WORKER_CONFIG=watch in the image), --watch reloads the Caddyfile.
+    command: sh -c 'composer install --no-progress --no-interaction && exec frankenphp run --config /etc/frankenphp/Caddyfile --watch'
+    environment:
+      APP_ENV: dev
+    ports:
+      - "8086:8080"
+    volumes:
+      - .:/app
+      - vendor-dev:/app/vendor
+      - var-dev:/app/var
+      - composer-cache:/var/cache/composer
+      - caddy-data:/data
+      - caddy-config:/config
+
+  tools:
+    <<: *php
+    profiles: [tools]
+    entrypoint: ["sh", "-c", "composer install --quiet --no-progress --no-interaction && exec \"$$@\"", "--"]
+    command: ["composer", "test"]
+    environment:
+      APP_ENV: test
+    volumes:
+      - .:/app
+      - vendor-tools:/app/vendor
+      - var-tools:/app/var
+      - composer-cache:/var/cache/composer
+
+  prod:
+    profiles: [prod]
+    build: { context: ., target: prod }
+    image: mortgage-lab/php:local
+    init: true
+    ports:
+      - "8086:8080"
+
+volumes:
+  vendor-dev:
+  vendor-tools:
+  var-dev:
+  var-tools:
+  composer-cache:
+  caddy-data:
+  caddy-config:

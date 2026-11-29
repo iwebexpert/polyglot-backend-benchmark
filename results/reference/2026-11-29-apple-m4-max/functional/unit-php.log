@@ -1,0 +1,24 @@
+ Container mortgage-lab-php-tools-run-2a96394bbae8 Creating 
+ Container mortgage-lab-php-tools-run-2a96394bbae8 Created 
+PHP CS Fixer 3.95.30 Adalbertus by Fabien Potencier, Dariusz Ruminski and contributors.
+PHP runtime: 8.5.12
+Loaded config default from "/app/.php-cs-fixer.dist.php".
+Running analysis on 13 cores with 10 files per process.
+Using cache file ".php-cs-fixer.cache".
+
+Found 0 of 51 files that can be fixed in 0.076 seconds, 18.00 MB memory used
+Note: Using configuration file /app/phpstan.dist.neon.
+
+ [OK] No errors                                                                 
+
+PHPUnit 13.4.7 by Sebastian Bergmann and contributors.
+
+Runtime:       PHP 8.5.12
+Configuration: /app/phpunit.dist.xml
+
+................................................................. 65 / 72 ( 90%)
+.......                                                           72 / 72 (100%)
+
+Time: 00:00.264, Memory: 36.50 MB
+
+OK (72 tests, 200 assertions)

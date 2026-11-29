@@ -1,0 +1,23 @@
+
+  .   ____          _            __ _ _
+ /\\ / ___'_ __ _ _(_)_ __  __ _ \ \ \ \
+( ( )\___ | '_ | '_| | '_ \/ _` | \ \ \ \
+ \\/  ___)| |_)| | | | | || (_| |  ) ) ) )
+  '  |____| .__|_| |_|_| |_\__, | / / / /
+ =========|_|==============|___/=/_/_/_/
+
+ :: Spring Boot ::                (v4.1.2)
+
+2026-11-29T19:05:05.353Z  INFO 1 --- [mortgage-lab] [           main] mortgagelab.MortgageLabApplication       : Starting MortgageLabApplication v0.1.0 using Java 25.0.5 with PID 1 (/app/app.jar started by app in /app)
+2026-11-29T19:05:05.359Z  INFO 1 --- [mortgage-lab] [           main] mortgagelab.MortgageLabApplication       : No active profile set, falling back to 1 default profile: "default"
+2026-11-29T19:05:07.028Z  INFO 1 --- [mortgage-lab] [           main] o.s.boot.tomcat.TomcatWebServer          : Tomcat initialized with port 8080 (http)
+2026-11-29T19:05:07.052Z  INFO 1 --- [mortgage-lab] [           main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-11-29T19:05:07.056Z  INFO 1 --- [mortgage-lab] [           main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/11.0.27]
+2026-11-29T19:05:07.171Z  INFO 1 --- [mortgage-lab] [           main] b.w.c.s.WebApplicationContextInitializer : Root WebApplicationContext: initialization completed in 1723 ms
+2026-11-29T19:05:08.555Z  INFO 1 --- [mortgage-lab] [           main] o.s.boot.tomcat.TomcatWebServer          : Tomcat started on port 8080 (http) with context path '/'
+2026-11-29T19:05:08.575Z  INFO 1 --- [mortgage-lab] [           main] mortgagelab.MortgageLabApplication       : Started MortgageLabApplication in 3.916 seconds (process running for 4.616)
+2026-11-29T19:05:08.591Z  WARN 1 --- [mortgage-lab] [           main] o.s.core.events.SpringDocAppInitializer  : SpringDoc /openapi.json endpoint is enabled by default. To disable it in production, set the property 'springdoc.api-docs.enabled=false'
+2026-11-29T19:05:08.623Z  INFO 1 --- [mortgage-lab] [nio-8080-exec-1] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-11-29T19:05:08.624Z  INFO 1 --- [mortgage-lab] [nio-8080-exec-1] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2026-11-29T19:05:08.628Z  INFO 1 --- [mortgage-lab] [nio-8080-exec-1] o.s.web.servlet.DispatcherServlet        : Completed initialization in 4 ms
+Picked up JAVA_TOOL_OPTIONS: -Xlog:gc*=info:file=/jvmlogs/gc.log:utctime,uptimemillis,level,tags:filecount=0 -Xlog:safepoint=info,os+thread=info:file=/jvmlogs/runtime.log:utctime,uptimemillis,level,tags:filecount=0 -Xlog:jit+compilation=debug,deoptimization=debug:file=/jvmlogs/jit.log:utctime,uptimemillis,level,tags:filecount=0
