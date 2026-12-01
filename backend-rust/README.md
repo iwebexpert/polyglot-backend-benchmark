@@ -13,8 +13,8 @@ and amd64). The source stays in a normal directory.
 
 | | Command | Where |
 | --- | --- | --- |
-| Production image | `make up` from the repository root | http://localhost:8084 |
-| Development (`cargo run`) | `make rust` (foreground) or `make rust-up` / `make rust-logs` | http://localhost:8084 |
+| Production image | `make up` from the repository root | `http://localhost:8084` |
+| Development (`cargo run`) | `make rust` (foreground) or `make rust-up` / `make rust-logs` | `http://localhost:8084` |
 | Apply a code change | `make rust-restart` (incremental debug build, then restart) | |
 | Stop the development containers | `make rust-down` (caches stay in volumes) | |
 | Tests | `make test-rust` | rustfmt check, Clippy (pedantic, warnings are errors), `cargo test` |
@@ -23,7 +23,7 @@ and amd64). The source stays in a normal directory.
 Without make, from `backend-rust/`: `docker compose up dev`, `docker compose run --rm tools cargo test`,
 `docker compose --profile prod up --build prod`, `docker compose down`.
 
-API documentation: http://localhost:8084/docs (Scalar), spec (OpenAPI 3.1) at `/openapi.json` and `/openapi.yaml`.
+API documentation: `http://localhost:8084/docs` (Scalar), spec (OpenAPI 3.1) at `/openapi.json` and `/openapi.yaml`.
 
 Rust has no hot reload: `make rust-restart` recompiles only what changed and restarts the server.
 

@@ -13,14 +13,14 @@ images, native arm64 and amd64).
 
 | | Command | Without make, from `backend-java/` | Where |
 | --- | --- | --- | --- |
-| Development with automatic restart | `make java` (foreground) or `make java-up` / `make java-logs` | `docker compose up dev` / `docker compose up -d dev` / `docker compose logs -f dev` | http://localhost:8085 |
+| Development with automatic restart | `make java` (foreground) or `make java-up` / `make java-logs` | `docker compose up dev` / `docker compose up -d dev` / `docker compose logs -f dev` | `http://localhost:8085` |
 | Restart after `build.gradle.kts` changes | `make java-restart` | `docker compose restart dev` | |
 | Stop the development containers | `make java-down` (caches stay in volumes) | `docker compose --profile prod down` | |
 | Tests | `make test-java` | `docker compose run --rm -T tools gradle test` | compiler warnings, formatting, JUnit + MockMvc |
 | Export the spec | `make java-openapi` | `docker compose run --rm -T tools gradle bootRun --args="openapi openapi.json" --quiet` | writes `openapi.json`; a test fails while it is out of date |
-| Production image | `make java-prod` (stop the dev API first) | `docker compose --profile prod up --build prod` | http://localhost:8085 |
+| Production image | `make java-prod` (stop the dev API first) | `docker compose --profile prod up --build prod` | `http://localhost:8085` |
 
-API documentation: http://localhost:8085/docs (Scalar), spec (OpenAPI 3.1) at `/openapi.json` and `/openapi.yaml`.
+API documentation: `http://localhost:8085/docs` (Scalar), spec (OpenAPI 3.1) at `/openapi.json` and `/openapi.yaml`.
 
 `gradle test` is the whole gate: `javac -Xlint:all -Werror` (every compiler warning is an error), the
 [Spotless](https://github.com/diffplug/spotless) check with google-java-format, then the tests. `gradle spotlessApply`

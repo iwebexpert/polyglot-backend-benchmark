@@ -11,8 +11,8 @@ shared frontend works with it unchanged.
 
 | | Command | Where |
 | --- | --- | --- |
-| Production image (Docker only) | `make up` from the repository root | http://localhost:3000 |
-| Development (needs Node.js 24+) | `make nest` (watch mode) | http://localhost:3000 |
+| Production image (Docker only) | `make up` from the repository root | `http://localhost:3000` |
+| Development (needs Node.js 24+) | `make nest` (watch mode) | `http://localhost:3000` |
 | Tests in Docker | `make test-nest` | type check, lint (oxlint), Vitest |
 | Tests on the host | `make nest-test` | |
 | Export the spec | `make nest-openapi` | writes `openapi.json`; a test fails while it is out of date |
@@ -20,7 +20,7 @@ shared frontend works with it unchanged.
 Inside `backend-nest/`: `npm ci`, `npm run start:dev`, `npm test`, `npm run typecheck`, `npm run lint`,
 `npm run build && npm run start:prod`.
 
-API documentation: http://localhost:3000/docs (Scalar), spec (OpenAPI 3.0) at `/openapi.json` and `/openapi.yaml`.
+API documentation: `http://localhost:3000/docs` (Scalar), spec (OpenAPI 3.0) at `/openapi.json` and `/openapi.yaml`.
 
 ## Layout
 

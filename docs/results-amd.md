@@ -191,6 +191,8 @@ Before the measured phases every session ran 30 s of mixed load and then 6 windo
 | Python | 2 | 99% | 99% | 99% | 98% | 100% | 99% | 3% | +0.5% (−0.3% to +1.5%) |
 | Python | 1 | 99% | 100% | 99% | 100% | 100% | 99% | 1% | +0.4% (+0.1% to +0.8%) |
 
+The curves of both reference runs as charts, the JVM's late step and its memory under load: [Warm-up](warm-up.md).
+
 ### Latency at a fixed 2,000 req/s, 2 vCPUs
 
 Open model: requests arrive at a fixed rate whatever the response time, so queueing shows in the latency. The percentiles are the median of the passes; the p99 range shows the lowest and highest pass.
@@ -206,6 +208,8 @@ Open model: requests arrive at a fixed rate whatever the response time, so queue
 | PHP | 2,000 | 0.69 | 0.87 | 2.16 | 2.13–2.24 | 14.1 | 0 | 1.34 |
 | Python | 2,000 | 0.43 | 0.71 | 0.89 | 0.88–0.90 | 7.36 | 0 | 0.50 |
 
+The study does not rank p99 values under 2 ms at this load: differences of tenths of a millisecond say little about a real service ([methodology](methodology.md#http)). Above 2 ms: PHP (2.13–2.24 ms, every pass); every other backend stayed under 2 ms in every pass.
+
 ### Latency at a fixed 1,000 req/s, 1 vCPU
 
 Open model: requests arrive at a fixed rate whatever the response time, so queueing shows in the latency. The percentiles are the median of the passes; the p99 range shows the lowest and highest pass.
@@ -220,6 +224,8 @@ Open model: requests arrive at a fixed rate whatever the response time, so queue
 | Java | 1,000 | 0.20 | 0.28 | 0.88 | 0.86–0.90 | 2.80 | 0 | 0.16 |
 | PHP | 1,000 | 0.70 | 1.27 | 2.23 | 2.15–2.25 | 15.0 | 0 | 0.65 |
 | Python | 1,000 | 0.31 | 0.49 | 0.62 | 0.62–0.63 | 5.79 | 0 | 0.26 |
+
+The study does not rank p99 values under 2 ms at this load: differences of tenths of a millisecond say little about a real service ([methodology](methodology.md#http)). Above 2 ms: PHP (2.15–2.25 ms, every pass); every other backend stayed under 2 ms in every pass.
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="images/amd/http-latency-dark.svg"><img src="images/amd/http-latency.svg" alt="Latency percentiles at a fixed request rate" width="900"></picture>
 

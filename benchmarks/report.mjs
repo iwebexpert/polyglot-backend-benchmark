@@ -346,6 +346,7 @@ export function render(r, a, { imagePrefix = 'charts/', docsPrefix = '../../../d
         const drifts = per.map((i) => rps('calculate_c32', i) / median(last3.map((w) => rps(w, i))) - 1);
         return [LABEL[b], `${c}`, ...names.map((w) => pctFmt(median(per.map((i) => rps(w, i) / rps('calculate_c32', i))))), pctFmt(Math.max(...spreads)), `${signed(median(drifts))} (${signed(Math.min(...drifts))} to ${signed(Math.max(...drifts))})`];
       }))), '');
+      md.push(`The curves of both reference runs as charts, the JVM's late step and its memory under load: [Warm-up](${docsPrefix}warm-up.md).`, '');
     }
 
     for (const open of opens) {
@@ -356,6 +357,12 @@ export function render(r, a, { imagePrefix = 'charts/', docsPrefix = '../../../d
         const p = a.http[b].phases[open];
         return [LABEL[b], fmt.int(p.rps), fmt.ms(p.latencyMs.p50), fmt.ms(p.latencyMs.p90), fmt.ms(p.latencyMs.p99), passRange(p.passes?.p99, fmt.ms), fmt.ms(p.latencyMs.max), `${p.droppedIterations}`, fmt.cores(p.backendCpuCores)];
       })), '');
+      // Values this low are not a ranking: say so next to the table, with the stacks above 2 ms named.
+      const p99s = (b) => a.http[b].phases[open].passes?.p99 ?? [a.http[b].phases[open].latencyMs.p99];
+      const present = bs.filter((b) => a.http[b].phases[open]);
+      const over = present.filter((b) => Math.max(...p99s(b)) >= 2);
+      const overText = over.map((b) => `${LABEL[b]} (${passRange(p99s(b), fmt.ms)} ms, ${Math.min(...p99s(b)) >= 2 ? 'every pass' : 'at least one pass'})`);
+      md.push(`The study does not rank p99 values under 2 ms at this load: differences of tenths of a millisecond say little about a real service ([methodology](${docsPrefix}methodology.md#http)). ${over.length ? `Above 2 ms: ${overText.join(', ')}; every other backend stayed under 2 ms in every pass.` : 'Every backend stayed under 2 ms in every pass.'}`, '');
     }
     const latencyKeys = opens.length ? opens : ['2|calculate_c32'];
     charts['http-latency'] = (theme) => groupedBars({
@@ -760,6 +767,7 @@ function readmeBlock(r, a, dirName) {
     `Reference run (the ${r.env?.mode} protocol, which \`make research MODE=${r.env?.mode}\` runs; ${studyDate(r)}) on ${h ? `${h.cpu}, ${h.osVersion}` : 'the reference host'}, Docker Desktop. Every backend pinned to the same 2 vCPUs (1 vCPU in the rows so marked) with a 1 GiB memory limit; production images, runtime defaults${r.http?.passes ? `; HTTP values are the median of ${r.http.passes.count} independent passes` : ''}.` +
       (offers ? ` All ${words[bs.length] ?? bs.length} backends gave identical answers in the differential test and matched an exact oracle on ${fmt.int(offers)} offers.` : '') +
       (anyLimited ? ` † At least ${LIMIT * 100}% of the load generator's ceiling: a lower bound.` : '') +
+      (open && bs.every((b) => (ph(b, open)?.passes?.p99 ?? [ph(b, open)?.latencyMs.p99]).every((x) => x < 2)) ? ` Every p99 at the fixed rate was under 2 ms in every pass; the study does not rank latencies this low ([why](docs/methodology.md#http)).` : '') +
       ` Full tables: [docs/results.md](docs/results.md); raw data: [\`results/reference/${dirName}/\`](results/reference/${dirName}/).` +
       (second ? ` The same protocol on a second machine, ${second.label}: [results](docs/${second.page}), [the two machines compared](docs/platforms.md).` : ''),
     '',

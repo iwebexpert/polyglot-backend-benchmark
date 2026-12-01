@@ -298,7 +298,8 @@ excludes data; both are reported in [results.md](results.md#warm-up).
 On the main machine 90 s of load was enough for every stack to finish warming up at both CPU limits: no
 measured phase was more than 2.3% above its last windows, so the flags above mark dips and declines after
 the warm-up, not a warm-up still in progress. A shorter warm-up would understate the JVM backends, above all
-at 1 vCPU.
+at 1 vCPU. The curves of all eight stacks on both machines, as charts, are on a page of their own:
+[Warm-up](warm-up.md).
 
 **On the second machine** the JVM took longer, and at 1 vCPU it had not reached its plateau after 90 s:
 its windows were level (a spread of 1–2%), but Kotlin's measured phase was 7–11% above windows 4–6 in
@@ -369,6 +370,10 @@ values differed by at most 2.5 MiB, and no session had cached files in its metri
 memory (`shmem`), which stays in the metric because shared memory sits on the anonymous LRU lists, not on
 the file lists that `inactive_file` counts ([memory on the two machines](platforms.md#memory)). This
 supports, for that machine, the explanation given above; it does not prove it for the main reference.
+
+Why Java and Kotlin use about 250–270 MiB more under load than idle (1 vCPU, both machines), from the GC logs
+of the JVM diagnostic:
+[Warm-up](warm-up.md#why-java-and-kotlin-use-more-memory-under-load).
 
 ## In-process calculations
 
@@ -524,4 +529,4 @@ rank correlation is a weak test; the ratios are the more sensitive comparison.
 
 ---
 
-Previous: [Results on the second machine](results-amd.md) · Next: [Decimal arithmetic for money](financial-arithmetic.md) · [All documents](README.md)
+Previous: [Results on the second machine](results-amd.md) · Next: [Warm-up](warm-up.md) · [All documents](README.md)

@@ -86,6 +86,7 @@ benchmarks/
   merge-passes.mjs   recomputes the merged files of a run from its passes
   report.mjs         results → summary.md, csv/, charts/ (and docs/ + README with --publish); REFERENCES
   platforms.mjs      the two published runs side by side → the generated blocks of docs/platforms.md
+  warmup.mjs         warm-up curves of both runs and the JVM diagnostic → the generated blocks of docs/warm-up.md
   compare.mjs        a run next to the reference
   config/            quick.json, full.json
   k6/load.js         the k6 script: phases as scenarios, byte-exact response check

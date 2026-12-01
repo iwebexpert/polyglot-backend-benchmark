@@ -74,10 +74,15 @@ by every validator.
 
 ## Why is the JVM's memory use so high?
 
-Spring Boot loads a large framework, and the JVM sizes its heap and chooses its garbage collector from the
-container limits (here the Serial collector under 1 GiB). A tuned deployment (class-data sharing or the
-AOT cache, a smaller heap, GraalVM native images) would start faster and use less memory; the study keeps
-the defaults for every runtime.
+Idle at 1 vCPU, Java's container used 143 MiB and Kotlin's 169 MiB (Go 6.7 MiB); under load 397 and
+419 MiB. The GC logs of a diagnostic on the second machine show where it goes. Idle, about 40 MiB was heap,
+43 MiB (Java) or 55 MiB (Kotlin) class metadata, and the rest other native memory. Under a 1 GiB limit the
+JVM allows its heap up to a quarter of the limit, 256 MiB, and under load the heap grew from 36–44 MiB to
+about 247.5 MiB: most of the rise (203–211 of 243–295 MiB). Objects that survived the frequent young collections
+filled the old generation; the first full collection freed most of it, but the JVM kept the memory, and the
+container's memory stayed flat from then on ([details and charts](warm-up.md#why-java-and-kotlin-use-more-memory-under-load)).
+A smaller maximum heap, class-data sharing or the AOT cache, and GraalVM native images are meant to reduce
+memory or start-up time; none of them was measured, because the study keeps every runtime's defaults.
 
 ## Why do Java and Kotlin both use Spring Boot?
 
@@ -99,7 +104,8 @@ memory in all 12 control sessions; the collection came after about 0.8 million c
 machine or a smaller CPU limit reaches it later. The less frequent pauses account for about 60% of the gain;
 the same collection also grew and compacted the heap
 ([details](../results/reference/2026-11-29-amd-ryzen-7-h-255/diagnostics/jvm-warmup/README.md)). The JIT
-compiler had done most of its work earlier.
+compiler had done most of its work earlier. Charts of this step and the warm-up curves of all eight stacks
+are on the [warm-up page](warm-up.md).
 
 ## Does the ranking hold on another machine?
 

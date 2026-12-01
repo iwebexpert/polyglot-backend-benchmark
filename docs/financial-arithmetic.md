@@ -216,4 +216,4 @@ both machines was not investigated. The comparison of the two machines is in
 
 ---
 
-Previous: [Methodology](methodology.md) · Next: [Functional equivalence](functional-testing.md) · [All documents](README.md)
+Previous: [Warm-up](warm-up.md) · Next: [Functional equivalence](functional-testing.md) · [All documents](README.md)

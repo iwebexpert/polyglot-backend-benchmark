@@ -136,6 +136,8 @@ Before the measured phases every session ran 30 s of mixed load and then 6 windo
 | Python | 2 | 99% | 100% | 100% | 100% | 100% | 100% | 1% | +0.3% (−0.3% to +0.5%) |
 | Python | 1 | 100% | 100% | 100% | 100% | 100% | 100% | 0% | +0.1% (−0.2% to +0.2%) |
 
+The curves of both reference runs as charts, the JVM's late step and its memory under load: [Warm-up](../../../docs/warm-up.md).
+
 ### Latency at a fixed 2,000 req/s, 2 vCPUs
 
 Open model: requests arrive at a fixed rate whatever the response time, so queueing shows in the latency. The percentiles are the median of the passes; the p99 range shows the lowest and highest pass.
@@ -151,6 +153,8 @@ Open model: requests arrive at a fixed rate whatever the response time, so queue
 | PHP | 2,000 | 0.44 | 0.77 | 1.07 | 1.03–1.14 | 12.5 | 0 | 0.75 |
 | Python | 2,000 | 0.29 | 0.43 | 0.55 | 0.54–0.57 | 4.93 | 0 | 0.28 |
 
+The study does not rank p99 values under 2 ms at this load: differences of tenths of a millisecond say little about a real service ([methodology](../../../docs/methodology.md#http)). Every backend stayed under 2 ms in every pass.
+
 ### Latency at a fixed 1,000 req/s, 1 vCPU
 
 Open model: requests arrive at a fixed rate whatever the response time, so queueing shows in the latency. The percentiles are the median of the passes; the p99 range shows the lowest and highest pass.
@@ -165,6 +169,8 @@ Open model: requests arrive at a fixed rate whatever the response time, so queue
 | Java | 1,000 | 0.15 | 0.23 | 0.51 | 0.38–0.92 | 4.30 | 0 | 0.10 |
 | PHP | 1,000 | 0.40 | 0.70 | 0.84 | 0.80–0.86 | 12.6 | 0 | 0.36 |
 | Python | 1,000 | 0.24 | 0.37 | 0.44 | 0.33–0.68 | 4.63 | 0 | 0.18 |
+
+The study does not rank p99 values under 2 ms at this load: differences of tenths of a millisecond say little about a real service ([methodology](../../../docs/methodology.md#http)). Every backend stayed under 2 ms in every pass.
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="charts/http-latency-dark.svg"><img src="charts/http-latency.svg" alt="Latency percentiles at a fixed request rate" width="900"></picture>
 

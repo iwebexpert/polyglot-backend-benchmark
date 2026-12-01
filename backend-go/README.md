@@ -10,13 +10,13 @@ shared TypeScript contract in [`../contracts`](../contracts) is generated from.
 
 | | Command | Where |
 | --- | --- | --- |
-| Production image (Docker only) | `make up` from the repository root | http://localhost:8888 |
-| Development (needs Go 1.27+) | `make go`, or `go run ./cmd/server` here | http://localhost:8888 |
+| Production image (Docker only) | `make up` from the repository root | `http://localhost:8888` |
+| Development (needs Go 1.27+) | `make go`, or `go run ./cmd/server` here | `http://localhost:8888` |
 | Tests in Docker | `make test-go` | vet + tests with the race detector |
 | Tests on the host | `make go-test`, or `go test -race ./...` | |
 | Export the spec | `make openapi` | writes `openapi.yaml`; a test fails while it is out of date |
 
-API documentation: http://localhost:8888/docs (Scalar), spec at `/openapi.json` and `/openapi.yaml`.
+API documentation: `http://localhost:8888/docs` (Scalar), spec at `/openapi.json` and `/openapi.yaml`.
 
 Go has no built-in hot reload: restart `go run` after a change (it compiles in about a second).
 

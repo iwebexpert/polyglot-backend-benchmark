@@ -3,7 +3,7 @@
 [Polyglot Backend Benchmark](../README.md) › Python backend of the Mortgage Lab demo API
 
 **Python 3.14 (CPython) + [FastAPI](https://fastapi.tiangolo.com) 0.163 + [Pydantic](https://docs.pydantic.dev) 2.14 +
-[Uvicorn](https://www.uvicorn.org) 0.54 (uvloop, httptools) + the standard library's `decimal`.** The same API as the other
+[Uvicorn](https://uvicorn.dev) 0.54 (uvloop, httptools) + the standard library's `decimal`.** The same API as the other
 backends; the shared frontend works with it unchanged.
 
 Nothing Python-related is installed on the host: Python and [uv](https://docs.astral.sh/uv/) live only in Docker (the official
@@ -14,8 +14,8 @@ environments and caches live in Docker volumes.
 
 | | Command | Where |
 | --- | --- | --- |
-| Production image | `make up` from the repository root, or `make python-prod` | http://localhost:8087 |
-| Development (`fastapi dev`, auto-reload) | `make python` (foreground) or `make python-up` / `make python-logs` | http://localhost:8087 |
+| Production image | `make up` from the repository root, or `make python-prod` | `http://localhost:8087` |
+| Development (`fastapi dev`, auto-reload) | `make python` (foreground) or `make python-up` / `make python-logs` | `http://localhost:8087` |
 | Restart the development server | `make python-restart` (rarely needed: a saved file reloads the server) | |
 | Stop the development containers | `make python-down` (volumes stay) | |
 | Tests | `make test-python` | Ruff format check, Ruff lint, mypy `--strict`, pytest |
@@ -36,7 +36,7 @@ Without make, from `backend-python/`:
 The test command prints pytest's summary as its last line, for example `=========== 103 passed in 0.43s ===========`
 (`(\d+) passed`, and `(\d+) failed` when something fails).
 
-API documentation: http://localhost:8087/docs (Scalar), spec (OpenAPI 3.1) at `/openapi.json` and `/openapi.yaml`.
+API documentation: `http://localhost:8087/docs` (Scalar), spec (OpenAPI 3.1) at `/openapi.json` and `/openapi.yaml`.
 
 ## Docker
 

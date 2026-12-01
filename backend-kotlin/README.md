@@ -12,8 +12,8 @@ Nothing JVM-related is installed on the host: JDK, Kotlin and Gradle live only i
 
 | | Command | Where |
 | --- | --- | --- |
-| Production image | `make up` from the repository root | http://localhost:8083 |
-| Development with automatic restart | `make kotlin` (foreground) or `make kotlin-up` / `make kotlin-logs` | http://localhost:8083 |
+| Production image | `make up` from the repository root | `http://localhost:8083` |
+| Development with automatic restart | `make kotlin` (foreground) or `make kotlin-up` / `make kotlin-logs` | `http://localhost:8083` |
 | Restart after `build.gradle.kts` changes | `make kotlin-restart` | |
 | Stop the development containers | `make kotlin-down` (caches stay in volumes) | |
 | Tests | `make test-kotlin` | JUnit + MockMvc, in a container |
@@ -22,7 +22,7 @@ Nothing JVM-related is installed on the host: JDK, Kotlin and Gradle live only i
 Without make, from `backend-kotlin/`: `docker compose up dev`, `docker compose run --rm tools gradle test`,
 `docker compose --profile prod up --build prod`, `docker compose --profile prod down`.
 
-API documentation: http://localhost:8083/docs (Scalar), spec (OpenAPI 3.1) at `/openapi.json` and `/openapi.yaml`.
+API documentation: `http://localhost:8083/docs` (Scalar), spec (OpenAPI 3.1) at `/openapi.json` and `/openapi.yaml`.
 
 ## Editing code
 

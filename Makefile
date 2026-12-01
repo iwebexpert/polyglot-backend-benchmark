@@ -169,9 +169,10 @@ benchmark-build: ## Clean build, rebuild and test-suite times per stack (a few m
 report: ## Regenerate tables and charts of a results directory: make report RESULTS=results/local/...
 	$(BENCH) node benchmarks/report.mjs $(or $(RESULTS),latest)
 
-report-reference: ## Regenerate docs/results*.md, docs/images, docs/platforms.md, the pairs and the README summary from results/reference
+report-reference: ## Regenerate docs/results*.md, docs/images, docs/platforms.md, docs/warm-up.md, the pairs and the README summary from results/reference
 	$(BENCH) node benchmarks/report.mjs references --publish
 	$(BENCH) node benchmarks/platforms.mjs
+	$(BENCH) node benchmarks/warmup.mjs
 
 compare: ## Compare a local run with the reference run: make compare RESULTS=results/local/...
 	$(BENCH) node benchmarks/compare.mjs $(or $(RESULTS),latest)

@@ -15,6 +15,7 @@ benchmarked under identical conditions on two machines (an Apple M4 Max and an A
 | compare two stacks you are choosing between | [Comparisons of all 28 pairs](compare/README.md) |
 | know which results hold on another machine | [Two machines compared](platforms.md) |
 | judge whether the numbers are fair | [Methodology](methodology.md) |
+| see how fast each stack reaches full speed, and why Java and Kotlin use more memory under load | [Warm-up](warm-up.md) |
 | implement money and rounding correctly | [Decimal arithmetic for money](financial-arithmetic.md) |
 | see how equivalence of eight implementations is checked | [Functional equivalence](functional-testing.md) |
 | compare the languages as code, not as speed | [Languages and architecture](language-comparison.md) |
@@ -36,16 +37,18 @@ benchmarked under identical conditions on two machines (an Apple M4 Max and an A
 4. [Results on the second machine](results-amd.md): every table and chart of the run on the AMD machine.
 5. [Methodology](methodology.md): environment, CPU pinning, the two modes, load model, correctness gates,
    statistics and limitations.
-6. [Decimal arithmetic for money](financial-arithmetic.md): the rounding policy, seven decimal types, the
+6. [Warm-up](warm-up.md): how each stack's throughput developed during the warm-up on both machines, the
+   JVM's late step at its first full garbage collection, and why Java and Kotlin use more memory under load.
+7. [Decimal arithmetic for money](financial-arithmetic.md): the rounding policy, seven decimal types, the
    exact oracle and why their speed differs by two orders of magnitude.
-7. [Functional equivalence](functional-testing.md): unit tests, the differential test, the contract check,
+8. [Functional equivalence](functional-testing.md): unit tests, the differential test, the contract check,
    the browser test and the accepted differences.
-8. [Languages and architecture](language-comparison.md): the same business rule in eight languages,
+9. [Languages and architecture](language-comparison.md): the same business rule in eight languages,
    modelling, validation, developer experience, maintenance and when to choose which (expert assessment).
-9. [API contracts](api-contracts.md): the OpenAPI documents (3.1, and 3.0 for NestJS), Scalar, the generated
+10. [API contracts](api-contracts.md): the OpenAPI documents (3.1, and 3.0 for NestJS), Scalar, the generated
    TypeScript client, Zod and TanStack Query.
-10. [FAQ](faq.md).
-11. [Licences](licenses.md) of dependencies, runtimes, tools and base images.
+11. [FAQ](faq.md).
+12. [Licences](licenses.md) of dependencies, runtimes, tools and base images.
 
 Each backend has its own README with the choice of framework and decimal type, the development setup and
 the pitfalls met: [Go](../backend-go/README.md), [NestJS](../backend-nest/README.md),

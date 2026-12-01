@@ -12,8 +12,8 @@ Microsoft images, native arm64 and amd64). The source stays in a normal director
 
 | | Command | Where |
 | --- | --- | --- |
-| Production image | `make up` from the repository root | http://localhost:8082 |
-| Development with hot reload | `make dotnet` (foreground) or `make dotnet-up` / `make dotnet-logs` | http://localhost:8082 |
+| Production image | `make up` from the repository root | `http://localhost:8082` |
+| Development with hot reload | `make dotnet` (foreground) or `make dotnet-up` / `make dotnet-logs` | `http://localhost:8082` |
 | Restart after start-up code changes | `make dotnet-restart` | |
 | Stop the development containers | `make dotnet-down` (caches stay in volumes) | |
 | Tests | `make test-dotnet` | xUnit v3, in a container |
@@ -22,7 +22,7 @@ Microsoft images, native arm64 and amd64). The source stays in a normal director
 Without make, from `backend-dotnet/`: `docker compose up dev`, `docker compose run --rm tools dotnet test`,
 `docker compose --profile prod up --build prod`, `docker compose down`.
 
-API documentation: http://localhost:8082/docs (Scalar), spec (OpenAPI 3.1) at `/openapi.json` and `/openapi.yaml`.
+API documentation: `http://localhost:8082/docs` (Scalar), spec (OpenAPI 3.1) at `/openapi.json` and `/openapi.yaml`.
 
 ## Editing code
 

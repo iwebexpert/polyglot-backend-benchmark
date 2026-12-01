@@ -1,0 +1,182 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="516" viewBox="0 0 900 516" role="img" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif">
+<title>Warm-up on the Apple M4 Max: calculation throughput per 10 s window</title>
+<desc>Share of the measured calculation phase (100%), median of five passes, by seconds since the load began.</desc>
+<rect width="900" height="516" fill="#1a1a19"/>
+<text x="24" y="32" font-size="17" font-weight="600" fill="#f0efec">Warm-up on the Apple M4 Max: calculation throughput per 10 s window</text>
+<text x="24" y="54" font-size="13" fill="#c3c2b7">Share of the measured calculation phase (100%), median of five passes, by seconds since the load began.</text>
+<line x1="24" y1="70" x2="42" y2="70" stroke="#c3c2b7" stroke-width="2" stroke-linecap="round"/>
+<text x="48" y="74" font-size="12" fill="#c3c2b7">2 vCPUs</text>
+<line x1="115.04" y1="70" x2="133.04000000000002" y2="70" stroke="#c3c2b7" stroke-width="2" stroke-linecap="round" stroke-dasharray="5 4"/>
+<text x="139.04000000000002" y="74" font-size="12" fill="#c3c2b7">1 vCPU</text>
+<line x1="199.36" y1="70" x2="217.36" y2="70" stroke="#9a998f" stroke-width="4" stroke-linecap="round"/>
+<text x="223.36" y="74" font-size="12" fill="#c3c2b7">measured calculation phase (100%)</text>
+<text x="58" y="134" font-size="12.5" fill="#f0efec">Go</text>
+<line x1="58" y1="258.0" x2="250.5" y2="258.0" stroke="#383835" stroke-width="1"/>
+<text x="52" y="262.0" font-size="11" fill="#9a998f" text-anchor="end">40%</text>
+<line x1="58" y1="224.3" x2="250.5" y2="224.3" stroke="#383835" stroke-width="1"/>
+<text x="52" y="228.3" font-size="11" fill="#9a998f" text-anchor="end">60%</text>
+<line x1="58" y1="190.6" x2="250.5" y2="190.6" stroke="#383835" stroke-width="1"/>
+<text x="52" y="194.6" font-size="11" fill="#9a998f" text-anchor="end">80%</text>
+<line x1="58" y1="156.9" x2="250.5" y2="156.9" stroke="#383835" stroke-width="1"/>
+<text x="52" y="160.9" font-size="11" fill="#9a998f" text-anchor="end">100%</text>
+<line x1="58.0" y1="258" x2="58.0" y2="262" stroke="#383835" stroke-width="1"/>
+<text x="58.0" y="274" font-size="11" fill="#9a998f" text-anchor="middle">0 s</text>
+<line x1="92.0" y1="258" x2="92.0" y2="262" stroke="#383835" stroke-width="1"/>
+<text x="92.0" y="274" font-size="11" fill="#9a998f" text-anchor="middle">30 s</text>
+<line x1="125.9" y1="258" x2="125.9" y2="262" stroke="#383835" stroke-width="1"/>
+<text x="125.9" y="274" font-size="11" fill="#9a998f" text-anchor="middle">60 s</text>
+<line x1="159.9" y1="258" x2="159.9" y2="262" stroke="#383835" stroke-width="1"/>
+<text x="159.9" y="274" font-size="11" fill="#9a998f" text-anchor="middle">90 s</text>
+<line x1="193.9" y1="258" x2="193.9" y2="262" stroke="#383835" stroke-width="1"/>
+<text x="193.9" y="274" font-size="11" fill="#9a998f" text-anchor="middle">120 s</text>
+<line x1="227.9" y1="258" x2="227.9" y2="262" stroke="#383835" stroke-width="1"/>
+<text x="227.9" y="274" font-size="11" fill="#9a998f" text-anchor="middle">150 s</text>
+<line x1="216.0" y1="156.9" x2="238.6" y2="156.9" stroke="#9a998f" stroke-width="4" stroke-linecap="round"/>
+<polyline fill="none" stroke="#3987e5" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" points="98.2,154.6 110.1,155.2 122.0,154.1 133.9,153.3 145.8,154.3 157.6,153.8"/>
+<polyline fill="none" stroke="#3987e5" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 4" points="98.2,155.3 110.1,154.9 122.0,154.8 133.9,154.9 145.8,155.2 157.6,154.5"/>
+<text x="268.5" y="134" font-size="12.5" fill="#f0efec">NestJS</text>
+<line x1="268.5" y1="258.0" x2="461.0" y2="258.0" stroke="#383835" stroke-width="1"/>
+<line x1="268.5" y1="224.3" x2="461.0" y2="224.3" stroke="#383835" stroke-width="1"/>
+<line x1="268.5" y1="190.6" x2="461.0" y2="190.6" stroke="#383835" stroke-width="1"/>
+<line x1="268.5" y1="156.9" x2="461.0" y2="156.9" stroke="#383835" stroke-width="1"/>
+<line x1="268.5" y1="258" x2="268.5" y2="262" stroke="#383835" stroke-width="1"/>
+<text x="268.5" y="274" font-size="11" fill="#9a998f" text-anchor="middle">0 s</text>
+<line x1="302.5" y1="258" x2="302.5" y2="262" stroke="#383835" stroke-width="1"/>
+<text x="302.5" y="274" font-size="11" fill="#9a998f" text-anchor="middle">30 s</text>
+<line x1="336.4" y1="258" x2="336.4" y2="262" stroke="#383835" stroke-width="1"/>
+<text x="336.4" y="274" font-size="11" fill="#9a998f" text-anchor="middle">60 s</text>
+<line x1="370.4" y1="258" x2="370.4" y2="262" stroke="#383835" stroke-width="1"/>
+<text x="370.4" y="274" font-size="11" fill="#9a998f" text-anchor="middle">90 s</text>
+<line x1="404.4" y1="258" x2="404.4" y2="262" stroke="#383835" stroke-width="1"/>
+<text x="404.4" y="274" font-size="11" fill="#9a998f" text-anchor="middle">120 s</text>
+<line x1="438.4" y1="258" x2="438.4" y2="262" stroke="#383835" stroke-width="1"/>
+<text x="438.4" y="274" font-size="11" fill="#9a998f" text-anchor="middle">150 s</text>
+<line x1="426.5" y1="156.9" x2="449.1" y2="156.9" stroke="#9a998f" stroke-width="4" stroke-linecap="round"/>
+<polyline fill="none" stroke="#d95926" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" points="308.7,156.0 320.6,156.4 332.5,155.7 344.4,155.2 356.3,155.4 368.1,156.1"/>
+<polyline fill="none" stroke="#d95926" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 4" points="308.7,153.7 320.6,154.5 332.5,153.6 344.4,153.7 356.3,154.5 368.1,154.4"/>
+<text x="479" y="134" font-size="12.5" fill="#f0efec">.NET</text>
+<line x1="479" y1="258.0" x2="671.5" y2="258.0" stroke="#383835" stroke-width="1"/>
+<line x1="479" y1="224.3" x2="671.5" y2="224.3" stroke="#383835" stroke-width="1"/>
+<line x1="479" y1="190.6" x2="671.5" y2="190.6" stroke="#383835" stroke-width="1"/>
+<line x1="479" y1="156.9" x2="671.5" y2="156.9" stroke="#383835" stroke-width="1"/>
+<line x1="479.0" y1="258" x2="479.0" y2="262" stroke="#383835" stroke-width="1"/>
+<text x="479.0" y="274" font-size="11" fill="#9a998f" text-anchor="middle">0 s</text>
+<line x1="513.0" y1="258" x2="513.0" y2="262" stroke="#383835" stroke-width="1"/>
+<text x="513.0" y="274" font-size="11" fill="#9a998f" text-anchor="middle">30 s</text>
+<line x1="546.9" y1="258" x2="546.9" y2="262" stroke="#383835" stroke-width="1"/>
+<text x="546.9" y="274" font-size="11" fill="#9a998f" text-anchor="middle">60 s</text>
+<line x1="580.9" y1="258" x2="580.9" y2="262" stroke="#383835" stroke-width="1"/>
+<text x="580.9" y="274" font-size="11" fill="#9a998f" text-anchor="middle">90 s</text>
+<line x1="614.9" y1="258" x2="614.9" y2="262" stroke="#383835" stroke-width="1"/>
+<text x="614.9" y="274" font-size="11" fill="#9a998f" text-anchor="middle">120 s</text>
+<line x1="648.9" y1="258" x2="648.9" y2="262" stroke="#383835" stroke-width="1"/>
+<text x="648.9" y="274" font-size="11" fill="#9a998f" text-anchor="middle">150 s</text>
+<line x1="637.0" y1="156.9" x2="659.6" y2="156.9" stroke="#9a998f" stroke-width="4" stroke-linecap="round"/>
+<polyline fill="none" stroke="#199e70" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" points="519.2,157.0 531.1,156.6 543.0,157.1 554.9,157.2 566.8,155.8 578.6,156.4"/>
+<polyline fill="none" stroke="#199e70" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 4" points="519.2,185.3 531.1,162.4 543.0,161.1 554.9,159.8 566.8,160.4 578.6,159.6"/>
+<text x="689.5" y="134" font-size="12.5" fill="#f0efec">Kotlin</text>
+<line x1="689.5" y1="258.0" x2="882.0" y2="258.0" stroke="#383835" stroke-width="1"/>
+<line x1="689.5" y1="224.3" x2="882.0" y2="224.3" stroke="#383835" stroke-width="1"/>
+<line x1="689.5" y1="190.6" x2="882.0" y2="190.6" stroke="#383835" stroke-width="1"/>
+<line x1="689.5" y1="156.9" x2="882.0" y2="156.9" stroke="#383835" stroke-width="1"/>
+<line x1="689.5" y1="258" x2="689.5" y2="262" stroke="#383835" stroke-width="1"/>
+<text x="689.5" y="274" font-size="11" fill="#9a998f" text-anchor="middle">0 s</text>
+<line x1="723.5" y1="258" x2="723.5" y2="262" stroke="#383835" stroke-width="1"/>
+<text x="723.5" y="274" font-size="11" fill="#9a998f" text-anchor="middle">30 s</text>
+<line x1="757.4" y1="258" x2="757.4" y2="262" stroke="#383835" stroke-width="1"/>
+<text x="757.4" y="274" font-size="11" fill="#9a998f" text-anchor="middle">60 s</text>
+<line x1="791.4" y1="258" x2="791.4" y2="262" stroke="#383835" stroke-width="1"/>
+<text x="791.4" y="274" font-size="11" fill="#9a998f" text-anchor="middle">90 s</text>
+<line x1="825.4" y1="258" x2="825.4" y2="262" stroke="#383835" stroke-width="1"/>
+<text x="825.4" y="274" font-size="11" fill="#9a998f" text-anchor="middle">120 s</text>
+<line x1="859.4" y1="258" x2="859.4" y2="262" stroke="#383835" stroke-width="1"/>
+<text x="859.4" y="274" font-size="11" fill="#9a998f" text-anchor="middle">150 s</text>
+<line x1="847.5" y1="156.9" x2="870.1" y2="156.9" stroke="#9a998f" stroke-width="4" stroke-linecap="round"/>
+<polyline fill="none" stroke="#c98500" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" points="729.7,168.4 741.6,159.1 753.5,155.7 765.4,155.2 777.3,156.5 789.1,156.3"/>
+<polyline fill="none" stroke="#c98500" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 4" points="729.7,175.3 741.6,173.0 753.5,171.0 765.4,158.0 777.3,157.7 789.1,156.5"/>
+<text x="58" y="332" font-size="12.5" fill="#f0efec">Rust</text>
+<line x1="58" y1="456.0" x2="250.5" y2="456.0" stroke="#383835" stroke-width="1"/>
+<text x="52" y="460.0" font-size="11" fill="#9a998f" text-anchor="end">40%</text>
+<line x1="58" y1="422.3" x2="250.5" y2="422.3" stroke="#383835" stroke-width="1"/>
+<text x="52" y="426.3" font-size="11" fill="#9a998f" text-anchor="end">60%</text>
+<line x1="58" y1="388.6" x2="250.5" y2="388.6" stroke="#383835" stroke-width="1"/>
+<text x="52" y="392.6" font-size="11" fill="#9a998f" text-anchor="end">80%</text>
+<line x1="58" y1="354.9" x2="250.5" y2="354.9" stroke="#383835" stroke-width="1"/>
+<text x="52" y="358.9" font-size="11" fill="#9a998f" text-anchor="end">100%</text>
+<line x1="58.0" y1="456" x2="58.0" y2="460" stroke="#383835" stroke-width="1"/>
+<text x="58.0" y="472" font-size="11" fill="#9a998f" text-anchor="middle">0 s</text>
+<line x1="92.0" y1="456" x2="92.0" y2="460" stroke="#383835" stroke-width="1"/>
+<text x="92.0" y="472" font-size="11" fill="#9a998f" text-anchor="middle">30 s</text>
+<line x1="125.9" y1="456" x2="125.9" y2="460" stroke="#383835" stroke-width="1"/>
+<text x="125.9" y="472" font-size="11" fill="#9a998f" text-anchor="middle">60 s</text>
+<line x1="159.9" y1="456" x2="159.9" y2="460" stroke="#383835" stroke-width="1"/>
+<text x="159.9" y="472" font-size="11" fill="#9a998f" text-anchor="middle">90 s</text>
+<line x1="193.9" y1="456" x2="193.9" y2="460" stroke="#383835" stroke-width="1"/>
+<text x="193.9" y="472" font-size="11" fill="#9a998f" text-anchor="middle">120 s</text>
+<line x1="227.9" y1="456" x2="227.9" y2="460" stroke="#383835" stroke-width="1"/>
+<text x="227.9" y="472" font-size="11" fill="#9a998f" text-anchor="middle">150 s</text>
+<line x1="216.0" y1="354.9" x2="238.6" y2="354.9" stroke="#9a998f" stroke-width="4" stroke-linecap="round"/>
+<polyline fill="none" stroke="#d55181" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" points="98.2,353.2 110.1,351.6 122.0,354.2 133.9,351.8 145.8,353.5 157.6,352.9"/>
+<polyline fill="none" stroke="#d55181" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 4" points="98.2,353.7 110.1,354.5 122.0,353.5 133.9,353.5 145.8,353.8 157.6,353.7"/>
+<text x="268.5" y="332" font-size="12.5" fill="#f0efec">Java</text>
+<line x1="268.5" y1="456.0" x2="461.0" y2="456.0" stroke="#383835" stroke-width="1"/>
+<line x1="268.5" y1="422.3" x2="461.0" y2="422.3" stroke="#383835" stroke-width="1"/>
+<line x1="268.5" y1="388.6" x2="461.0" y2="388.6" stroke="#383835" stroke-width="1"/>
+<line x1="268.5" y1="354.9" x2="461.0" y2="354.9" stroke="#383835" stroke-width="1"/>
+<line x1="268.5" y1="456" x2="268.5" y2="460" stroke="#383835" stroke-width="1"/>
+<text x="268.5" y="472" font-size="11" fill="#9a998f" text-anchor="middle">0 s</text>
+<line x1="302.5" y1="456" x2="302.5" y2="460" stroke="#383835" stroke-width="1"/>
+<text x="302.5" y="472" font-size="11" fill="#9a998f" text-anchor="middle">30 s</text>
+<line x1="336.4" y1="456" x2="336.4" y2="460" stroke="#383835" stroke-width="1"/>
+<text x="336.4" y="472" font-size="11" fill="#9a998f" text-anchor="middle">60 s</text>
+<line x1="370.4" y1="456" x2="370.4" y2="460" stroke="#383835" stroke-width="1"/>
+<text x="370.4" y="472" font-size="11" fill="#9a998f" text-anchor="middle">90 s</text>
+<line x1="404.4" y1="456" x2="404.4" y2="460" stroke="#383835" stroke-width="1"/>
+<text x="404.4" y="472" font-size="11" fill="#9a998f" text-anchor="middle">120 s</text>
+<line x1="438.4" y1="456" x2="438.4" y2="460" stroke="#383835" stroke-width="1"/>
+<text x="438.4" y="472" font-size="11" fill="#9a998f" text-anchor="middle">150 s</text>
+<line x1="426.5" y1="354.9" x2="449.1" y2="354.9" stroke="#9a998f" stroke-width="4" stroke-linecap="round"/>
+<polyline fill="none" stroke="#0ca30c" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" points="308.7,363.2 320.6,354.1 332.5,354.3 344.4,353.8 356.3,354.2 368.1,355.5"/>
+<polyline fill="none" stroke="#0ca30c" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 4" points="308.7,370.2 320.6,368.6 332.5,368.8 344.4,358.5 356.3,354.9 368.1,355.7"/>
+<text x="479" y="332" font-size="12.5" fill="#f0efec">PHP</text>
+<line x1="479" y1="456.0" x2="671.5" y2="456.0" stroke="#383835" stroke-width="1"/>
+<line x1="479" y1="422.3" x2="671.5" y2="422.3" stroke="#383835" stroke-width="1"/>
+<line x1="479" y1="388.6" x2="671.5" y2="388.6" stroke="#383835" stroke-width="1"/>
+<line x1="479" y1="354.9" x2="671.5" y2="354.9" stroke="#383835" stroke-width="1"/>
+<line x1="479.0" y1="456" x2="479.0" y2="460" stroke="#383835" stroke-width="1"/>
+<text x="479.0" y="472" font-size="11" fill="#9a998f" text-anchor="middle">0 s</text>
+<line x1="513.0" y1="456" x2="513.0" y2="460" stroke="#383835" stroke-width="1"/>
+<text x="513.0" y="472" font-size="11" fill="#9a998f" text-anchor="middle">30 s</text>
+<line x1="546.9" y1="456" x2="546.9" y2="460" stroke="#383835" stroke-width="1"/>
+<text x="546.9" y="472" font-size="11" fill="#9a998f" text-anchor="middle">60 s</text>
+<line x1="580.9" y1="456" x2="580.9" y2="460" stroke="#383835" stroke-width="1"/>
+<text x="580.9" y="472" font-size="11" fill="#9a998f" text-anchor="middle">90 s</text>
+<line x1="614.9" y1="456" x2="614.9" y2="460" stroke="#383835" stroke-width="1"/>
+<text x="614.9" y="472" font-size="11" fill="#9a998f" text-anchor="middle">120 s</text>
+<line x1="648.9" y1="456" x2="648.9" y2="460" stroke="#383835" stroke-width="1"/>
+<text x="648.9" y="472" font-size="11" fill="#9a998f" text-anchor="middle">150 s</text>
+<line x1="637.0" y1="354.9" x2="659.6" y2="354.9" stroke="#9a998f" stroke-width="4" stroke-linecap="round"/>
+<polyline fill="none" stroke="#9085e9" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" points="519.2,355.5 531.1,354.9 543.0,355.2 554.9,354.4 566.8,347.8 578.6,350.7"/>
+<polyline fill="none" stroke="#9085e9" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 4" points="519.2,356.3 531.1,356.0 543.0,356.2 554.9,356.1 566.8,356.1 578.6,355.6"/>
+<text x="689.5" y="332" font-size="12.5" fill="#f0efec">Python</text>
+<line x1="689.5" y1="456.0" x2="882.0" y2="456.0" stroke="#383835" stroke-width="1"/>
+<line x1="689.5" y1="422.3" x2="882.0" y2="422.3" stroke="#383835" stroke-width="1"/>
+<line x1="689.5" y1="388.6" x2="882.0" y2="388.6" stroke="#383835" stroke-width="1"/>
+<line x1="689.5" y1="354.9" x2="882.0" y2="354.9" stroke="#383835" stroke-width="1"/>
+<line x1="689.5" y1="456" x2="689.5" y2="460" stroke="#383835" stroke-width="1"/>
+<text x="689.5" y="472" font-size="11" fill="#9a998f" text-anchor="middle">0 s</text>
+<line x1="723.5" y1="456" x2="723.5" y2="460" stroke="#383835" stroke-width="1"/>
+<text x="723.5" y="472" font-size="11" fill="#9a998f" text-anchor="middle">30 s</text>
+<line x1="757.4" y1="456" x2="757.4" y2="460" stroke="#383835" stroke-width="1"/>
+<text x="757.4" y="472" font-size="11" fill="#9a998f" text-anchor="middle">60 s</text>
+<line x1="791.4" y1="456" x2="791.4" y2="460" stroke="#383835" stroke-width="1"/>
+<text x="791.4" y="472" font-size="11" fill="#9a998f" text-anchor="middle">90 s</text>
+<line x1="825.4" y1="456" x2="825.4" y2="460" stroke="#383835" stroke-width="1"/>
+<text x="825.4" y="472" font-size="11" fill="#9a998f" text-anchor="middle">120 s</text>
+<line x1="859.4" y1="456" x2="859.4" y2="460" stroke="#383835" stroke-width="1"/>
+<text x="859.4" y="472" font-size="11" fill="#9a998f" text-anchor="middle">150 s</text>
+<line x1="847.5" y1="354.9" x2="870.1" y2="354.9" stroke="#9a998f" stroke-width="4" stroke-linecap="round"/>
+<polyline fill="none" stroke="#e66767" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" points="729.7,355.7 741.6,355.4 753.5,355.4 765.4,355.3 777.3,354.8 789.1,355.3"/>
+<polyline fill="none" stroke="#e66767" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 4" points="729.7,355.7 741.6,355.1 753.5,355.1 765.4,355.1 777.3,355.0 789.1,355.0"/>
+<text x="24" y="506" font-size="11" fill="#9a998f">The first 30 s are mixed load (GET and calculations), not shown. Tables: docs/warm-up.md and docs/results.md.</text>
+</svg>

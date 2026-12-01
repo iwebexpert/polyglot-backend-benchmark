@@ -13,19 +13,19 @@ Nothing PHP-related is installed on the host: PHP, Composer and the tools live o
 
 | | Command | Where |
 | --- | --- | --- |
-| Production image | `make up` from the repository root | http://localhost:8086 |
-| Development (FrankenPHP worker, restarts on file changes) | `make php` (foreground) or `make php-up` / `make php-logs` | http://localhost:8086 |
+| Production image | `make up` from the repository root | `http://localhost:8086` |
+| Development (FrankenPHP worker, restarts on file changes) | `make php` (foreground) or `make php-up` / `make php-logs` | `http://localhost:8086` |
 | Restart the development server (e.g. after `composer.json` changes) | `make php-restart` | |
 | Stop the development containers | `make php-down` (vendor/, var/ and caches stay in volumes) | |
 | Tests | `make test-php` | PHP-CS-Fixer check, PHPStan (level max), PHPUnit |
 | Export the spec | `make php-openapi` | writes `openapi.json`; a test fails while it is out of date |
-| Production image alone | `make php-prod` | http://localhost:8086 |
+| Production image alone | `make php-prod` | `http://localhost:8086` |
 
 Without make, from `backend-php/`: `docker compose up dev`, `docker compose run --rm tools composer test`,
 `docker compose run --rm -T tools php bin/console app:openapi > openapi.json`,
 `docker compose --profile prod up --build prod`, `docker compose --profile prod down`.
 
-API documentation: http://localhost:8086/docs (Scalar), spec (OpenAPI 3.1) at `/openapi.json` and `/openapi.yaml`.
+API documentation: `http://localhost:8086/docs` (Scalar), spec (OpenAPI 3.1) at `/openapi.json` and `/openapi.yaml`.
 
 The test command ends with PHPUnit's summary, `OK (72 tests, 200 assertions)`, or on failure
 `Tests: 72, Assertions: 200, Failures: 1.` (plus `Errors: n`, `Warnings: n` when there are any).
